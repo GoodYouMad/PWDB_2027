@@ -1,0 +1,35 @@
+{
+  "list_index": 153,
+  "list_name": "NPC_FORCE_SERVICE",
+  "list_type": 153,
+  "item_count": 3,
+  "item_size": 72,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "force_id"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 33698,
+      "name": "Corona",
+      "force_id": 1004
+    },
+    {
+      "id": 33699,
+      "name": "Shroud",
+      "force_id": 1005
+    },
+    {
+      "id": 33700,
+      "name": "Luminance",
+      "force_id": 1006
+    }
+  ]
+}

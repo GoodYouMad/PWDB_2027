@@ -1,0 +1,394 @@
+{
+  "list_index": 79,
+  "list_name": "MINE_TYPE",
+  "list_type": 79,
+  "item_count": 94,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 2861,
+      "name": "Wood"
+    },
+    {
+      "id": 2862,
+      "name": "Metal"
+    },
+    {
+      "id": 2863,
+      "name": "Stone"
+    },
+    {
+      "id": 2864,
+      "name": "Energy"
+    },
+    {
+      "id": 2865,
+      "name": "Herb"
+    },
+    {
+      "id": 3404,
+      "name": "Special Mine"
+    },
+    {
+      "id": 4306,
+      "name": "Chest"
+    },
+    {
+      "id": 19486,
+      "name": "N/A例行活动_比武大会相关"
+    },
+    {
+      "id": 22202,
+      "name": "N/A例行活动_心之花"
+    },
+    {
+      "id": 23641,
+      "name": "09 Valentine's Day Event"
+    },
+    {
+      "id": 24627,
+      "name": "Warsong City"
+    },
+    {
+      "id": 25266,
+      "name": "Ore of the World"
+    },
+    {
+      "id": 25739,
+      "name": "N/A09人鱼传说"
+    },
+    {
+      "id": 25898,
+      "name": "N/AN/A09新职业资料片残云岛矿"
+    },
+    {
+      "id": 26764,
+      "name": "N/AN/A夫妻例行任务"
+    },
+    {
+      "id": 27370,
+      "name": "Festival Event"
+    },
+    {
+      "id": 28025,
+      "name": "N/A2010Sage Demon PQ"
+    },
+    {
+      "id": 28250,
+      "name": "New Forest Ruins"
+    },
+    {
+      "id": 28381,
+      "name": "N/A2010年6月结婚用矿"
+    },
+    {
+      "id": 29200,
+      "name": "Earthguard Quest Mine"
+    },
+    {
+      "id": 29644,
+      "name": "Divine Contract Mine"
+    },
+    {
+      "id": 31615,
+      "name": "Faction Mineral"
+    },
+    {
+      "id": 31882,
+      "name": "Chinese Traditional Wedding"
+    },
+    {
+      "id": 32389,
+      "name": "N/A2011年帮派副本"
+    },
+    {
+      "id": 33438,
+      "name": "N/A2011蓬莱资料片"
+    },
+    {
+      "id": 33471,
+      "name": "N/A蓬莱任务矿"
+    },
+    {
+      "id": 33828,
+      "name": "N/A2011年藏宝图任务"
+    },
+    {
+      "id": 35046,
+      "name": "Endless Universe 2012 EX Mode"
+    },
+    {
+      "id": 35516,
+      "name": "N/A2012.6月版本矿CHAR12"
+    },
+    {
+      "id": 35885,
+      "name": "N/A2012.50-80任务矿Mo17"
+    },
+    {
+      "id": 37076,
+      "name": "N/A2012.11月版本矿"
+    },
+    {
+      "id": 37473,
+      "name": "N/A2012圣诞元旦春节活动"
+    },
+    {
+      "id": 37705,
+      "name": "N/A99仙副本新增矿"
+    },
+    {
+      "id": 37729,
+      "name": "N/A10人新副本矿"
+    },
+    {
+      "id": 37865,
+      "name": "N/A战场类型三"
+    },
+    {
+      "id": 37932,
+      "name": "2013 Valentine Event"
+    },
+    {
+      "id": 38075,
+      "name": "Mine for US quest"
+    },
+    {
+      "id": 38373,
+      "name": "2013 Holiday Event Ore"
+    },
+    {
+      "id": 38672,
+      "name": "For 2013 Preset Quests"
+    },
+    {
+      "id": 39012,
+      "name": "80-90 New Quest Ores"
+    },
+    {
+      "id": 39246,
+      "name": "N/A2013年新冥兽城用矿"
+    },
+    {
+      "id": 39288,
+      "name": "Related to Title Quest"
+    },
+    {
+      "id": 40089,
+      "name": "Nuema"
+    },
+    {
+      "id": 40166,
+      "name": "Nov. Reawakenng and Boundary"
+    },
+    {
+      "id": 40794,
+      "name": "n/a2013穹世界任务矿"
+    },
+    {
+      "id": 40953,
+      "name": "n/a2013跨服活动矿"
+    },
+    {
+      "id": 41387,
+      "name": "n/a2013流银宫副本及杂项"
+    },
+    {
+      "id": 42452,
+      "name": "N/A2013伏波堂"
+    },
+    {
+      "id": 43734,
+      "name": "2014 Holiday/Event Ore"
+    },
+    {
+      "id": 44558,
+      "name": "N/A GM全新手任务矿"
+    },
+    {
+      "id": 45487,
+      "name": "Nightshade Mineral"
+    },
+    {
+      "id": 46092,
+      "name": "N/A2014年9月资料片矿"
+    },
+    {
+      "id": 47080,
+      "name": "2015 Holiday/Event Ore"
+    },
+    {
+      "id": 47329,
+      "name": "N/A2015年资料片用矿"
+    },
+    {
+      "id": 47848,
+      "name": "Dragons' Conquest Help"
+    },
+    {
+      "id": 47965,
+      "name": "n/a2015年单人爬塔用矿"
+    },
+    {
+      "id": 48256,
+      "name": "Firework"
+    },
+    {
+      "id": 50888,
+      "name": "2016 Holiday/Event Ore"
+    },
+    {
+      "id": 51198,
+      "name": "2016 Oversea Festival and Ore"
+    },
+    {
+      "id": 51292,
+      "name": "n/a2016第五境界任务矿"
+    },
+    {
+      "id": 53448,
+      "name": "n/a2016白帝城支线任务用矿"
+    },
+    {
+      "id": 54229,
+      "name": "n/a2016符文相关任务矿"
+    },
+    {
+      "id": 54409,
+      "name": "2015 Dawnlight Halls"
+    },
+    {
+      "id": 55690,
+      "name": "2017 Treasure Map Mine"
+    },
+    {
+      "id": 55801,
+      "name": "2017 New Mob Siege"
+    },
+    {
+      "id": 56541,
+      "name": "2017 Faction Base Reset"
+    },
+    {
+      "id": 56607,
+      "name": "n/a2017游乐场相关矿"
+    },
+    {
+      "id": 58090,
+      "name": "n/a2017关棍节活动"
+    },
+    {
+      "id": 58154,
+      "name": "n/a2018年节日及活动矿"
+    },
+    {
+      "id": 58352,
+      "name": "n/a2018冰妄地狱矿"
+    },
+    {
+      "id": 59221,
+      "name": "n/a2018第六境界矿"
+    },
+    {
+      "id": 61872,
+      "name": "2019 Boundary 7 Mine"
+    },
+    {
+      "id": 61953,
+      "name": "2019 Warmup XS Mine"
+    },
+    {
+      "id": 62403,
+      "name": "2019 Red Instance Ore"
+    },
+    {
+      "id": 62828,
+      "name": "2019 Northern Realm Mine"
+    },
+    {
+      "id": 63332,
+      "name": "2019 Boundary 8 Mine"
+    },
+    {
+      "id": 63394,
+      "name": "Test Only Mine"
+    },
+    {
+      "id": 63555,
+      "name": "2019 Call Event Mine"
+    },
+    {
+      "id": 64610,
+      "name": "2020 Holiday Event Mine"
+    },
+    {
+      "id": 64684,
+      "name": "2020 Playground Mine"
+    },
+    {
+      "id": 65873,
+      "name": "2020 New Battle Royal Mine"
+    },
+    {
+      "id": 65918,
+      "name": "2020 Random Instance Mine"
+    },
+    {
+      "id": 67097,
+      "name": "2020Glacier City Quest Mine"
+    },
+    {
+      "id": 67535,
+      "name": "2020 CI Lib Quest"
+    },
+    {
+      "id": 68341,
+      "name": "2020 Boundary 9 Mine"
+    },
+    {
+      "id": 68726,
+      "name": "2020 Balanced Instance Mine"
+    },
+    {
+      "id": 69121,
+      "name": "2020 Balanced Instance Mine"
+    },
+    {
+      "id": 69588,
+      "name": "2021 Spring Festival Event"
+    },
+    {
+      "id": 69861,
+      "name": "2021 Wdwk Main Mine"
+    },
+    {
+      "id": 69883,
+      "name": "2021 FoR Maze Mine"
+    },
+    {
+      "id": 70318,
+      "name": "2021Bbr_MQ_Mine"
+    },
+    {
+      "id": 70544,
+      "name": "2021 Technician Main Mine"
+    },
+    {
+      "id": 70590,
+      "name": "2021 BLM Main Mine"
+    },
+    {
+      "id": 70795,
+      "name": "2021 Wizard Main Mine"
+    }
+  ]
+}

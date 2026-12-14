@@ -1,0 +1,198 @@
+{
+  "list_index": 159,
+  "list_name": "GM_ACTIVITY_CONFIG",
+  "list_type": 159,
+  "item_count": 24,
+  "item_size": 136,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "openlist_1",
+    "openlist_2",
+    "openlist_3",
+    "openlist_4",
+    "openlist_5",
+    "openlist_6",
+    "openlist_7",
+    "openlist_8",
+    "closelist_1",
+    "closelist_2",
+    "closelist_3",
+    "closelist_4",
+    "closelist_5",
+    "closelist_6",
+    "closelist_7",
+    "closelist_8",
+    "disabled"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 1028,
+      "name": "Monster Siege (Active Soldier)",
+      "openlist_1": 126,
+      "closelist_1": 126
+    },
+    {
+      "id": 1029,
+      "name": "Monster Siege (Active Monster)",
+      "openlist_1": 109,
+      "closelist_1": 109
+    },
+    {
+      "id": 1030,
+      "name": "Trivia Questions",
+      "openlist_1": 2412,
+      "closelist_1": 2412
+    },
+    {
+      "id": 1031,
+      "name": "Rousing Order",
+      "openlist_1": 2413,
+      "openlist_2": 2831,
+      "closelist_1": 2413,
+      "closelist_2": 2831
+    },
+    {
+      "id": 1032,
+      "name": "Child of Fortune",
+      "openlist_1": 2915,
+      "closelist_1": 2915
+    },
+    {
+      "id": 1033,
+      "name": "Questmaster",
+      "openlist_1": 2772,
+      "closelist_1": 2772
+    },
+    {
+      "id": 1034,
+      "name": "Upgrade Necklace",
+      "openlist_1": 2767,
+      "closelist_1": 2767
+    },
+    {
+      "id": 1035,
+      "name": "Long March Event",
+      "openlist_1": 2157,
+      "closelist_1": 2157
+    },
+    {
+      "id": 1036,
+      "name": "Maradonna",
+      "openlist_1": 1921,
+      "closelist_1": 1921
+    },
+    {
+      "id": 1049,
+      "name": "Genesis Festival",
+      "openlist_1": 3008,
+      "closelist_1": 3008
+    },
+    {
+      "id": 1050,
+      "name": "Heavenly Bliss Festival",
+      "openlist_1": 3009,
+      "closelist_1": 3009
+    },
+    {
+      "id": 1051,
+      "name": "Flower of Romance Festival",
+      "openlist_1": 3010,
+      "closelist_1": 3010
+    },
+    {
+      "id": 1052,
+      "name": "Divine Herb Festival",
+      "openlist_1": 3011,
+      "closelist_1": 3011
+    },
+    {
+      "id": 1053,
+      "name": "Prayer of Rain Festival",
+      "openlist_1": 3012,
+      "closelist_1": 3012
+    },
+    {
+      "id": 1054,
+      "name": "Wedding Festival",
+      "openlist_1": 3013,
+      "closelist_1": 3013
+    },
+    {
+      "id": 1055,
+      "name": "Lotus of Wishes Festival",
+      "openlist_1": 3014,
+      "closelist_1": 3014
+    },
+    {
+      "id": 1056,
+      "name": "Prosperity Festival",
+      "openlist_1": 3015,
+      "closelist_1": 3015
+    },
+    {
+      "id": 1057,
+      "name": "Joyous Reunion Festival",
+      "openlist_1": 3016,
+      "closelist_1": 3016
+    },
+    {
+      "id": 1058,
+      "name": "Worry-free Festival",
+      "openlist_1": 3017,
+      "closelist_1": 3017
+    },
+    {
+      "id": 1059,
+      "name": "Heartbreak Festival",
+      "openlist_1": 3018,
+      "closelist_1": 3018
+    },
+    {
+      "id": 1060,
+      "name": "Elder's Festival",
+      "openlist_1": 3019,
+      "closelist_1": 3019
+    },
+    {
+      "id": 1061,
+      "name": "Children's Festival",
+      "openlist_1": 3020,
+      "closelist_1": 3020
+    },
+    {
+      "id": 1062,
+      "name": "Great Harvest Festival",
+      "openlist_1": 3021,
+      "closelist_1": 3021
+    },
+    {
+      "id": 1063,
+      "name": "Wonderful Fireworks Festival",
+      "openlist_1": 3022,
+      "closelist_1": 3022
+    }
+  ]
+}

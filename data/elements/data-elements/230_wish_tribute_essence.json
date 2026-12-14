@@ -1,0 +1,63 @@
+{
+  "list_index": 230,
+  "list_name": "WISH_TRIBUTE_ESSENCE",
+  "list_type": 230,
+  "item_count": 2,
+  "item_size": 368,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "unique_id",
+    "value_add",
+    "skill_id",
+    "skill_level",
+    "item_id",
+    "item_count",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 50280,
+      "name": "Wishful Incense Stick",
+      "file_icon": "祈愿香.dds",
+      "unique_id": 20017,
+      "value_add": 1,
+      "skill_id": 3315,
+      "skill_level": 1,
+      "item_id": 50059,
+      "item_count": 1,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 9999,
+      "proc_type": 19
+    },
+    {
+      "id": 50282,
+      "name": "n/a15年资料片祈愿香1"
+    }
+  ]
+}

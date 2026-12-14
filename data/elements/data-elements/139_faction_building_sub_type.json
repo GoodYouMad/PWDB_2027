@@ -1,0 +1,38 @@
+{
+  "list_index": 139,
+  "list_name": "FACTION_BUILDING_SUB_TYPE",
+  "list_type": 139,
+  "item_count": 5,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 29550,
+      "name": "Main Base"
+    },
+    {
+      "id": 29559,
+      "name": "Black Market"
+    },
+    {
+      "id": 29568,
+      "name": "Orb Furnace"
+    },
+    {
+      "id": 29577,
+      "name": "Training Room"
+    },
+    {
+      "id": 29586,
+      "name": "Weapon Storage"
+    }
+  ]
+}

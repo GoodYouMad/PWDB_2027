@@ -1,0 +1,74 @@
+{
+  "list_index": 328,
+  "list_name": "CAMP_TOKEN_ESSENCE",
+  "list_type": 328,
+  "item_count": 3,
+  "item_size": 356,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "character_combo_id",
+    "require_level",
+    "camp_token_id",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 62847,
+      "name": "Cosmos Conduit: Gauge",
+      "file_icon": "乾坤鉴轻甲高级.dds",
+      "character_combo_id": 21600,
+      "require_level": 100,
+      "camp_token_id": 6142,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 1,
+      "proc_type": 16403
+    },
+    {
+      "id": 64110,
+      "name": "Cosmos Conduit: Measure",
+      "file_icon": "乾坤鉴重甲高级.dds",
+      "character_combo_id": 8465,
+      "require_level": 100,
+      "camp_token_id": 6287,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 1,
+      "proc_type": 16403
+    },
+    {
+      "id": 64111,
+      "name": "Cosmos Conduit: Weigh",
+      "file_icon": "乾坤鉴布甲高级.dds",
+      "character_combo_id": 2702,
+      "require_level": 100,
+      "camp_token_id": 6286,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 1,
+      "proc_type": 16403
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "list_index": 100,
+  "list_name": "WAR_TANKCALLIN_ESSENCE",
+  "list_type": 100,
+  "item_count": 2,
+  "item_size": 376,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type",
+    "tank_id_1",
+    "tank_id_2",
+    "tank_id_3",
+    "tank_id_4",
+    "tank_id_5",
+    "tank_id_6",
+    "tank_id_7",
+    "tank_id_8"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 10042,
+      "name": "Catapult Controller",
+      "file_matter": "Models\\Matters\\物品\\技能书\\技能书.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\手抄诗词本.dds",
+      "price": 5000,
+      "shop_price": 18090,
+      "pile_num_max": 10,
+      "tank_id_1": 69925,
+      "tank_id_2": 69926,
+      "tank_id_3": 69953,
+      "tank_id_4": 69956,
+      "tank_id_5": 69954,
+      "tank_id_6": 69957
+    },
+    {
+      "id": 70408,
+      "name": "2021 New Catapult Ticket",
+      "file_matter": "Models\\Matters\\物品\\技能书\\技能书.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\手抄诗词本.dds",
+      "pile_num_max": 1,
+      "proc_type": 16781569
+    }
+  ]
+}

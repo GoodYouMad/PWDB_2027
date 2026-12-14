@@ -1,0 +1,24 @@
+{
+  "list_index": 42,
+  "list_name": "NPC_BUY_SERVICE",
+  "list_type": 42,
+  "item_count": 1,
+  "item_size": 72,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "id_dialog"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 1108,
+      "name": "Trade"
+    }
+  ]
+}

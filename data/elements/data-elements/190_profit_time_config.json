@@ -1,0 +1,25 @@
+{
+  "list_index": 190,
+  "list_name": "PROFIT_TIME_CONFIG",
+  "list_type": 190,
+  "item_count": 1,
+  "item_size": 72,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "upper_limit"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 1735,
+      "name": "收益时间",
+      "upper_limit": 8
+    }
+  ]
+}

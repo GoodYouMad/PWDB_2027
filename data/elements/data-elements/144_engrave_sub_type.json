@@ -1,0 +1,50 @@
+{
+  "list_index": 144,
+  "list_name": "ENGRAVE_SUB_TYPE",
+  "list_type": 144,
+  "item_count": 8,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 4948,
+      "name": "Test"
+    },
+    {
+      "id": 5876,
+      "name": "Realm War 1"
+    },
+    {
+      "id": 5877,
+      "name": "Realm War 2"
+    },
+    {
+      "id": 6226,
+      "name": "Head"
+    },
+    {
+      "id": 6227,
+      "name": "Robe"
+    },
+    {
+      "id": 6228,
+      "name": "Belt"
+    },
+    {
+      "id": 6971,
+      "name": "N/A保镌刻测试用"
+    },
+    {
+      "id": 9463,
+      "name": "n/a测试天书镌刻"
+    }
+  ]
+}

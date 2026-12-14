@@ -1,0 +1,42 @@
+{
+  "list_index": 94,
+  "list_name": "PET_TYPE",
+  "list_type": 94,
+  "item_count": 6,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 8781,
+      "name": "Mount"
+    },
+    {
+      "id": 8782,
+      "name": "Battle Pet"
+    },
+    {
+      "id": 8783,
+      "name": "Synthesize pet"
+    },
+    {
+      "id": 28752,
+      "name": "Summon Monster"
+    },
+    {
+      "id": 28913,
+      "name": "Plant"
+    },
+    {
+      "id": 37698,
+      "name": "Evolving Pet"
+    }
+  ]
+}

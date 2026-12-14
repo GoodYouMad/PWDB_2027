@@ -1,0 +1,26 @@
+{
+  "list_index": 92,
+  "list_name": "GM_GENERATOR_TYPE",
+  "list_type": 92,
+  "item_count": 2,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 6798,
+      "name": "N/ABOSS一组"
+    },
+    {
+      "id": 6800,
+      "name": "N/ABOSS二组"
+    }
+  ]
+}

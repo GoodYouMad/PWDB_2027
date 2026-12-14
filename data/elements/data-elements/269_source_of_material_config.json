@@ -1,0 +1,5206 @@
+{
+  "list_index": 269,
+  "list_name": "SOURCE_OF_MATERIAL_CONFIG",
+  "list_type": 268,
+  "item_count": 673,
+  "item_size": 9952,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "material_id",
+    "material_desc",
+    "source_task_1_id_space",
+    "source_task_1_id",
+    "source_task_1_desc",
+    "source_task_2_id_space",
+    "source_task_2_id",
+    "source_task_2_desc",
+    "source_task_3_id_space",
+    "source_task_3_id",
+    "source_task_3_desc",
+    "source_task_4_id_space",
+    "source_task_4_id",
+    "source_task_4_desc",
+    "source_task_5_id_space",
+    "source_task_5_id",
+    "source_task_5_desc",
+    "source_task_6_id_space",
+    "source_task_6_id",
+    "source_task_6_desc",
+    "source_task_7_id_space",
+    "source_task_7_id",
+    "source_task_7_desc",
+    "source_task_8_id_space",
+    "source_task_8_id",
+    "source_task_8_desc",
+    "source_instance_1_id",
+    "source_instance_1_desc",
+    "source_instance_2_id",
+    "source_instance_2_desc",
+    "source_instance_3_id",
+    "source_instance_3_desc",
+    "source_instance_4_id",
+    "source_instance_4_desc",
+    "source_event_1_id",
+    "source_event_1_desc",
+    "source_event_2_id",
+    "source_event_2_desc",
+    "source_event_3_id",
+    "source_event_3_desc",
+    "source_event_4_id",
+    "source_event_4_desc",
+    "source_event_5_id",
+    "source_event_5_desc",
+    "source_recipe_id_1",
+    "source_recipe_id_2",
+    "source_recipe_id_3",
+    "source_recipe_id_4",
+    "source_recipe_id_5",
+    "source_recipe_id_6",
+    "source_recipe_id_7",
+    "source_recipe_id_8",
+    "source_recipe_desc",
+    "source_qshop",
+    "source_offline_shop",
+    "unk1",
+    "source_box",
+    "unk2"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "wstring:512",
+    "int",
+    "int",
+    "wstring:512",
+    "int",
+    "int",
+    "wstring:512",
+    "int",
+    "int",
+    "wstring:512",
+    "int",
+    "int",
+    "wstring:512",
+    "int",
+    "int",
+    "wstring:512",
+    "int",
+    "int",
+    "wstring:512",
+    "int",
+    "int",
+    "wstring:512",
+    "int",
+    "int",
+    "wstring:512",
+    "int",
+    "wstring:512",
+    "int",
+    "wstring:512",
+    "int",
+    "wstring:512",
+    "int",
+    "wstring:512",
+    "int",
+    "wstring:512",
+    "int",
+    "wstring:512",
+    "int",
+    "wstring:512",
+    "int",
+    "wstring:512",
+    "int",
+    "wstring:512",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "wstring:512",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 2665,
+      "name": "Test Material Yield",
+      "material_desc": "An advanced hear gear that everyone covets. It is said that one can acquire it from the Treasures.",
+      "source_task_1_id": 11486,
+      "source_task_1_desc": "None",
+      "source_task_2_id": 10259,
+      "source_task_2_desc": "None",
+      "source_task_3_desc": "None",
+      "source_task_4_desc": "None",
+      "source_task_5_desc": "None",
+      "source_task_6_desc": "None",
+      "source_task_7_desc": "None",
+      "source_task_8_desc": "None",
+      "source_instance_1_id": 1464,
+      "source_instance_1_desc": "None",
+      "source_instance_2_desc": "None",
+      "source_instance_3_desc": "None",
+      "source_instance_4_desc": "None",
+      "source_event_1_id": 1561,
+      "source_event_1_desc": "None",
+      "source_event_2_desc": "None",
+      "source_event_3_desc": "None",
+      "source_event_4_desc": "None",
+      "source_event_5_desc": "None",
+      "source_recipe_id_1": 8869,
+      "source_recipe_desc": "None",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4142,
+      "name": "Reawakening VI Finger Bead",
+      "material_id": 43955,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4143,
+      "name": "Jaden Crystal",
+      "material_id": 48668,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4144,
+      "name": "★★★Crown of Madness",
+      "material_id": 38256,
+      "material_desc": "An advanced hear gear that everyone covets. It is said that one can acquire it from the Treasures.",
+      "source_event_1_id": 2267,
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4145,
+      "name": "Ringstar Weave: Song",
+      "material_id": 54944,
+      "source_recipe_id_1": 9541,
+      "source_recipe_id_2": 9624
+    },
+    {
+      "id": 4146,
+      "name": "Ringstar Weave: Slash",
+      "material_id": 54945,
+      "source_recipe_id_1": 9542,
+      "source_recipe_id_2": 9625
+    },
+    {
+      "id": 4147,
+      "name": "Ringstar Weave: Slay",
+      "material_id": 54946,
+      "source_recipe_id_1": 9543,
+      "source_recipe_id_2": 9626
+    },
+    {
+      "id": 4148,
+      "name": "Ringstar Weave: Doom",
+      "material_id": 54947,
+      "source_recipe_id_1": 9544,
+      "source_recipe_id_2": 9627
+    },
+    {
+      "id": 4149,
+      "name": "Ringstar Weave: Ruin",
+      "material_id": 54948,
+      "source_recipe_id_1": 9545,
+      "source_recipe_id_2": 9628
+    },
+    {
+      "id": 4150,
+      "name": "Arcstar Dust: Truth",
+      "material_id": 54954,
+      "source_recipe_id_1": 9523,
+      "source_recipe_id_2": 9620
+    },
+    {
+      "id": 4151,
+      "name": "Arcstar Dust: Mind",
+      "material_id": 54955,
+      "source_recipe_id_1": 9524,
+      "source_recipe_id_2": 9621
+    },
+    {
+      "id": 4152,
+      "name": "Arcstar Dust: Ether",
+      "material_id": 54956,
+      "source_recipe_id_1": 9525,
+      "source_recipe_id_2": 9622
+    },
+    {
+      "id": 4153,
+      "name": "Arcstar Dust: Divine",
+      "material_id": 54957,
+      "source_recipe_id_1": 9526,
+      "source_recipe_id_2": 9623
+    },
+    {
+      "id": 4154,
+      "name": "Arigora Coin",
+      "material_id": 53423,
+      "source_event_1_id": 4649,
+      "source_event_1_desc": "Enter the Colosseum and complete weekly quests to win this item."
+    },
+    {
+      "id": 4155,
+      "name": "Ringstar Weave: Song",
+      "material_id": 54949,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Aurora Ringstar Weave Piece to trade for Ringstar Weave Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_recipe_id_1": 9546,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4156,
+      "name": "Ringstar Weave: Slash",
+      "material_id": 54950,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Aurora Ringstar Weave Piece to trade for Ringstar Weave Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_recipe_id_1": 9547,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4157,
+      "name": "Ringstar Weave: Slay",
+      "material_id": 54951,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Aurora Ringstar Weave Piece to trade for Ringstar Weave Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_recipe_id_1": 9548,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4158,
+      "name": "Ringstar Weave: Doom",
+      "material_id": 54952,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Aurora Ringstar Weave Piece to trade for Ringstar Weave Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_recipe_id_1": 9549,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4159,
+      "name": "Ringstar Weave: Ruin",
+      "material_id": 54953,
+      "source_recipe_id_1": 9550,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4160,
+      "name": "Arcstar Dust: Truth",
+      "material_id": 54958,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Aurora Arcstar Dust Piece to trade for Arcstar Dust Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_recipe_id_1": 9527,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4161,
+      "name": "Arcstar Dust: Mind",
+      "material_id": 54959,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Aurora Arcstar Dust Piece to trade for Arcstar Dust Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_recipe_id_1": 9528,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4162,
+      "name": "Arcstar Dust: Ether",
+      "material_id": 54960,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Aurora Arcstar Dust Piece to trade for Arcstar Dust Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_recipe_id_1": 9529,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4163,
+      "name": "Arcstar Dust: Divine",
+      "material_id": 54961,
+      "source_recipe_id_1": 9530,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4164,
+      "name": "Star's Culmination Ring",
+      "material_id": 54962,
+      "material_desc": "Star's Culmination Ring Token will be automatically converted into Star's Culmination Ring when acquired. View the following crafting instructions for details.",
+      "source_recipe_id_1": 9522
+    },
+    {
+      "id": 4165,
+      "name": "Dragonbreath Fragment",
+      "material_id": 50245,
+      "source_task_1_id": 35517,
+      "source_task_1_desc": "You can take the quest from Vyn Yen, the Warrior. Complete the quest to get 5 Dragonbreath Fragments. (Pre-requisite quest: The Legend of Elysium)",
+      "source_recipe_id_1": 8869
+    },
+    {
+      "id": 4166,
+      "name": "Skyhigh: Blood Spirit Stone",
+      "material_id": 50246,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Elysium Treasure Piece to trade for Elysium Mystery Treasure from Assistant Wang Tsai, and open it to get the materials.",
+      "source_recipe_id_2": 8892
+    },
+    {
+      "id": 4167,
+      "name": "Dull Gold-plated Iron",
+      "material_id": 50252,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Elysium Treasure Piece to trade for Elysium Mystery Treasure from Assistant Wang Tsai, and open it to get the materials.",
+      "source_recipe_id_2": 8893
+    },
+    {
+      "id": 4168,
+      "name": "Dull Ether Jade",
+      "material_id": 50258,
+      "source_instance_1_id": 2283,
+      "source_instance_1_desc": "You can obtain bound Dull Ether Jade from Daily Quests or Weekly Quests instances.",
+      "source_recipe_id_1": 8874,
+      "source_recipe_id_2": 8888
+    },
+    {
+      "id": 4169,
+      "name": "Dull Profaned Wood",
+      "material_id": 50260,
+      "source_recipe_id_1": 8876,
+      "source_recipe_id_2": 8889
+    },
+    {
+      "id": 4170,
+      "name": "Dull Zenith Skull",
+      "material_id": 50262,
+      "source_instance_1_id": 2283,
+      "source_instance_1_desc": "You can have chance to obtain one by completing the quest from Reclusive Elder inside the Uncharted Paradise.",
+      "source_recipe_id_1": 8890,
+      "source_recipe_id_2": 11233
+    },
+    {
+      "id": 4171,
+      "name": "Dull Draconic Essence",
+      "material_id": 50264,
+      "source_recipe_id_1": 8878,
+      "source_recipe_id_2": 8891
+    },
+    {
+      "id": 4172,
+      "name": "Dull Jagged Bloodstone Shard",
+      "material_id": 50248,
+      "source_recipe_id_1": 8870,
+      "source_recipe_id_2": 8882
+    },
+    {
+      "id": 4173,
+      "name": "Dull Jagged Iron Shard",
+      "material_id": 50254,
+      "source_recipe_id_1": 8872,
+      "source_recipe_id_2": 8885
+    },
+    {
+      "id": 4174,
+      "name": "Dull Ether Jade",
+      "material_id": 50259,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Elysium Treasure Piece to trade for Elysium Mystery Treasure from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 2283,
+      "source_instance_1_desc": "Complete instances to have a chance to obtain it.",
+      "source_instance_2_id": 2577,
+      "source_instance_2_desc": "Complete instances to have a chance to obtain it.",
+      "source_recipe_id_1": 8875,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4175,
+      "name": "Dull Profaned Wood",
+      "material_id": 50261,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Elysium Treasure Piece to trade for Elysium Mystery Treasure from Assistant Wang Tsai, and open it to get the materials.",
+      "source_recipe_id_1": 8775,
+      "source_recipe_id_2": 8877,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4176,
+      "name": "Dull Zenith Skull",
+      "material_id": 50263,
+      "source_instance_1_id": 2283,
+      "source_instance_1_desc": "Randomly looted from instances.",
+      "source_recipe_id_1": 8773,
+      "source_recipe_id_2": 8774,
+      "source_recipe_id_3": 9354,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4177,
+      "name": "Dull Draconic Essence",
+      "material_id": 50265,
+      "source_recipe_id_1": 8772,
+      "source_recipe_id_2": 8879,
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4178,
+      "name": "Dull Rough Bloodstone Shard",
+      "material_id": 50250,
+      "source_instance_1_id": 2283,
+      "source_instance_1_desc": "Complete Daily Quest instances to obtain this item.",
+      "source_recipe_id_1": 8883
+    },
+    {
+      "id": 4179,
+      "name": "Dull Rough Iron Shard",
+      "material_id": 50256,
+      "source_instance_1_id": 2283,
+      "source_instance_1_desc": "Complete Daily Quest instances to obtain this item.",
+      "source_recipe_id_1": 8886
+    },
+    {
+      "id": 4180,
+      "name": "Sigil of Nightbloom",
+      "material_id": 50237,
+      "source_task_1_id": 34993,
+      "source_task_1_desc": "You can check the Collection quests in your Homestead Quest window. Many quests reward with this item. (Only viewable in Homestead Quest window.)"
+    },
+    {
+      "id": 4181,
+      "name": "Dragonbreath Sigil",
+      "material_id": 50239,
+      "source_task_1_id": 35173,
+      "source_task_1_desc": "You can check the Collection quests in your Homestead Quest window. Many quests reward with this item. (Only viewable in Homestead Quest window.)"
+    },
+    {
+      "id": 4182,
+      "name": "Sigil of Elysium",
+      "material_id": 50238,
+      "source_task_1_id": 35113,
+      "source_task_1_desc": "You can check the Collection quests in your Homestead Quest window. Many quests reward with this item. (Only viewable in Homestead Quest window.)"
+    },
+    {
+      "id": 4183,
+      "name": "Token of Tenacity",
+      "material_id": 50242,
+      "source_event_1_id": 2267
+    },
+    {
+      "id": 4184,
+      "name": "Token of Passion",
+      "material_id": 50244,
+      "source_event_1_id": 2267
+    },
+    {
+      "id": 4185,
+      "name": "Dull Rough Bloodstone Shard",
+      "material_id": 50251,
+      "source_instance_1_id": 2283,
+      "source_instance_1_desc": "Complete instances to have a chance to obtain it.",
+      "source_instance_2_id": 2577,
+      "source_instance_2_desc": "Complete instances to have a chance to obtain it.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4186,
+      "name": "Dull Rough Iron Shard",
+      "material_id": 50257,
+      "source_instance_1_id": 2283,
+      "source_instance_1_desc": "Complete instances to have a chance to obtain it.",
+      "source_instance_2_id": 2577,
+      "source_instance_2_desc": "Complete instances to have a chance to obtain it.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4187,
+      "name": "Dull Jagged Bloodstone Shard",
+      "material_id": 50249,
+      "source_recipe_id_1": 8871,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4188,
+      "name": "Dull Jagged Iron Shard",
+      "material_id": 50255,
+      "source_recipe_id_1": 8873,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4189,
+      "name": "Dull Zenith Skull Shard",
+      "material_id": 51678,
+      "source_instance_1_id": 2283,
+      "source_instance_1_desc": "Complete Deicide Mode to win this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4190,
+      "name": "Medal of Glory",
+      "material_id": 28350,
+      "source_event_1_id": 2102,
+      "source_event_1_desc": "Besides, there is also a chance to get it from cross-server tournament.",
+      "source_recipe_id_1": 8776,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4191,
+      "name": "General Summer's Token",
+      "material_id": 28641,
+      "source_event_1_id": 2102,
+      "source_recipe_id_1": 4772,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4192,
+      "name": "Summerwind Token",
+      "material_id": 33037,
+      "source_recipe_id_1": 5142,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4193,
+      "name": "Sovereign's Seal",
+      "material_id": 36673,
+      "material_desc": "There is a chance to get one from the Perfect Golden Chest, which can be crafted by using Perfect Gold Note. Perfect Gold Note can be obtained from the New Chapter of Revelation events (consists of four activities). Check the Event Calendar for details.",
+      "source_event_1_id": 2102,
+      "source_event_1_desc": "Participate this event and win the Dragonlord Treasure. Open it and you will have a chance to obtain it.",
+      "source_event_2_id": 1561,
+      "source_event_3_id": 4651,
+      "source_event_3_desc": "This event consists of multiple activities (Neverfall Onslaught, Scholarly Challenge, Dreamweaver Treasure Hunt, Airship Race). Each week, the rewards will rotate between Perfect Gold Notes and Perfect Silver Notes. Check the Event Calendar for details.",
+      "source_recipe_id_1": 5618,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4194,
+      "name": "Orihalcum",
+      "material_id": 36674,
+      "material_desc": "There is a chance to get one from the Perfect Golden Chest, which can be crafted by using Perfect Gold Note. Perfect Gold Note can be obtained from the New Chapter of Revelation events (consists of four activities). Check the Event Calendar for details.",
+      "source_event_1_id": 1561,
+      "source_event_2_id": 4651,
+      "source_event_2_desc": "This event consists of multiple activities (Neverfall Onslaught, Scholarly Challenge, Dreamweaver Treasure Hunt, Airship Race). Each week, the rewards will rotate between Perfect Gold Notes and Perfect Silver Notes. Check the Event Calendar for details.",
+      "source_recipe_id_1": 5617,
+      "source_recipe_id_2": 6132
+    },
+    {
+      "id": 4195,
+      "name": "Supply Tokens",
+      "material_id": 36343,
+      "material_desc": "Players can win this item in Nation War for their performances. They can also use Gold Blade Token at their Quartermaster in Northern Realm to trade for this item.",
+      "source_event_1_id": 1561
+    },
+    {
+      "id": 4196,
+      "name": "Perfect·Token of Best Luck",
+      "material_id": 24722,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4197,
+      "name": "Wedding Candy",
+      "material_id": 16160,
+      "source_recipe_id_1": 2154,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4198,
+      "name": "Wine of Wishes",
+      "material_id": 16163,
+      "source_recipe_id_1": 4133,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4199,
+      "name": "Perfect·Token of Luck",
+      "material_id": 24721,
+      "source_recipe_id_1": 6268,
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4200,
+      "name": "Lucky Coin",
+      "material_id": 39872,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4201,
+      "name": "Mysterious Chip",
+      "material_id": 19277,
+      "material_desc": "Mysterious Chip Box and Mysterious Chip Pack. There is also a chance to get it from all sorts of festival events.",
+      "source_task_1_id": 37120,
+      "source_task_1_desc": "Gold Hunt Quests reward with this item. Check the Head Hunters in all main cities for details.",
+      "source_instance_1_id": 2103,
+      "source_instance_1_desc": "Remember to wash face.",
+      "source_recipe_id_1": 4900,
+      "source_qshop": 1
+    },
+    {
+      "id": 4202,
+      "name": "Mysterious Chip Box",
+      "material_id": 47279,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4203,
+      "name": "Mysterious Chips",
+      "material_id": 21049,
+      "source_recipe_id_1": 3956,
+      "source_recipe_id_2": 5994,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4204,
+      "name": "Divine Honor of the Void",
+      "material_id": 29718,
+      "source_task_1_id": 22818,
+      "source_task_1_desc": "Divine Quests reward with this item. This quest is a part of many Divine Quests. Check the Divine Emissary of Shadow for details."
+    },
+    {
+      "id": 4205,
+      "name": "Warsoul: Ksitigarbha",
+      "material_id": 21115,
+      "source_instance_1_id": 2103,
+      "source_instance_1_desc": "Challenge the Heavenfall Temple to obtain it.",
+      "source_recipe_id_1": 3250,
+      "source_recipe_id_3": 5873,
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4206,
+      "name": "Warsoul: Vajra",
+      "material_id": 21117,
+      "source_instance_1_id": 2103,
+      "source_instance_1_desc": "Challenge the Heavenfall Temple to obtain it.",
+      "source_recipe_id_1": 3251,
+      "source_recipe_id_3": 5874,
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4207,
+      "name": "Warsoul: Samantabhadra",
+      "material_id": 21119,
+      "source_instance_1_id": 2103,
+      "source_instance_1_desc": "Challenge the Heavenfall Temple to obtain it.",
+      "source_recipe_id_1": 3252,
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4208,
+      "name": "Warsoul: Manjusri",
+      "material_id": 21121,
+      "source_instance_1_id": 2103,
+      "source_instance_1_desc": "Challenge the Heavenfall Temple to obtain it.",
+      "source_recipe_id_1": 3253,
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4209,
+      "name": "Warsoul: Arkarsja",
+      "material_id": 21123,
+      "source_instance_1_id": 2103,
+      "source_instance_1_desc": "Challenge the Heavenfall Temple to obtain it.",
+      "source_recipe_id_1": 3254,
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4210,
+      "name": "Warsoul: Jakari",
+      "material_id": 21125,
+      "source_instance_1_id": 2103,
+      "source_instance_1_desc": "Challenge the Heavenfall Temple to obtain it.",
+      "source_recipe_id_1": 3255,
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4211,
+      "name": "Warsoul: Avalokites",
+      "material_id": 21127,
+      "source_instance_1_id": 2103,
+      "source_instance_1_desc": "Challenge the Heavenfall Temple to obtain it.",
+      "source_recipe_id_1": 3256,
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4212,
+      "name": "Warsoul Weapon: Cirruslord",
+      "material_id": 21192,
+      "source_recipe_id_1": 3321,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4213,
+      "name": "Warsoul: Crescentic Sharpness",
+      "material_id": 21193,
+      "source_recipe_id_1": 3322,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4214,
+      "name": "Warsoul: Peachblossom Ritualist",
+      "material_id": 21194,
+      "source_recipe_id_1": 3323,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4215,
+      "name": "Warsoul: Brothers of Fear",
+      "material_id": 21195,
+      "source_recipe_id_1": 3324,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4216,
+      "name": "Warsoul: Arch Devil's Touch",
+      "material_id": 21196,
+      "source_recipe_id_1": 3325,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4217,
+      "name": "Warsoul Weapon: Abysmal Tides",
+      "material_id": 21197,
+      "source_recipe_id_1": 3326,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4218,
+      "name": "Warsoul Weapon: Heroic Pride",
+      "material_id": 21198,
+      "source_recipe_id_1": 3327,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4219,
+      "name": "Warsoul: Single Butterfly",
+      "material_id": 21199,
+      "source_recipe_id_1": 3328,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4220,
+      "name": "Warsoul Weapon: Tyreseus Power",
+      "material_id": 21200,
+      "source_recipe_id_1": 3329,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4221,
+      "name": "Warsoul Weapon: Mysto Caster",
+      "material_id": 21201,
+      "source_recipe_id_1": 3330,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4222,
+      "name": "Warsoul: Flowing Stardust",
+      "material_id": 21202,
+      "source_recipe_id_1": 3331,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4223,
+      "name": "Grand Commander's Order",
+      "material_id": 45921,
+      "source_event_1_id": 2102,
+      "source_event_1_desc": "Participate this event and win the Dragonlord Treasure. Open it and you will have a chance to obtain the Grand Commander's Order.",
+      "source_recipe_id_1": 7585,
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4224,
+      "name": "Warsoul: Ksitigarbha Fragment",
+      "material_id": 21114,
+      "source_recipe_id_1": 3257,
+      "source_recipe_id_2": 3303,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4225,
+      "name": "Warsoul: Vajra Fragment",
+      "material_id": 21116,
+      "source_recipe_id_1": 3268,
+      "source_recipe_id_2": 3304,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4226,
+      "name": "Warsoul: Samantabhadra Fragment",
+      "material_id": 21118,
+      "source_recipe_id_1": 3274,
+      "source_recipe_id_2": 3305,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4227,
+      "name": "Warsoul: Manjusri Fragment",
+      "material_id": 21120,
+      "source_recipe_id_1": 3283,
+      "source_recipe_id_2": 3306,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4228,
+      "name": "Warsoul: Arkarsja Fragment",
+      "material_id": 21122,
+      "source_recipe_id_1": 3285,
+      "source_recipe_id_2": 3307,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4229,
+      "name": "Warsoul: Jakari Fragment",
+      "material_id": 21124,
+      "source_recipe_id_1": 3286,
+      "source_recipe_id_2": 3308,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4230,
+      "name": "Warsoul: Avalokites Fragment",
+      "material_id": 21126,
+      "source_recipe_id_1": 3287,
+      "source_recipe_id_2": 3309,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4231,
+      "name": "Corona Emblem",
+      "material_id": 33941,
+      "material_desc": "Can be purchased from Stargazer Kin Soz using Corona Merit x1.\\rThe item needed to Reshape and Reforge Corona weapons and armors."
+    },
+    {
+      "id": 4232,
+      "name": "Luminance Emblem",
+      "material_id": 33947,
+      "material_desc": "Can be purchased from Knight Inuwen using Luminance Merit x1.\\rThe item needed to Reshape and Reforge Luminance weapons and armors."
+    },
+    {
+      "id": 4233,
+      "name": "Shroud Emblem",
+      "material_id": 33946,
+      "material_desc": "Can be purchased from Knight Synea using Shroud Merit x1.\\rThe item needed to Reshape and Reforge Shroud weapons and armors."
+    },
+    {
+      "id": 4234,
+      "name": "★★Arcanic Muse Bracers",
+      "material_id": 33497,
+      "material_desc": "Purchased from Taomaster Kyno using Corona Merit x80.\r\n"
+    },
+    {
+      "id": 4235,
+      "name": "★★Abyssal Bracers",
+      "material_id": 33498,
+      "material_desc": "Purchased from Tactician Mur using Luminance Merit x80.\r\n"
+    },
+    {
+      "id": 4236,
+      "name": "★★Omniscient Bracers",
+      "material_id": 33499,
+      "material_desc": "Purchased from Craftsman Yurin using Shroud Merit x80.\r\n"
+    },
+    {
+      "id": 4237,
+      "name": "★★Arcanic Muse Pants",
+      "material_id": 33500,
+      "material_desc": "Purchased from Stargazer Kin Soz using Corona Merit x110."
+    },
+    {
+      "id": 4238,
+      "name": "★★Abyssal Leggings",
+      "material_id": 33501,
+      "material_desc": "Purchased from Knight Inuwen using Corona Merit x110."
+    },
+    {
+      "id": 4239,
+      "name": "★★Omniscient Greaves",
+      "material_id": 33502,
+      "material_desc": "Purchased from Knight Synea using Shroud Merit x110."
+    },
+    {
+      "id": 4240,
+      "name": "★★Arcanic Muse Robe",
+      "material_id": 33503,
+      "material_desc": "Purchased from Stargazer Kin Soz using Corona Merit x110."
+    },
+    {
+      "id": 4241,
+      "name": "★★Abyssal Armor",
+      "material_id": 33504,
+      "material_desc": "Purchased from Knight Inuwen using Corona Merit x110."
+    },
+    {
+      "id": 4242,
+      "name": "★★Omniscient Plate",
+      "material_id": 33505,
+      "material_desc": "Purchased from Knight Synea using Shroud Merit x110."
+    },
+    {
+      "id": 4243,
+      "name": "★★Arcanic Muse Boots",
+      "material_id": 33506,
+      "material_desc": "Purchased from Taomaster Kyno using Corona Merit x80.\r\n"
+    },
+    {
+      "id": 4244,
+      "name": "★★Abyssal Boots",
+      "material_id": 33507,
+      "material_desc": "Purchased from Tactician Mur using Luminance Merit x80."
+    },
+    {
+      "id": 4245,
+      "name": "★★Omniscient Boots",
+      "material_id": 33508,
+      "material_desc": "Purchased from Craftsman Yurin using Shroud Merit x80."
+    },
+    {
+      "id": 4246,
+      "name": "★★Arcanic Muse Cap",
+      "material_id": 33509,
+      "material_desc": "Purchased from Stargazer Kin Soz using Corona Merit x110."
+    },
+    {
+      "id": 4247,
+      "name": "★★Abyssal Helm",
+      "material_id": 33510,
+      "material_desc": "Purchased from Knight Inuwen using Corona Merit x110."
+    },
+    {
+      "id": 4248,
+      "name": "★★Omniscient Helm",
+      "material_id": 33511,
+      "material_desc": "Purchased from Knight Synea using Shroud Merit x110."
+    },
+    {
+      "id": 4249,
+      "name": "★★Blades of Bloodlust: Sky",
+      "material_id": 33529,
+      "material_desc": "Purchased from Stargazer Kin Soz using Corona Merit x300."
+    },
+    {
+      "id": 4250,
+      "name": "★★Salvific Spear: Sky",
+      "material_id": 33530,
+      "material_desc": "Purchased from Knight Inuwen using Corona Merit x300."
+    },
+    {
+      "id": 4251,
+      "name": "★★Crystallus Cleavers: Sky",
+      "material_id": 33531,
+      "material_desc": "Purchased from Knight Inuwen using Corona Merit x300."
+    },
+    {
+      "id": 4252,
+      "name": "★★Hexsphere of Honor: Sky",
+      "material_id": 33532,
+      "material_desc": "Purchased from Knight Synea using Shroud Merit x300."
+    },
+    {
+      "id": 4253,
+      "name": "★★Enchanted Edge: Sky",
+      "material_id": 33533,
+      "material_desc": "Purchased from Knight Synea using Shroud Merit x300."
+    },
+    {
+      "id": 4254,
+      "name": "★★Hellfire Hatchets: Sky",
+      "material_id": 33534,
+      "material_desc": "Purchased from Knight Inuwen using Corona Merit x300."
+    },
+    {
+      "id": 4255,
+      "name": "★★Seraphic Shooter: Sky",
+      "material_id": 33535,
+      "material_desc": "Purchased from Stargazer Kin Soz using Corona Merit x300."
+    },
+    {
+      "id": 4256,
+      "name": "★★Celestial Skyshaker",
+      "material_id": 44944,
+      "material_desc": "Purchased from Stargazer Kin Soz using Corona Merit x300."
+    },
+    {
+      "id": 4257,
+      "name": "★★Celestial Heavenbane",
+      "material_id": 45027,
+      "material_desc": "Purchased from Knight Synea using Shroud Merit x300."
+    },
+    {
+      "id": 4258,
+      "name": "Skypool Scriptures",
+      "material_id": 45922,
+      "source_instance_1_id": 1882,
+      "source_instance_1_desc": "Complete Daily Quest instances to obtain.",
+      "source_instance_2_id": 1478,
+      "source_instance_2_desc": "Complete Daily Quest instances to obtain, from the Inconsistent Chest.",
+      "source_recipe_id_1": 7732
+    },
+    {
+      "id": 4259,
+      "name": "Earthbless Tome",
+      "material_id": 45923,
+      "material_desc": "Used in the Shade's Embrace forges to Reshape or Reforge Penumbra Armors.",
+      "source_instance_1_id": 1882,
+      "source_instance_1_desc": "Complete Daily Quest instances to obtain.",
+      "source_recipe_id_1": 7731
+    },
+    {
+      "id": 4260,
+      "name": "Ancient Transcript",
+      "material_id": 45349,
+      "source_task_1_id": 20604,
+      "source_task_1_desc": "Acquired from the Coming of Age quests. If you can't find anything from the query, which means you do not meet the conditions to take this quest, just keep and eye on your quest menu.",
+      "source_instance_1_id": 1882,
+      "source_instance_1_desc": "Complete Daily Quest instances to obtain."
+    },
+    {
+      "id": 4261,
+      "name": "Earthbound Stamen",
+      "material_id": 45350,
+      "source_task_1_id": 20681,
+      "source_task_1_desc": "Acquired by completing the Coming of Age quests.",
+      "source_instance_1_id": 1882,
+      "source_instance_1_desc": "Complete Daily Quest instances to obtain.",
+      "source_instance_2_id": 1477,
+      "source_instance_2_desc": "Complete Daily Quest instances to obtain."
+    },
+    {
+      "id": 4262,
+      "name": "Original Lore",
+      "material_id": 45351,
+      "source_task_1_id": 3122,
+      "source_task_2_id": 27506,
+      "source_task_2_desc": "Side Quests available to LV68-LV78 players.",
+      "source_instance_1_id": 1882,
+      "source_instance_1_desc": "Complete Daily Quest instances to obtain."
+    },
+    {
+      "id": 4263,
+      "name": "Heartward Jade",
+      "material_id": 45352,
+      "source_instance_1_id": 1882,
+      "source_instance_1_desc": "Complete Daily Quest instances to obtain."
+    },
+    {
+      "id": 4264,
+      "name": "Skyhidden Scroll",
+      "material_id": 45353,
+      "source_instance_1_id": 1882,
+      "source_instance_1_desc": "Complete Daily Quest instances to obtain."
+    },
+    {
+      "id": 4265,
+      "name": "Mindcrusher Claw",
+      "material_id": 45354,
+      "source_instance_1_id": 1882,
+      "source_instance_1_desc": "Complete Daily Quest instances to obtain."
+    },
+    {
+      "id": 4266,
+      "name": "Songflow Ringstone",
+      "material_id": 45676,
+      "material_desc": "Crafting Recipe 2 NPC Dreamspace can be found in Quicksand Maze.",
+      "source_instance_1_id": 1881,
+      "source_instance_1_desc": "Complete Daily Quest instances to obtain.",
+      "source_recipe_id_1": 7154,
+      "source_recipe_id_2": 8173
+    },
+    {
+      "id": 4267,
+      "name": "Kunwoo Blade",
+      "material_id": 45677,
+      "source_instance_1_id": 1881,
+      "source_instance_1_desc": "Complete Daily Quest instances to obtain.",
+      "source_instance_2_id": 2103,
+      "source_instance_2_desc": "Complete Heavenfall Temple's boss fight and you will have a chance to get it.",
+      "source_recipe_id_1": 7156,
+      "source_recipe_id_2": 8179
+    },
+    {
+      "id": 4268,
+      "name": "Benevolence Seal",
+      "material_id": 45678,
+      "material_desc": "Crafting Recipe 2 NPC Dreamspace can be found in Quicksand Maze.",
+      "source_instance_1_id": 1881,
+      "source_instance_1_desc": "Complete Daily Quest instances to obtain.",
+      "source_instance_2_id": 2103,
+      "source_instance_2_desc": "Complete Heavenfall Temple's boss fight and you will have a chance to get it.",
+      "source_recipe_id_1": 7157,
+      "source_recipe_id_2": 8176
+    },
+    {
+      "id": 4269,
+      "name": "Strongwind Badge",
+      "material_id": 45680,
+      "material_desc": "Crafting Recipe 2 NPC Dreamspace can be found in Quicksand Maze.",
+      "source_instance_1_id": 1881,
+      "source_instance_1_desc": "Complete Daily Quest instances to obtain.",
+      "source_instance_2_id": 2103,
+      "source_instance_2_desc": "Complete Heavenfall Temple's boss fight and you will have a chance to get it.",
+      "source_recipe_id_1": 7159,
+      "source_recipe_id_2": 8177
+    },
+    {
+      "id": 4270,
+      "name": "Songflow Ringstone",
+      "material_id": 45671,
+      "source_recipe_id_1": 7140,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4271,
+      "name": "Kunwoo Blade",
+      "material_id": 45672,
+      "source_recipe_id_1": 7141,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4272,
+      "name": "Benevolence Seal",
+      "material_id": 45673,
+      "source_recipe_id_1": 7142,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4273,
+      "name": "Strongwind Badge",
+      "material_id": 45675,
+      "source_recipe_id_1": 7144,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4274,
+      "name": "Dim Songflow Ringstone",
+      "material_id": 45993,
+      "source_instance_1_id": 1881,
+      "source_instance_1_desc": "Complete instances to have a chance to obtain it.",
+      "source_instance_2_id": 2577,
+      "source_instance_2_desc": "Complete instances to have a chance to obtain it.",
+      "unk2": 1
+    },
+    {
+      "id": 4275,
+      "name": "Dim Kunwoo Blade",
+      "material_id": 45994,
+      "source_instance_1_id": 1881,
+      "source_instance_1_desc": "Complete instances to have a chance to obtain it.",
+      "unk2": 1
+    },
+    {
+      "id": 4276,
+      "name": "Dim Benevolence Seal",
+      "material_id": 45995,
+      "source_instance_1_id": 1881,
+      "source_instance_1_desc": "Complete instances to have a chance to obtain it.",
+      "unk2": 1
+    },
+    {
+      "id": 4277,
+      "name": "Dim Strongwind Badge",
+      "material_id": 45997,
+      "source_instance_1_id": 1881,
+      "source_instance_1_desc": "Complete instances to have a chance to obtain it.",
+      "unk2": 1
+    },
+    {
+      "id": 4278,
+      "name": "Golden Splendor",
+      "material_id": 45681,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4279,
+      "name": "Dustfall Relic",
+      "material_id": 48669,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4280,
+      "name": "Dustfall Artifact",
+      "material_id": 51167,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4281,
+      "name": "War Avatar Pack: A",
+      "material_id": 41070,
+      "material_desc": "There is a chance to get one from Perfect Silver Chest, which can be crafted by using Perfect Silver Note. Perfect Silver Note can be obtained from the New Chapter of Revelation events (consists of four activities). Check the Event Calendar for details.",
+      "source_task_1_id": 33291,
+      "source_task_1_desc": "Complete the Main Quests for Boundary features to acquire. (Only viewable from the Quest Menu.)",
+      "source_task_2_id": 37147,
+      "source_task_2_desc": "Complete the Millennium War questline to acquire. (Only viewable in the Quest Menu after completing the Western Continent Main Quests.)",
+      "source_instance_1_id": 2103,
+      "source_instance_1_desc": "Randomly looted from Heavenfall Temple.",
+      "source_instance_2_id": 4651,
+      "source_instance_2_desc": "This event consists of multiple activities (Neverfall Onslaught, Scholarly Challenge, Dreamweaver Treasure Hunt, Airship Race). Each week, the rewards will rotate between Perfect Gold Notes and Perfect Silver Notes. Check the Event Calendar for details.",
+      "source_recipe_id_1": 6559,
+      "source_recipe_id_2": 9531,
+      "source_recipe_id_3": 8771,
+      "source_recipe_id_4": 11222
+    },
+    {
+      "id": 4282,
+      "name": "War Avatar Pack: B",
+      "material_id": 41071,
+      "source_task_1_id": 30143,
+      "source_task_1_desc": "Complete the Main Quests for Reawakening features to acquire. (Only viewable from the Quest Menu.)",
+      "source_task_2_id": 31275,
+      "source_task_2_desc": "Complete the Main Quests for Boundary features to acquire. (Only viewable from the Quest Menu.)",
+      "source_instance_1_id": 2103,
+      "source_instance_1_desc": "Randomly looted from Heavenfall Temple.",
+      "source_recipe_id_1": 6558
+    },
+    {
+      "id": 4283,
+      "name": "War Avatar Pack: C",
+      "material_id": 41072,
+      "source_recipe_id_1": 6561,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4284,
+      "name": "War Avatar Pack: C",
+      "material_id": 42172,
+      "material_desc": "Acquired from various events and instances.",
+      "source_task_1_id": 30106,
+      "source_task_1_desc": "Complete the Main Quests for Reawakening features to acquire. (Only viewable from the Quest Menu.)",
+      "source_task_2_id": 35010,
+      "source_task_2_desc": "Please check the Collection quests in your homestead. The reward Homestead Treasure Sack has a chance to contain one. (Only viewable from the Collection Homestead Quest section. )",
+      "source_instance_1_id": 2103,
+      "source_instance_1_desc": "Randomly looted from Heavenfall Temple.",
+      "source_recipe_id_1": 11221,
+      "source_recipe_id_2": 10077
+    },
+    {
+      "id": 4285,
+      "name": "War Avatar Pack: S",
+      "material_id": 42202,
+      "material_desc": "There is a chance to get one from the Perfect Golden Chest, which can be crafted by using Perfect Gold Note. Perfect Gold Note can be obtained from the New Chapter of Revelation events (consists of four activities). Check the Event Calendar for details.",
+      "source_event_1_id": 4651,
+      "source_event_1_desc": "This event consists of multiple activities (Neverfall Onslaught, Scholarly Challenge, Dreamweaver Treasure Hunt, Airship Race). Each week, the rewards will rotate between Perfect Gold Notes and Perfect Silver Notes. Check the Event Calendar for details.",
+      "source_recipe_id_1": 6560,
+      "source_recipe_id_2": 8075,
+      "source_recipe_id_3": 8076
+    },
+    {
+      "id": 4286,
+      "name": "War Avatar Battle Chest",
+      "material_id": 48182,
+      "source_recipe_id_1": 8056,
+      "source_recipe_id_2": 8062
+    },
+    {
+      "id": 4287,
+      "name": "War Avatar Longevity Chest",
+      "material_id": 48183,
+      "source_recipe_id_1": 8057,
+      "source_recipe_id_2": 8063
+    },
+    {
+      "id": 4288,
+      "name": "War Avatar Durability Chest",
+      "material_id": 48184,
+      "source_recipe_id_1": 8058,
+      "source_recipe_id_2": 8064
+    },
+    {
+      "id": 4289,
+      "name": "War Avatar Soulprime Chest",
+      "material_id": 48185,
+      "source_recipe_id_1": 8059,
+      "source_recipe_id_2": 8065
+    },
+    {
+      "id": 4290,
+      "name": "War Avatar Lifeprime Chest",
+      "material_id": 48186,
+      "source_recipe_id_1": 8060,
+      "source_recipe_id_2": 8066
+    },
+    {
+      "id": 4291,
+      "name": "War Avatar Destroyer Chest",
+      "material_id": 48187,
+      "source_recipe_id_1": 8061,
+      "source_recipe_id_2": 8067
+    },
+    {
+      "id": 4292,
+      "name": "Shiny Flowsilver Coin",
+      "material_id": 41374,
+      "material_desc": "Flowsilver Palace Judgment/Deicide -> Flowsilver Princess Token; it +5 Golden Splendor = Flowsilver Princess Treasure; it -> Flowsilver Kill Order and Shiny Flowsilver Coin x100. Flowsilver Kill Order + Golden Splendor x50 = Shiny Flowsilver Coin x1000.",
+      "source_task_1_id": 30316,
+      "source_task_1_desc": "From the Primal World Daily Quests.",
+      "source_task_2_id": 30309,
+      "source_task_2_desc": "From the Primal World Daily Quests.",
+      "source_instance_1_id": 1564,
+      "source_instance_1_desc": "Complete Flowsilver Palace at any mode to acquire.",
+      "source_recipe_id_1": 6565
+    },
+    {
+      "id": 4293,
+      "name": "Token of Valiancy",
+      "material_id": 50243,
+      "source_event_1_id": 2267
+    },
+    {
+      "id": 4294,
+      "name": "Token of Might",
+      "material_id": 50241,
+      "source_event_1_id": 2267
+    },
+    {
+      "id": 4295,
+      "name": "War Avatar Catalyst",
+      "material_id": 42226,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4296,
+      "name": "War Avatar Order",
+      "material_id": 48188,
+      "source_task_1_id": 19965,
+      "source_task_1_desc": "LV100+ Gold Hunt Quests reward with this item. Check the Head Hunters in all main cities for details.",
+      "source_instance_1_id": 2103,
+      "source_instance_1_desc": "Complete instances to have a chance to obtain.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4297,
+      "name": "Lesser War Avatar Plate",
+      "material_id": 48348,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1
+    },
+    {
+      "id": 4298,
+      "name": "Minor War Avatar Plate",
+      "material_id": 48349,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1
+    },
+    {
+      "id": 4299,
+      "name": "Major War Avatar Plate",
+      "material_id": 48350,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1
+    },
+    {
+      "id": 4300,
+      "name": "Greater War Avatar Plate",
+      "material_id": 48351,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1
+    },
+    {
+      "id": 4301,
+      "name": "War Avatar Pouch",
+      "material_id": 48353,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1
+    },
+    {
+      "id": 4302,
+      "name": "War Avatar Essence",
+      "material_id": 48189,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4303,
+      "name": "Flowsilver Coin",
+      "material_id": 41375,
+      "source_recipe_id_1": 6564,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4304,
+      "name": "Starglade Chest",
+      "material_id": 47379,
+      "source_task_1_id": 33638,
+      "source_task_1_desc": "Players that have not reached Pious Sky can complete quests to get Supplies Pack. Open the Supplies Pack to acquire this item.",
+      "source_task_2_id": 41893,
+      "source_task_2_desc": "Players that have reached Pious Sky can complete WC: Cloud Top Dragon to win a Starglade Chest.",
+      "source_instance_1_id": 5043,
+      "source_instance_1_desc": "Complete Icebound Underworld Level 10 for the first time everyday to get a Starglade Chest"
+    },
+    {
+      "id": 4305,
+      "name": "Nebula Dust Orb",
+      "material_id": 47376,
+      "source_instance_1_id": 1564,
+      "source_instance_1_desc": "Complete Flowsilver Palace in Judgment Mode to acquire."
+    },
+    {
+      "id": 4306,
+      "name": "Nebula Dust Orb",
+      "material_id": 47493,
+      "material_desc": "There is a chance to get one from Perfect Gold/Silver Chest, which can be crafted using Perfect Gold/Silver Note. Perfect Gold/Silver Note can be obtained from New Chapter of Revelation events (four activities). Check the Event Calendar for details.",
+      "source_task_1_id": 36035,
+      "source_task_1_desc": "From Twilight Sky Boundary Quests.",
+      "source_task_2_id": 35033,
+      "source_task_2_desc": "Please check the Collection quests in your homestead. The reward Homestead Treasure Sack has a chance to contain one. (Only viewable from the Collection Homestead Quest section. )",
+      "source_instance_1_id": 1564,
+      "source_instance_1_desc": "Complete Flowsilver Palace in Judgment Mode to acquire.",
+      "source_instance_2_id": 2577,
+      "source_instance_2_desc": "Complete Daily Quests and Weekly Quests In Judgment Mode to acquire.",
+      "source_event_1_id": 4651,
+      "source_event_1_desc": "This event consists of multiple activities (Neverfall Onslaught, Scholarly Challenge, Dreamweaver Treasure Hunt, Airship Race). Each week, the rewards will rotate between Perfect Gold Notes and Perfect Silver Notes. Check the Event Calendar for details.",
+      "source_recipe_id_1": 10062
+    },
+    {
+      "id": 4307,
+      "name": "Nebula Dust Orb",
+      "material_id": 47494,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4308,
+      "name": "Astrospira Pearl Lv1",
+      "material_id": 47378,
+      "source_task_1_id": 30316,
+      "source_task_1_desc": "From the Primal World Daily Quests.",
+      "source_task_2_id": 30673,
+      "source_task_2_desc": "From the Primal World Daily Quests.",
+      "source_instance_1_id": 1564,
+      "source_instance_1_desc": "Complete Flowsilver Palace in Judgment Mode to acquire.",
+      "source_recipe_id_1": 10053
+    },
+    {
+      "id": 4309,
+      "name": "Astrospira Pearl Lv1",
+      "material_id": 47452,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4310,
+      "name": "Astrospira Pearl Lv2",
+      "material_id": 47453,
+      "material_desc": "There is a chance to get one from Perfect Silver Chest, which can be crafted by using Perfect Silver Note. Perfect Silver Note can be obtained from the New Chapter of Revelation events (consists of four activities). Check the Event Calendar for details.",
+      "source_task_1_id": 35012,
+      "source_task_1_desc": "Please check the Collection quests in your homestead. The reward Homestead Treasure Sack has a chance to contain one. (Only viewable from the Collection Homestead Quest section. )",
+      "source_task_2_id": 36035,
+      "source_task_2_desc": "From Twilight Sky Boundary Quests.",
+      "source_event_1_id": 4651,
+      "source_event_1_desc": "This event consists of multiple activities (Neverfall Onslaught, Scholarly Challenge, Dreamweaver Treasure Hunt, Airship Race). Each week, the rewards will rotate between Perfect Gold Notes and Perfect Silver Notes. Check the Event Calendar for details."
+    },
+    {
+      "id": 4311,
+      "name": "Astrospira Pearl Lv2",
+      "material_id": 47495,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4312,
+      "name": "Astrospira Pearl Lv3",
+      "material_id": 47496,
+      "material_desc": "There is a chance to get one from Perfect Silver Chest, which can be crafted by using Perfect Silver Note. Perfect Silver Note can be obtained from the New Chapter of Revelation events (consists of four activities). Check the Event Calendar for details.",
+      "source_event_1_id": 4651,
+      "source_event_1_desc": "This event consists of multiple activities (Neverfall Onslaught, Scholarly Challenge, Dreamweaver Treasure Hunt, Airship Race). Each week, the rewards will rotate between Perfect Gold Notes and Perfect Silver Notes. Check the Event Calendar for details."
+    },
+    {
+      "id": 4313,
+      "name": "Astrospira Pearl Lv3",
+      "material_id": 47497,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4314,
+      "name": "Astrospira Pearl Lv4",
+      "material_id": 47498,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4315,
+      "name": "Astrospira Pearl Lv4",
+      "material_id": 47499,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4316,
+      "name": "Starseeker Powder",
+      "material_id": 47384,
+      "source_task_1_id": 33644,
+      "source_task_1_desc": "Dark Emperor's Fate StarChart"
+    },
+    {
+      "id": 4317,
+      "name": "Starseeker Powder",
+      "material_id": 47500,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4318,
+      "name": "Astrobana Pearl Lv1",
+      "material_id": 47377,
+      "source_task_1_id": 30309,
+      "source_task_1_desc": "From the Primal World Daily Quests. Keep an eye on your Available Quests.",
+      "source_task_2_id": 30535,
+      "source_task_2_desc": "From the Primal World Daily Quests. Keep an eye on your Available Quests.",
+      "source_instance_1_id": 2103,
+      "source_instance_1_desc": "Challenge the Heavenfall Temple to obtain it.",
+      "source_recipe_id_1": 10054
+    },
+    {
+      "id": 4319,
+      "name": "Astrobana Pearl Lv2",
+      "material_id": 47501,
+      "source_task_1_id": 35011,
+      "source_task_1_desc": "Please check the Collection quests in your homestead. The reward Homestead Treasure Sack has a chance to contain one. (Only viewable from the Collection Homestead Quest section. )",
+      "source_instance_1_id": 2103,
+      "source_instance_1_desc": "Challenge the Heavenfall Temple to obtain it."
+    },
+    {
+      "id": 4320,
+      "name": "Astrobana Pearl Lv3",
+      "material_id": 47502,
+      "material_desc": "There is a chance to get one from Perfect Silver Chest, which can be crafted by using Perfect Silver Note. Perfect Silver Note can be obtained from the New Chapter of Revelation events (consists of four activities). Check the Event Calendar for details.",
+      "source_task_1_id": 35012,
+      "source_task_1_desc": "Please check the Collection quests in your homestead. The reward Homestead Treasure Sack has a chance to contain one. (Only viewable from the Collection Homestead Quest section. )",
+      "source_instance_1_id": 2103,
+      "source_instance_1_desc": "Challenge the Heavenfall Temple to obtain it.",
+      "source_event_1_id": 4651,
+      "source_event_1_desc": "This event consists of multiple activities (Neverfall Onslaught, Scholarly Challenge, Dreamweaver Treasure Hunt, Airship Race). Each week, the rewards will rotate between Perfect Gold Notes and Perfect Silver Notes. Check the Event Calendar for details."
+    },
+    {
+      "id": 4321,
+      "name": "Golden Glyph Lv1",
+      "material_id": 52175,
+      "source_instance_1_id": 2577,
+      "source_instance_1_desc": "Complete Dawnlight Halls in any mode to acquire.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4322,
+      "name": "Verdant Glyph Lv1",
+      "material_id": 52185,
+      "source_instance_1_id": 2577,
+      "source_instance_1_desc": "Complete Dawnlight Halls in any mode to acquire.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4323,
+      "name": "Ethereal Glyph Lv1",
+      "material_id": 52195,
+      "source_instance_1_id": 2577,
+      "source_instance_1_desc": "Complete Dawnlight Halls in any mode to acquire.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4324,
+      "name": "Sanguine Glyph Lv1",
+      "material_id": 52205,
+      "source_instance_1_id": 2577,
+      "source_instance_1_desc": "Complete Dawnlight Halls in any mode to acquire.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4325,
+      "name": "Argent Glyph Lv1",
+      "material_id": 52215,
+      "source_instance_1_id": 2577,
+      "source_instance_1_desc": "Complete Dawnlight Halls in any mode to acquire.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4326,
+      "name": "Golden Glyph Lv4",
+      "material_id": 52178,
+      "source_instance_1_id": 2577,
+      "source_instance_1_desc": "Complete Dawnlight Halls in Decide or Judgment modes and there is a chance to loot.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4327,
+      "name": "Verdant Glyph Lv4",
+      "material_id": 52188,
+      "source_instance_1_id": 2577,
+      "source_instance_1_desc": "Complete Dawnlight Halls in Decide or Judgment modes and there is a chance to loot.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4328,
+      "name": "Ethereal Glyph Lv4",
+      "material_id": 52198,
+      "source_instance_1_id": 2577,
+      "source_instance_1_desc": "Complete Dawnlight Halls in Decide or Judgment modes and there is a chance to loot.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4329,
+      "name": "Sanguine Glyph Lv4",
+      "material_id": 52208,
+      "source_instance_1_id": 2577,
+      "source_instance_1_desc": "Complete Dawnlight Halls in Decide or Judgment modes and there is a chance to loot.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4330,
+      "name": "Argent Glyph Lv4",
+      "material_id": 52218,
+      "source_instance_1_id": 2577,
+      "source_instance_1_desc": "Complete Dawnlight Halls in Decide or Judgment modes and there is a chance to loot.\r\n",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4331,
+      "name": "Golden Glyph Lv1",
+      "material_id": 55168,
+      "source_task_1_id": 37483
+    },
+    {
+      "id": 4332,
+      "name": "Verdant Glyph Lv1",
+      "material_id": 55169,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4333,
+      "name": "Ethereal Glyph Lv1",
+      "material_id": 55170,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4334,
+      "name": "Sanguine Glyph Lv1",
+      "material_id": 55171,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4335,
+      "name": "Argent Glyph Lv1",
+      "material_id": 55172,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4336,
+      "name": "Glyph Pack LV1",
+      "material_id": 54332,
+      "source_recipe_id_1": 9498
+    },
+    {
+      "id": 4337,
+      "name": "Glyph Pack LV2",
+      "material_id": 54333,
+      "source_task_1_id": 36994,
+      "source_task_1_desc": "Complete the Chaotic Soul Spiritual Cultivation quests to get. (Only viewable from the Quest Menu.)",
+      "source_instance_1_id": 2577,
+      "source_instance_1_desc": "Complete the Daily Quests and Weekly Quests in Dawnlight Halls to acquire.",
+      "source_instance_2_id": 4650
+    },
+    {
+      "id": 4338,
+      "name": "Glyph Pack LV5",
+      "material_id": 54336,
+      "source_task_1_id": 37074,
+      "source_task_1_desc": "Complete the Celestial Saint Spiritual Cultivation quests to get. (Only viewable from the Quest Menu.)"
+    },
+    {
+      "id": 4339,
+      "name": "Perfect Stone",
+      "material_id": 5639,
+      "material_desc": "Purchased from the Merchant.",
+      "source_offline_shop": 1
+    },
+    {
+      "id": 4340,
+      "name": "Mirage Celestone",
+      "material_id": 59663,
+      "material_desc": "Mirage Celestones come from a variety of sources, such as quests and events.",
+      "source_task_1_id": 37120,
+      "source_task_1_desc": "The Daily LV100+ Gold Hunt Quests reward with Mirage Celestones. Please check the Head Hunters in the main cities for details.",
+      "source_instance_1_id": 1478,
+      "source_instance_2_id": 1472,
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4341,
+      "name": "Medium",
+      "material_id": 31957,
+      "material_desc": "Purchased from Jewelers in all settlements.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4342,
+      "name": "Uncanny Ore",
+      "material_id": 31958,
+      "material_desc": "Use Token of Luck at the PW Boutique Agent to acquired.",
+      "source_recipe_id_1": 4953
+    },
+    {
+      "id": 4343,
+      "name": "Ancient Emblem",
+      "material_id": 32332,
+      "source_recipe_id_1": 8765,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4344,
+      "name": "Golden Coin",
+      "material_id": 39873,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_box": 1
+    },
+    {
+      "id": 4345,
+      "name": "Acoustic Media",
+      "material_id": 54466,
+      "source_recipe_id_1": 9486,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4346,
+      "name": "Neverfall Squire's Badge",
+      "material_id": 54329,
+      "source_task_1_id": 36699,
+      "source_task_1_desc": "Western Continent Side Quests all reward with this item. Please check the Quest Menu for details.",
+      "source_task_2_id": 37207,
+      "source_task_2_desc": "Western Continent Daily Quests. Please check your Available Quests.",
+      "source_instance_1_id": 2577,
+      "source_instance_1_desc": "Complete the Daily Quests in Dawnlight Halls to acquire.",
+      "source_event_1_id": 4650
+    },
+    {
+      "id": 4347,
+      "name": "Neverfall Knight's Badge",
+      "material_id": 54330,
+      "material_desc": "Visit Hector and choose Badge Exchange service. You can use 4 Neverfall Squire's Badges to trade for 1 Neverfall Knight's Badge.",
+      "source_task_1_id": 37142,
+      "source_task_1_desc": "From Millennium War quest line.",
+      "source_task_2_id": 37289,
+      "source_task_2_desc": "The Western Continent Main Quests consist of many sub-quests. Most of these sub-quests reward with this item.",
+      "source_event_1_id": 4650
+    },
+    {
+      "id": 4348,
+      "name": "Neverfall Royal Badge",
+      "material_id": 54331,
+      "material_desc": "Visit Hector and choose Badge Exchange service. You can use 4 Neverfall Knight's Badges to trade for 1 Neverfall Royal Badge.",
+      "source_event_1_id": 4650
+    },
+    {
+      "id": 4349,
+      "name": "Promotion: Knight",
+      "material_id": 54464,
+      "source_recipe_id_1": 9499
+    },
+    {
+      "id": 4350,
+      "name": "Promotion: King",
+      "material_id": 54465,
+      "source_recipe_id_1": 9500
+    },
+    {
+      "id": 4354,
+      "name": "★★Catastrophe Stingers",
+      "material_id": 28506,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4355,
+      "name": "★★Tranquility Spellblade",
+      "material_id": 28514,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4356,
+      "name": "★★Sentient Broadsword",
+      "material_id": 28507,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4357,
+      "name": "★★Verdurous Wand",
+      "material_id": 28512,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4358,
+      "name": "★★Miracle Soulsphere",
+      "material_id": 28508,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4359,
+      "name": "★★Warflame Cleavers",
+      "material_id": 28526,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4360,
+      "name": "★★Overlord Battleaxe",
+      "material_id": 28510,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4361,
+      "name": "★★Voidwalker Wand",
+      "material_id": 28513,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4362,
+      "name": "★★Sanctity Glaive",
+      "material_id": 28515,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4363,
+      "name": "★★Nebulous Shooter",
+      "material_id": 28511,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4364,
+      "name": "★★Moonwrath Scythe",
+      "material_id": 45040,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4365,
+      "name": "★★Moonlight Blade",
+      "material_id": 44957,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4366,
+      "name": "★★Sword of Nature",
+      "material_id": 12647,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 2,000,000 coins."
+    },
+    {
+      "id": 4367,
+      "name": "★★Wheel of Light",
+      "material_id": 12648,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 2,000,000 coins."
+    },
+    {
+      "id": 4368,
+      "name": "★★Demonhunter Bow",
+      "material_id": 12649,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 2,000,000 coins."
+    },
+    {
+      "id": 4369,
+      "name": "★★Radiant Eye Sword",
+      "material_id": 28846,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 2,000,000 coins."
+    },
+    {
+      "id": 4370,
+      "name": "★★Blade of the King",
+      "material_id": 12947,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 2,000,000 coins."
+    },
+    {
+      "id": 4371,
+      "name": "★★Poleaxe of the King",
+      "material_id": 12948,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 2,000,000 coins."
+    },
+    {
+      "id": 4372,
+      "name": "★★Scythe of the King",
+      "material_id": 12949,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 2,000,000 coins."
+    },
+    {
+      "id": 4373,
+      "name": "★★Fists of the King",
+      "material_id": 12950,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 2,000,000 coins."
+    },
+    {
+      "id": 4374,
+      "name": "★★Ocean Supreme Daggers",
+      "material_id": 26050,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 2,000,000 coins."
+    },
+    {
+      "id": 4375,
+      "name": "★★Ancestral Soulsphere",
+      "material_id": 26058,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 2,000,000 coins."
+    },
+    {
+      "id": 4376,
+      "name": "★★Verdant Soul Staff",
+      "material_id": 28842,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 2,000,000 coins."
+    },
+    {
+      "id": 4377,
+      "name": "★★Melodic Prophet's Pataka",
+      "material_id": 12651,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 2,000,000 coins."
+    },
+    {
+      "id": 4378,
+      "name": "★★Dominator's Hammer",
+      "material_id": 12650,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 2,000,000 coins."
+    },
+    {
+      "id": 4379,
+      "name": "★★Warflame Gauntlets",
+      "material_id": 28575,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4380,
+      "name": "★★Warflame Greaves",
+      "material_id": 28583,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4381,
+      "name": "★★Warflame Breastplate",
+      "material_id": 28591,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4382,
+      "name": "★★Warflame Boots",
+      "material_id": 28599,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4383,
+      "name": "★★Tranquility Gloves",
+      "material_id": 28580,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4384,
+      "name": "★★Tranquility Shinguards",
+      "material_id": 28588,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4385,
+      "name": "★★Tranquility Robe",
+      "material_id": 28596,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4386,
+      "name": "★★Tranquility Shoes",
+      "material_id": 28604,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4387,
+      "name": "★★Miracle Gloves",
+      "material_id": 28582,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4388,
+      "name": "★★Miracle Shinguards",
+      "material_id": 28590,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4389,
+      "name": "★★Miracle Robe",
+      "material_id": 28598,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4390,
+      "name": "★★Miracle Shoes",
+      "material_id": 28606,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4391,
+      "name": "★★Voidwalker Gloves",
+      "material_id": 28579,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4392,
+      "name": "★★Voidwalker Shinguards",
+      "material_id": 28587,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4393,
+      "name": "★★Voidwalker Robe",
+      "material_id": 28595,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4394,
+      "name": "★★Voidwalker Shoes",
+      "material_id": 28603,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4395,
+      "name": "★★Overlord Gauntlets",
+      "material_id": 28576,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4396,
+      "name": "★★Overlord Greaves",
+      "material_id": 28584,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4397,
+      "name": "★★Overlord Breastplate",
+      "material_id": 28592,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4398,
+      "name": "★★Overlord Boots",
+      "material_id": 28600,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4399,
+      "name": "★★Catastrophe Bracers",
+      "material_id": 28578,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4400,
+      "name": "★★Catastrophe Cuisses",
+      "material_id": 28586,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4401,
+      "name": "★★Catastrophe Cuirass",
+      "material_id": 28594,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4402,
+      "name": "★★Catastrophe Boots",
+      "material_id": 28602,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4403,
+      "name": "★★Nebulous Bracers",
+      "material_id": 28577,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4404,
+      "name": "★★Nebulous Cuisses",
+      "material_id": 28585,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4405,
+      "name": "★★Nebulous Cuirass",
+      "material_id": 28593,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4406,
+      "name": "★★Nebulous Boots",
+      "material_id": 28601,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4407,
+      "name": "★★Sanctity Gloves",
+      "material_id": 28581,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4408,
+      "name": "★★Sanctity Shinguards",
+      "material_id": 28589,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4409,
+      "name": "★★Sanctity Robe",
+      "material_id": 28597,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4410,
+      "name": "★★Sanctity Shoes",
+      "material_id": 28605,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4411,
+      "name": "★★Sentient Armor",
+      "material_id": 28629,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4412,
+      "name": "★★Sentient Bracers",
+      "material_id": 28631,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4413,
+      "name": "★★Sentient Shinguards",
+      "material_id": 28633,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4414,
+      "name": "★★Sentient Shoes",
+      "material_id": 28635,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4415,
+      "name": "★★Verdurous Robe",
+      "material_id": 28628,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4416,
+      "name": "★★Verdurous Gloves",
+      "material_id": 28630,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4417,
+      "name": "★★Verdurous Bottoms",
+      "material_id": 28632,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4418,
+      "name": "★★Verdurous Shoes",
+      "material_id": 28634,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4419,
+      "name": "★★Moonlight Plate",
+      "material_id": 45103,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4420,
+      "name": "★★Moonlight Greaves",
+      "material_id": 45116,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4421,
+      "name": "★★Moonlight Boots",
+      "material_id": 45124,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4422,
+      "name": "★★Moonlight Bracers",
+      "material_id": 45132,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4423,
+      "name": "★★Moonwrath Robe",
+      "material_id": 45061,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4424,
+      "name": "★★Moonwrath Leggings",
+      "material_id": 45074,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4425,
+      "name": "★★Moonwrath Boots",
+      "material_id": 45082,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4426,
+      "name": "★★Moonwrath Gloves",
+      "material_id": 45090,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4427,
+      "name": "★Boots of the King",
+      "material_id": 32719,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4428,
+      "name": "★Gauntlets of the King",
+      "material_id": 32703,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4429,
+      "name": "★Cuisses of the King",
+      "material_id": 12690,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4430,
+      "name": "★Plate of the King",
+      "material_id": 12660,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4431,
+      "name": "★Shoes of Nature",
+      "material_id": 32714,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4432,
+      "name": "★Bracers of Nature",
+      "material_id": 32698,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4433,
+      "name": "★Pants of Nature",
+      "material_id": 12709,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4434,
+      "name": "★Robe of Nature",
+      "material_id": 12679,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4435,
+      "name": "★Ancestral Boots",
+      "material_id": 26999,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4436,
+      "name": "★Ancestral Bracers",
+      "material_id": 26996,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4437,
+      "name": "★Ancestral Robe",
+      "material_id": 26746,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4438,
+      "name": "★Ancestral Bottoms",
+      "material_id": 26741,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4439,
+      "name": "★Melodic Prophet's Shoes",
+      "material_id": 32716,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4440,
+      "name": "★Melodic Prophet's Gloves",
+      "material_id": 32700,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4441,
+      "name": "★Melodic Prophet's Pants",
+      "material_id": 12711,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4442,
+      "name": "★Melodic Prophet's Robe",
+      "material_id": 12681,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4443,
+      "name": "★Dominator's Boots",
+      "material_id": 32718,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4444,
+      "name": "★Dominator's Gauntlets",
+      "material_id": 32702,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4445,
+      "name": "★Dominator's Cuisses",
+      "material_id": 12691,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4446,
+      "name": "★Dominator's Plate",
+      "material_id": 12661,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4447,
+      "name": "★Ocean Supreme Shoes",
+      "material_id": 26998,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4448,
+      "name": "★Ocean Supreme Bracers",
+      "material_id": 26997,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4449,
+      "name": "★Ocean Supreme Armor",
+      "material_id": 26731,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4450,
+      "name": "★Ocean Supreme Greaves",
+      "material_id": 26726,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4451,
+      "name": "★Demonhunter Boots",
+      "material_id": 32717,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins.\r\n"
+    },
+    {
+      "id": 4452,
+      "name": "★Demonhunter Bracers",
+      "material_id": 32701,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4453,
+      "name": "★Demonhunter Pants",
+      "material_id": 12696,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4454,
+      "name": "★Demonhunter Armor",
+      "material_id": 12666,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4455,
+      "name": "★Boots of Light",
+      "material_id": 32715,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4456,
+      "name": "★Bracers of Light",
+      "material_id": 32699,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4457,
+      "name": "★Leggings of Light",
+      "material_id": 12710,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4458,
+      "name": "★Robe of Light",
+      "material_id": 12680,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4459,
+      "name": "★Radiant Eye Boots",
+      "material_id": 28960,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4460,
+      "name": "★Radiant Eye Bracers",
+      "material_id": 28958,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4461,
+      "name": "★Radiant Eye Cuirass",
+      "material_id": 28837,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4462,
+      "name": "★Radiant Eye Greaves",
+      "material_id": 28788,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4463,
+      "name": "★Verdant Soul Shoes",
+      "material_id": 28959,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4464,
+      "name": "★Verdant Soul Gloves",
+      "material_id": 28957,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4465,
+      "name": "★Verdant Soul Robe",
+      "material_id": 28828,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4466,
+      "name": "★Verdant Soul Bottoms",
+      "material_id": 28780,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4467,
+      "name": "★Nightlord Bracers",
+      "material_id": 45133,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4468,
+      "name": "★Nightlord Boots",
+      "material_id": 45125,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4469,
+      "name": "★Nightlord Leggings",
+      "material_id": 45115,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4470,
+      "name": "★Nightlord Armor",
+      "material_id": 45102,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4471,
+      "name": "★Moon Lord Bracers",
+      "material_id": 45091,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4472,
+      "name": "★Moon Lord Boots",
+      "material_id": 45083,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4473,
+      "name": "★Moon Lord Pants",
+      "material_id": 45073,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4474,
+      "name": "★Moon Lord Robe",
+      "material_id": 45060,
+      "material_desc": "Claim Rank 8 at Commander-in-chief in City of a Thousand Streams, and then purchase this equipment from Ti Chien at 1,000,000 coins."
+    },
+    {
+      "id": 4475,
+      "name": "★★Warflame Badge",
+      "material_id": 28608,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4476,
+      "name": "★★Overlord Badge",
+      "material_id": 28613,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4477,
+      "name": "★★Nebulous Pendant",
+      "material_id": 28614,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4478,
+      "name": "★★Catastrophe Pendant",
+      "material_id": 28615,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4479,
+      "name": "★★Voidwalker Insignia",
+      "material_id": 28616,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4480,
+      "name": "★★Tranquility Pendant",
+      "material_id": 28617,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4481,
+      "name": "★★Sanctity Insignia",
+      "material_id": 28618,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4482,
+      "name": "★★Miracle Pendant",
+      "material_id": 28619,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4483,
+      "name": "★★Verdurous Belt",
+      "material_id": 28636,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4484,
+      "name": "★★Sentient Belt",
+      "material_id": 28637,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4485,
+      "name": "★★Moonlight Pendant",
+      "material_id": 45151,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4486,
+      "name": "★★Moonwrath Belt",
+      "material_id": 45161,
+      "material_desc": "Collect a Ring of Trauma from the Commander-in-chief, and then use Medal of Glory and General Summer's Token to acquire this equipment."
+    },
+    {
+      "id": 4487,
+      "name": "Star's Culmination Ring",
+      "material_id": 54962,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4488,
+      "name": "★★General's Badge",
+      "material_id": 12719,
+      "material_desc": "Claimed from the Commander-in-chief after meeting the Reputation conditions."
+    },
+    {
+      "id": 4489,
+      "name": "★★Ring of Trauma",
+      "material_id": 28607,
+      "material_desc": "Claimed from the Commander-in-chief after meeting the Reputation conditions by using Medal of Glory and General Summer's Token."
+    },
+    {
+      "id": 4490,
+      "name": "★★Matchless Wings",
+      "material_id": 32082,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4491,
+      "name": "Emperor",
+      "material_id": 36676,
+      "material_desc": "Crafted by using lower grade Tomes."
+    },
+    {
+      "id": 4492,
+      "name": "Dominance",
+      "material_id": 36675,
+      "material_desc": "Crafted by using lower grade Tomes."
+    },
+    {
+      "id": 4493,
+      "name": "Love: Up and Down",
+      "material_id": 17684,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4494,
+      "name": "The Alms Bowl",
+      "material_id": 17616,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4495,
+      "name": "Chant of the Water Dragon",
+      "material_id": 17625,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4496,
+      "name": "The Plum Harvest",
+      "material_id": 17637,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4497,
+      "name": "Divine Brotherhood",
+      "material_id": 17640,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4498,
+      "name": "The Three Scholars",
+      "material_id": 17643,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4499,
+      "name": "The White Lady",
+      "material_id": 53871,
+      "material_desc": "Crafted by using lower grade Tomes."
+    },
+    {
+      "id": 4500,
+      "name": "The West Room",
+      "material_id": 53872,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4501,
+      "name": "Jean Mon",
+      "material_id": 53873,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4502,
+      "name": "Celestial Mortal",
+      "material_id": 53874,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4503,
+      "name": "Butterfly's Wish",
+      "material_id": 53875,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4504,
+      "name": "Ideal Romance",
+      "material_id": 53876,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4505,
+      "name": "Southeastern Peacock",
+      "material_id": 53877,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4506,
+      "name": "The Calm of Ice",
+      "material_id": 17615,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4507,
+      "name": "The Khatru",
+      "material_id": 17622,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4508,
+      "name": "A Carmine Tear",
+      "material_id": 17628,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4509,
+      "name": "The Fruit of Intense Labor",
+      "material_id": 17630,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4510,
+      "name": "Tomorrow's Phoenix",
+      "material_id": 17634,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4511,
+      "name": "Riding the Scree",
+      "material_id": 17636,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4512,
+      "name": "Turning the Tide",
+      "material_id": 17642,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4513,
+      "name": "Existential Woe",
+      "material_id": 17649,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4514,
+      "name": "Book of Fragrances",
+      "material_id": 17655,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4515,
+      "name": "Bouquet of Regrets",
+      "material_id": 17657,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4516,
+      "name": "The Union",
+      "material_id": 17661,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4517,
+      "name": "Oblivious Enlightenment",
+      "material_id": 17663,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4518,
+      "name": "As the Universe Fades",
+      "material_id": 17669,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4519,
+      "name": "The Concubine's Laugh",
+      "material_id": 17676,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4520,
+      "name": "The Academy of the East",
+      "material_id": 17679,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4521,
+      "name": "Pan Gu, Creator",
+      "material_id": 17683,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4522,
+      "name": "Radiant Scroll of Will",
+      "material_id": 30295,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4523,
+      "name": "Radiant Scroll of Spirit",
+      "material_id": 30296,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4524,
+      "name": "Radiant Scroll of Poise",
+      "material_id": 30297,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4525,
+      "name": "Radiant Scroll of Protection",
+      "material_id": 30298,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4526,
+      "name": "Radiant Scroll of Endurance",
+      "material_id": 30299,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4527,
+      "name": "A Heart like Still Water",
+      "material_id": 17618,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4528,
+      "name": "The Tsunamis of Yore",
+      "material_id": 17621,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4529,
+      "name": "Laughing Mad",
+      "material_id": 17624,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4530,
+      "name": "The Book of Congratulations",
+      "material_id": 17627,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4531,
+      "name": "The Wrath of Heaven",
+      "material_id": 17633,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4532,
+      "name": "A Strange Kindness",
+      "material_id": 17639,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4533,
+      "name": "Flesh of the Lamia",
+      "material_id": 17645,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4534,
+      "name": "Everything is Emptiness",
+      "material_id": 17648,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4535,
+      "name": "The Oasis Remembered",
+      "material_id": 17651,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4536,
+      "name": "The Heavenly Scent",
+      "material_id": 17654,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4537,
+      "name": "Debt and Tombstones",
+      "material_id": 17660,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4538,
+      "name": "Endless Waves",
+      "material_id": 17666,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4539,
+      "name": "Parting Grief",
+      "material_id": 17672,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4540,
+      "name": "Rouge and Red Lips",
+      "material_id": 17675,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4541,
+      "name": "Gang of Hooligans",
+      "material_id": 17678,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4542,
+      "name": "The Voidlands",
+      "material_id": 17682,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4543,
+      "name": "Loyalty Scroll of Will",
+      "material_id": 30286,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4544,
+      "name": "Loyalty Scroll of Spirit",
+      "material_id": 30287,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4545,
+      "name": "Loyalty Scroll of Poise",
+      "material_id": 30288,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4546,
+      "name": "Loyalty Scroll of Protection",
+      "material_id": 30289,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4547,
+      "name": "Loyalty Scroll of Endurance",
+      "material_id": 30290,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4548,
+      "name": "Loyalty Scroll of Wisdom",
+      "material_id": 30291,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4549,
+      "name": "Abyssal Scroll of Blood",
+      "material_id": 30292,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4550,
+      "name": "Abyssal Scroll of Haste",
+      "material_id": 30293,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4551,
+      "name": "Abyssal Scroll of Precision",
+      "material_id": 30294,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4552,
+      "name": "Burning Desire",
+      "material_id": 17602,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4553,
+      "name": "Tome of Predestination",
+      "material_id": 17603,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4554,
+      "name": "The Rose's Thorn",
+      "material_id": 17604,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4555,
+      "name": "Letters of Social Unrest",
+      "material_id": 17605,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4556,
+      "name": "The Appetites of Spring",
+      "material_id": 17606,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4557,
+      "name": "The River's Edge",
+      "material_id": 17610,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4558,
+      "name": "The Weak Stream of Many Miles",
+      "material_id": 17614,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4559,
+      "name": "Battle Tactics",
+      "material_id": 17600,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4560,
+      "name": "A Bewitching Proposal",
+      "material_id": 17601,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4561,
+      "name": "Filial Scroll of Will",
+      "material_id": 30281,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4562,
+      "name": "Filial Scroll of Spirit",
+      "material_id": 30282,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4563,
+      "name": "Filial Scroll of Poise",
+      "material_id": 30283,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4564,
+      "name": "Filial Scroll of Protection",
+      "material_id": 30284,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4565,
+      "name": "Filial Scroll of Wisdom",
+      "material_id": 30285,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4566,
+      "name": "Eat, Drink and be Merry",
+      "material_id": 17593,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4567,
+      "name": "Sunset Tales",
+      "material_id": 17594,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4568,
+      "name": "Adventures and Mishaps",
+      "material_id": 17595,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4569,
+      "name": "The Sunny Pass",
+      "material_id": 17596,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4570,
+      "name": "Tales of Beauty",
+      "material_id": 17597,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4571,
+      "name": "The Bard's Wanderlust",
+      "material_id": 17598,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4572,
+      "name": "A Poet's Musings",
+      "material_id": 17599,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4573,
+      "name": "Decaying Tome",
+      "material_id": 17609,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4574,
+      "name": "Scene of Carnage",
+      "material_id": 17613,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4575,
+      "name": "Tome of Iron Will",
+      "material_id": 17586,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4576,
+      "name": "Misty Peach Blossoms",
+      "material_id": 17587,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4577,
+      "name": "Tale of the Red Lotus",
+      "material_id": 17588,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4578,
+      "name": "Tale of the Dolt",
+      "material_id": 17589,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4579,
+      "name": "Tale of the Peach Fan",
+      "material_id": 17590,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4580,
+      "name": "Story of the Blockade",
+      "material_id": 17591,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4581,
+      "name": "Mediation's Flame",
+      "material_id": 17592,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4582,
+      "name": "Guide to Wolf Hunting",
+      "material_id": 17608,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4583,
+      "name": "Fire Dance",
+      "material_id": 17612,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4584,
+      "name": "Underestimated Resolve",
+      "material_id": 17579,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4585,
+      "name": "Soaring Heart",
+      "material_id": 17580,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4586,
+      "name": "Retribution's Flame",
+      "material_id": 17581,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4587,
+      "name": "Tome of the River Spirits",
+      "material_id": 17582,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4588,
+      "name": "Flanker's Tome",
+      "material_id": 17583,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4589,
+      "name": "Tome of Hyperbolic Boasts",
+      "material_id": 17584,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4590,
+      "name": "Tome of Grace",
+      "material_id": 17585,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4591,
+      "name": "A Flowerless Plant",
+      "material_id": 17607,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4592,
+      "name": "Eternity's Moon",
+      "material_id": 17611,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4610,
+      "name": "Obsolete",
+      "source_instance_1_id": 1564,
+      "source_recipe_id_1": 9797
+    },
+    {
+      "id": 4631,
+      "name": "Warsong Waistband Inscription",
+      "material_id": 24672,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4632,
+      "name": "Stone of the Jungle",
+      "material_id": 28300,
+      "material_desc": "Can also be acquired by dismantling Eye of the Jungle.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4633,
+      "name": "War Avatar Chest: A",
+      "material_id": 42397,
+      "material_desc": "There is a chance to get one from Perfect Silver Chest, which can be crafted by using Perfect Silver Note. Perfect Silver Note can be obtained from the New Chapter of Revelation events (consists of four activities). Check the Event Calendar for details.",
+      "source_task_1_id": 35113,
+      "source_task_1_desc": "Please check the Collection quests in your homestead. The reward Homestead Treasure Sack has a chance to contain one. (Only viewable from the Collection Homestead Quest section. )",
+      "source_event_1_id": 4651,
+      "source_event_1_desc": "This event consists of multiple activities (Neverfall Onslaught, Scholarly Challenge, Dreamweaver Treasure Hunt, Airship Race). Each week, the rewards will rotate between Perfect Gold Notes and Perfect Silver Notes. Check the Event Calendar for details.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4634,
+      "name": "Lord of Morai Avatar Chest",
+      "material_id": 51870,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4635,
+      "name": "Warsong City Avatar Chest",
+      "material_id": 51871,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4636,
+      "name": "Bookless Transcript",
+      "material_id": 43997,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4637,
+      "name": "Mystical Tome",
+      "material_id": 18185,
+      "source_recipe_id_1": 3964,
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4638,
+      "name": "Mystical Tome Fragment",
+      "material_id": 17810,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4639,
+      "name": "Fortifications Essence",
+      "material_id": 56095,
+      "source_instance_1_id": 1564,
+      "source_instance_1_desc": "Complete Flowsilver Palace in any mode, and select this item from the completion rewards.",
+      "source_recipe_id_1": 9797,
+      "source_recipe_id_2": 10056
+    },
+    {
+      "id": 4640,
+      "name": "Warsong Marshal Badge",
+      "material_id": 25151,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4641,
+      "name": "★★Sky Cover",
+      "material_id": 26388,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4642,
+      "name": "★★Cloud Stir",
+      "material_id": 26389,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4643,
+      "name": "Cube of Fate Stamp",
+      "material_id": 23972,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4644,
+      "name": "Perfect Golden Chest",
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    },
+    {
+      "id": 4652,
+      "name": "Wings of the Golden Snake",
+      "material_id": 38303,
+      "source_task_1_id": 1479,
+      "source_task_1_desc": "Enter Endless Universe S Mode with a party and complete the instance to acquire."
+    },
+    {
+      "id": 4653,
+      "name": "Gold Snake Cloth",
+      "material_id": 38436,
+      "source_task_1_id": 1479,
+      "source_task_1_desc": "Enter Endless Universe S Mode with a party and complete the instance to acquire."
+    },
+    {
+      "id": 4654,
+      "name": "Warsong Soul",
+      "material_id": 36908,
+      "material_desc": "Decompose Warsong Lock and Warsong Barrier at any Craftsman to acquire."
+    },
+    {
+      "id": 4728,
+      "name": "Perfect Garnet Shard",
+      "material_id": 6370,
+      "source_instance_1_id": 1479,
+      "source_instance_1_desc": "Complete instances to have a chance to obtain.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4729,
+      "name": "Garnet Gem",
+      "material_id": 1998,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4730,
+      "name": "Perfect Sapphire Shard",
+      "material_id": 6377,
+      "source_instance_1_id": 1479,
+      "source_instance_1_desc": "Complete instances to have a chance to obtain.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4731,
+      "name": "Sapphire Gem",
+      "material_id": 2003,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4732,
+      "name": "Perfect Citrine Shard",
+      "material_id": 6387,
+      "source_instance_1_id": 1479,
+      "source_instance_1_desc": "Complete instances to have a chance to obtain.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4733,
+      "name": "Citrine Gem",
+      "material_id": 2013,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4734,
+      "name": "Diamond of Tiger",
+      "material_id": 21377,
+      "material_desc": "There is a chance to get one from the Perfect Golden Chest, which can be crafted by using Perfect Gold Note. Perfect Gold Note can be obtained from the New Chapter of Revelation events (consists of four activities). Check the Event Calendar for details.",
+      "source_instance_1_id": 4651,
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4735,
+      "name": "Diamond of Dragon",
+      "material_id": 21378,
+      "material_desc": "There is a chance to get one from the Perfect Golden Chest, which can be crafted by using Perfect Gold Note. Perfect Gold Note can be obtained from the New Chapter of Revelation events (consists of four activities). Check the Event Calendar for details.",
+      "source_event_1_id": 4651,
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4736,
+      "name": "Perfect Turquoise Shard",
+      "material_id": 6392,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4737,
+      "name": "Perfect Amber Shard",
+      "material_id": 6382,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4738,
+      "name": "Pyro Stone",
+      "material_id": 47255,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4739,
+      "name": "Flood Stone",
+      "material_id": 47260,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4740,
+      "name": "Bloody Stone",
+      "material_id": 47265,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4741,
+      "name": "Brilliance Stone",
+      "material_id": 47270,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4742,
+      "name": "Yaksha Stone",
+      "material_id": 47275,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4743,
+      "name": "Battlement Stone",
+      "material_id": 47277,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4744,
+      "name": "Stone of the Savant",
+      "material_id": 12637,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4745,
+      "name": "n/a宝石_盘古之石",
+      "material_id": 30250,
+      "material_desc": "Acquired by trading and crafting with a certain amount of coins at the Materials Storage Vault VIII in your Faction Base.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4746,
+      "name": "n/a宝石_轩辕之石",
+      "material_id": 12638,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4747,
+      "name": "Exclusive Garnet Shard",
+      "material_id": 33939,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4748,
+      "name": "Incomparable Garnet Shard",
+      "material_id": 6371,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4749,
+      "name": "Drakeflame Stone",
+      "material_id": 2000,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4750,
+      "name": "Exclusive Sapphire Shard",
+      "material_id": 33938,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4751,
+      "name": "Incomparable Sapphire Shard",
+      "material_id": 6378,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4752,
+      "name": "Icebourne Stone",
+      "material_id": 2004,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4753,
+      "name": "Exclusive Citrine Shard",
+      "material_id": 33940,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4754,
+      "name": "Incomparable Citrine Shard",
+      "material_id": 6388,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4755,
+      "name": "Stone of Gaea",
+      "material_id": 2014,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4756,
+      "name": "Deity Stone",
+      "material_id": 38153,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4757,
+      "name": "Devil Stone",
+      "material_id": 38154,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4758,
+      "name": "Jade of Steady Defense",
+      "material_id": 25154,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4759,
+      "name": "Serenity Stone",
+      "material_id": 38155,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4760,
+      "name": "Incomparable Turquoise Shard",
+      "material_id": 6393,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4761,
+      "name": "Turquoise Gem",
+      "material_id": 2010,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4762,
+      "name": "Dryad's Spiritstone",
+      "material_id": 2011,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4763,
+      "name": "Incomparable Amber Shard",
+      "material_id": 6383,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4764,
+      "name": "Amber Gem",
+      "material_id": 2006,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4765,
+      "name": "Golden Soulgem",
+      "material_id": 2007,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4766,
+      "name": "Expedient Pyro Stone",
+      "material_id": 47256,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4767,
+      "name": "Perfect Pyro Stone",
+      "material_id": 47257,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4768,
+      "name": "Magma Stone",
+      "material_id": 47258,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4769,
+      "name": "Blessing Stone",
+      "material_id": 47259,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4770,
+      "name": "Expedient Flood Stone",
+      "material_id": 47261,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4771,
+      "name": "Perfect Flood Stone",
+      "material_id": 47262,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4772,
+      "name": "Abyss Stone",
+      "material_id": 47263,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4773,
+      "name": "Divine Stone",
+      "material_id": 47264,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4774,
+      "name": "Expedient Bloody Stone",
+      "material_id": 47266,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4775,
+      "name": "Perfect Bloody Stone",
+      "material_id": 47267,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4776,
+      "name": "Sunflare Stone",
+      "material_id": 47268,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4777,
+      "name": "Sky Stone",
+      "material_id": 47269,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4778,
+      "name": "Expedient Brilliance Stone",
+      "material_id": 47271,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4779,
+      "name": "Perfect Brilliance Stone",
+      "material_id": 47272,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4780,
+      "name": "Astral Stone",
+      "material_id": 47273,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4781,
+      "name": "Raven Stone",
+      "material_id": 47274,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4782,
+      "name": "Genie Stone",
+      "material_id": 47276,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4783,
+      "name": "Sovereign Stone",
+      "material_id": 47278,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 4784,
+      "name": "Fortifications Seal",
+      "material_id": 47247,
+      "source_recipe_id_1": 9802,
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5005,
+      "name": "War Avatar Artifact",
+      "material_id": 42190,
+      "material_desc": "Can be used to craft S War Avatar. Dismantle an S Avatar to get a War Avatar Artifact. Reawakening II and Max Level Warsong City or Dark Lords of Morai A Card can be used at War Avatar Reset Kwei to trade for a War Avatar Artifact."
+    },
+    {
+      "id": 5006,
+      "name": "Soul Consolation Omen",
+      "material_id": 57811,
+      "source_recipe_id_1": 9991
+    },
+    {
+      "id": 5007,
+      "name": "Soul Consolation Omen (Bound)",
+      "material_id": 57812,
+      "source_recipe_id_1": 9993,
+      "source_recipe_id_2": 9999
+    },
+    {
+      "id": 5008,
+      "name": "Soulforge Temper",
+      "material_id": 57813,
+      "source_recipe_id_1": 9992
+    },
+    {
+      "id": 5009,
+      "name": "Soulforge Temper (Bound)",
+      "material_id": 57814,
+      "source_instance_1_id": 4990,
+      "source_instance_1_desc": "Dropped from the final 4 levels. ",
+      "source_recipe_id_1": 10000
+    },
+    {
+      "id": 5010,
+      "name": "Imperial Spirit",
+      "material_id": 57645,
+      "source_recipe_id_1": 9998
+    },
+    {
+      "id": 5044,
+      "name": "n/a宝石_焚霞之石",
+      "material_id": 58680,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5045,
+      "name": "n/a宝石_冷萃之石",
+      "material_id": 58681,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5046,
+      "name": "n/a宝石_太昊之石",
+      "material_id": 58682,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5047,
+      "name": "n/a宝石_华胥之石",
+      "material_id": 58683,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5048,
+      "name": "n/a宝石_伏羲之石",
+      "material_id": 58684,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5049,
+      "name": "n/a宝石_太一之石",
+      "material_id": 58685,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5050,
+      "name": "n/a宝石_四极之石",
+      "material_id": 58686,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5508,
+      "name": "Lament of a Dynasty",
+      "material_id": 59980,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5509,
+      "name": "Glory of a Sovereign",
+      "material_id": 59981,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5510,
+      "name": "Mask of Tsu",
+      "material_id": 59982,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5511,
+      "name": "Malice of the Advisor",
+      "material_id": 59983,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5512,
+      "name": "Absurdity of the Illusion Lord",
+      "material_id": 59984,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5513,
+      "name": "Ash of the Illusion Realm",
+      "material_id": 59985,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5514,
+      "name": "Death of the Ancient Demon",
+      "material_id": 59986,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5515,
+      "name": "Devilblade",
+      "material_id": 59987,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5516,
+      "name": "Wheel of Fate",
+      "material_id": 59988,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5234,
+      "source_recipe_id_1": 10464,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5517,
+      "name": "Wheel of Fate Shard",
+      "material_id": 59989,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5518,
+      "name": "Radiance of the Illusion Nemen",
+      "material_id": 59990,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5519,
+      "name": "Kiss of the Sacred Lady",
+      "material_id": 59991,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5520,
+      "name": "Scepter of the Sovereign",
+      "material_id": 59992,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5521,
+      "name": "Bow of the Sovereign",
+      "material_id": 59993,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5522,
+      "name": "Wings of the Sovereign",
+      "material_id": 59994,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5523,
+      "name": "Chungyun's Sincere Heart",
+      "material_id": 59995,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5524,
+      "name": "Chungyun's War Spirit",
+      "material_id": 59996,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5525,
+      "name": "Princess' Smoke Emerald",
+      "material_id": 59997,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5234,
+      "source_recipe_id_1": 10465,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5526,
+      "name": "Smoke Emerald Shard",
+      "material_id": 59998,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5527,
+      "name": "Engraved Ring of Twilight",
+      "material_id": 59999,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item. You can use Twilight Material Source items to trade for Twilight Item Material Crate from Assistant Wang Tsai, and open it to get the materials.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5528,
+      "name": "Reshape Crystal",
+      "material_id": 60020,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5650,
+      "name": "Rare Minion Pouch A",
+      "material_id": 51758
+    },
+    {
+      "id": 5651,
+      "name": "Tier 7 Nuema",
+      "material_id": 47511,
+      "material_desc": "Click Search Nuema button in the War Avatar menu to check the Nuema yielding instances of the day. "
+    },
+    {
+      "id": 5652,
+      "name": "Modest Glyph Stone",
+      "material_id": 52172
+    },
+    {
+      "id": 5653,
+      "name": "Chienkun Stone",
+      "material_id": 12980,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5654,
+      "name": "Grey Pigment",
+      "material_id": 15590,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5655,
+      "name": "Fresh Water",
+      "material_id": 8796,
+      "material_desc": "Can be purchased from the Pet Manager.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5656,
+      "name": "Ginseng Fruit Seed",
+      "material_id": 50417,
+      "source_instance_1_id": 2283,
+      "source_instance_1_desc": "Uncharted Paradise",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5657,
+      "name": "Merciful Glyph Stone",
+      "material_id": 52169
+    },
+    {
+      "id": 5658,
+      "name": "Honorable Glyph Stone",
+      "material_id": 52170
+    },
+    {
+      "id": 5659,
+      "name": "Tier 3 Nuema",
+      "material_id": 47519,
+      "material_desc": "Click Search Nuema button in the War Avatar menu to check the Nuema yielding instances of the day."
+    },
+    {
+      "id": 5660,
+      "name": "Spirit Chisel",
+      "material_id": 59660,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5661,
+      "name": "Red Pigment",
+      "material_id": 15579,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5662,
+      "name": "Ginseng Tonic Rice Balls",
+      "material_id": 38475,
+      "material_desc": "Available from multiple events. "
+    },
+    {
+      "id": 5663,
+      "name": "Heaven Guard Chart",
+      "material_id": 59349,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5664,
+      "name": "Tienkang Stone",
+      "material_id": 12750,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5665,
+      "name": "Socket Stone",
+      "material_id": 21043,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5666,
+      "name": "Binding Charms",
+      "material_id": 12808,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5667,
+      "name": "Baby Bunny",
+      "material_id": 50418,
+      "material_desc": "Can be purchased from Vyn Ren, the Trainer. "
+    },
+    {
+      "id": 5668,
+      "name": "Stone of Refreshment",
+      "material_id": 23553,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5669,
+      "name": "Tier 5 Nuema",
+      "material_id": 47513,
+      "material_desc": "Click Search Nuema button in the War Avatar menu to check the Nuema yielding instances of the day."
+    },
+    {
+      "id": 5670,
+      "name": "Celestial Secret Chapter",
+      "material_id": 59351,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5671,
+      "name": "Dragon Orb (5 Star)",
+      "material_id": 15042,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1
+    },
+    {
+      "id": 5672,
+      "name": "Warsoul Gem",
+      "material_id": 60104,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1
+    },
+    {
+      "id": 5673,
+      "name": "Wheat Seed",
+      "material_id": 50411,
+      "material_desc": "Can be purchased from Vyn Ren, the Trainer."
+    },
+    {
+      "id": 5674,
+      "name": "Mystical Pill",
+      "material_id": 38144
+    },
+    {
+      "id": 5675,
+      "name": "Tier 1 Nuema",
+      "material_id": 47521,
+      "material_desc": "Click Search Nuema button in the War Avatar menu to check the Nuema yielding instances of the day."
+    },
+    {
+      "id": 5676,
+      "name": "Origination Order",
+      "material_id": 23552,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5677,
+      "name": "Wings of Luminescence",
+      "material_id": 43024,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5678,
+      "name": "Courageous Glyph Stone",
+      "material_id": 52171
+    },
+    {
+      "id": 5679,
+      "name": "Piglet",
+      "material_id": 50424,
+      "source_instance_1_id": 2283,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5680,
+      "name": "Slumbering Sacred Spirit",
+      "material_id": 59974,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5745,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited·Pt.2.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5681,
+      "name": "Slumbering Sacred Spirit",
+      "material_id": 59975,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5745,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited·Pt.2.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5682,
+      "name": "Slumbering Sacred Spirit",
+      "material_id": 59976,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5745,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited·Pt.2.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5683,
+      "name": "Slumbering Sacred Spirit",
+      "material_id": 59977,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5745,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited·Pt.2.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5684,
+      "name": "Cage",
+      "material_id": 12768,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5685,
+      "name": "White Pigment",
+      "material_id": 15312,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5686,
+      "name": "Black Pigment",
+      "material_id": 15314,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5687,
+      "name": "Tisha Chart",
+      "material_id": 59350,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5688,
+      "name": "Tisha Stone",
+      "material_id": 12751,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5689,
+      "name": "Featherswept Wings",
+      "material_id": 42849,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5690,
+      "name": "Wind Widget",
+      "material_id": 19203,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5691,
+      "name": "Fuhsi Pearl",
+      "material_id": 42838,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5692,
+      "name": "Glyph Pack LV7",
+      "material_id": 54338,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_box": 1
+    },
+    {
+      "id": 5693,
+      "name": "Mirage Chart",
+      "material_id": 59358,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5694,
+      "name": "Spurs of Alacrity",
+      "material_id": 15757,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5695,
+      "name": "Feastworthy Crab Dumplings",
+      "material_id": 38476,
+      "material_desc": "Available from multiple events."
+    },
+    {
+      "id": 5696,
+      "name": "Holy Pill",
+      "material_id": 38147
+    },
+    {
+      "id": 5697,
+      "name": "Galewind Spurs",
+      "material_id": 16157,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5698,
+      "name": "Soul Shackle",
+      "material_id": 60019,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_qshop": 1,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5699,
+      "name": "Soul Shard",
+      "material_id": 60000,
+      "source_instance_1_id": 5234,
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5700,
+      "name": "Affinity Guardian Charm",
+      "material_id": 57840,
+      "material_desc": "Go to Faction and check in the Faction Bonus menu. "
+    },
+    {
+      "id": 5701,
+      "name": "Affinity Spirit Charm",
+      "material_id": 57841,
+      "material_desc": "Go to Faction and check in the Faction Bonus menu."
+    },
+    {
+      "id": 5702,
+      "name": "Moonlight Crystal",
+      "material_id": 59713,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5745,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited.",
+      "source_offline_shop": 1,
+      "unk1": 1,
+      "unk2": 1
+    },
+    {
+      "id": 5736,
+      "name": "Bride Pack",
+      "material_id": 16169,
+      "source_qshop": 1
+    },
+    {
+      "id": 5737,
+      "name": "Groom Pack",
+      "material_id": 16168,
+      "source_qshop": 1
+    },
+    {
+      "id": 6665,
+      "name": "Moonlight Crystal Fragment",
+      "material_id": 64629,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6666,
+      "name": "Dustfall Ultimate Artifact",
+      "material_id": 64628,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6667,
+      "name": "Mystic Lotus",
+      "material_id": 62270,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6668,
+      "name": "Underworld Glowstone",
+      "material_id": 58460,
+      "material_desc": "Acquired from the instance: Icebound Underworld",
+      "source_instance_1_id": 5043,
+      "source_instance_1_desc": "Acquired from the Icebound Underworld"
+    },
+    {
+      "id": 6669,
+      "name": "Underworld Goldstone",
+      "material_id": 58461,
+      "material_desc": "Acquired from the instance: Icebound Underworld",
+      "source_instance_1_id": 5043,
+      "source_instance_1_desc": "Acquired from the Icebound Underworld"
+    },
+    {
+      "id": 6670,
+      "name": "Saintess' Tear",
+      "material_id": 64530,
+      "material_desc": "Acquired by completing daily quest in Altar of Saintess",
+      "source_task_1_id": 41776,
+      "source_task_1_desc": "Complete Daily: Altar Mystery to win Saintess' Tear x12",
+      "source_instance_1_id": 6523,
+      "source_instance_1_desc": "Complete the daily quests in Altar of Saintess - Altar Mystery to win Saintess' Tear x12."
+    },
+    {
+      "id": 6671,
+      "name": "Barbaric Blood Crystal",
+      "material_id": 62055,
+      "source_task_1_id": 41776,
+      "source_task_1_desc": "Complete Daily: Altar Mystery to win Barbaric Blood Crystal x10 or Glyph Pack LV3 x1",
+      "source_instance_1_id": 6523,
+      "source_instance_1_desc": "Complete the daily quest \"Punish Seind\" in Altar of Saintess - Altar Mystery to win Barbaric Blood Crystal x10",
+      "source_instance_2_id": 6083,
+      "source_instance_2_desc": "Players will be rewarded a certain amount of Barbaric Blood Crystal for their rankings in the Battle of Survival event in Western Continent."
+    },
+    {
+      "id": 6672,
+      "name": "Primordial Blood",
+      "material_id": 42227,
+      "source_recipe_id_1": 9496
+    },
+    {
+      "id": 6673,
+      "name": "Barbaric Blood",
+      "material_id": 47391,
+      "source_recipe_id_1": 9497
+    },
+    {
+      "id": 6674,
+      "name": "Soul Split Panacea",
+      "material_id": 62848,
+      "material_desc": "You can use Gold Blade Token to trade for this item from your Quartermaster in Northern Realm."
+    },
+    {
+      "id": 6675,
+      "name": "Soul Nail Disk",
+      "material_id": 62849,
+      "material_desc": "You can use Gold Blade Token to trade for this item from your Quartermaster in Northern Realm."
+    },
+    {
+      "id": 6676,
+      "name": "Soul Detect Ruler",
+      "material_id": 64160
+    },
+    {
+      "id": 6677,
+      "name": "Soul Extract Pill",
+      "material_id": 64159
+    },
+    {
+      "id": 6678,
+      "name": "Soul Guide Incense",
+      "material_id": 64157,
+      "material_desc": "This reward can be won by completing Arctic Expanse Scramble in Northern Realm for the first time each week."
+    },
+    {
+      "id": 6679,
+      "name": "Soul Keep Powder",
+      "material_id": 64158
+    },
+    {
+      "id": 6680,
+      "name": "Soul Cleanse Lotion",
+      "material_id": 62850,
+      "material_desc": "You can use Gold Blade Token to trade for this item from your Quartermaster in Northern Realm."
+    },
+    {
+      "id": 6681,
+      "name": "Soul Sunder Elixir",
+      "material_id": 62851,
+      "material_desc": "You can use Gold Blade Token to trade for this item from your Quartermaster in Northern Realm."
+    },
+    {
+      "id": 6682,
+      "name": "Dark Ice Crystal",
+      "material_id": 62137,
+      "material_desc": "You can use Gold Blade Token to trade for this item from your Quartermaster in Northern Realm."
+    },
+    {
+      "id": 6683,
+      "name": "Garnet Gem",
+      "material_id": 51112,
+      "material_desc": "There is a chance to win this item from Icebound Jade Box",
+      "source_recipe_id_1": 10200
+    },
+    {
+      "id": 6684,
+      "name": "Sapphire Gem",
+      "material_id": 51111,
+      "material_desc": "There is a chance to win this item from Icebound Jade Box",
+      "source_recipe_id_1": 10201
+    },
+    {
+      "id": 6685,
+      "name": "Citrine Gem",
+      "material_id": 51113,
+      "material_desc": "There is a chance to win this item from Icebound Jade Box",
+      "source_recipe_id_1": 10202
+    },
+    {
+      "id": 6686,
+      "name": "Dragon Orb (8 Star) Shard",
+      "material_id": 58475,
+      "material_desc": "There is a chance to win this item from the instance Icebound Underworld or from Icebound Jade Box",
+      "source_recipe_id_1": 10057
+    },
+    {
+      "id": 6687,
+      "name": "Dragon Orb Ocean Shard",
+      "material_id": 58476,
+      "material_desc": "There is a chance to win this item from the instance Icebound Underworld or from Icebound Jade Box",
+      "source_recipe_id_1": 10058
+    },
+    {
+      "id": 6688,
+      "name": "Dragon Orb Ocean",
+      "material_id": 41354,
+      "material_desc": "There is a chance to win this item from Icebound Jade Box",
+      "source_recipe_id_1": 10076
+    },
+    {
+      "id": 6689,
+      "name": "Dragon Orb (8 Star)",
+      "material_id": 39704,
+      "material_desc": "There is a chance to win this item from Icebound Jade Box",
+      "source_recipe_id_1": 10075
+    },
+    {
+      "id": 6690,
+      "name": "Noble Spirit",
+      "material_id": 59757
+    },
+    {
+      "id": 6691,
+      "name": "Noble Spirit",
+      "material_id": 59758
+    },
+    {
+      "id": 6692,
+      "name": "Noble Spirit",
+      "material_id": 59759
+    },
+    {
+      "id": 6693,
+      "name": "Noble Spirit",
+      "material_id": 59760
+    },
+    {
+      "id": 6694,
+      "name": "Noble Spirit",
+      "material_id": 59761
+    },
+    {
+      "id": 6695,
+      "name": "Royal Spirit",
+      "material_id": 59762
+    },
+    {
+      "id": 6696,
+      "name": "Royal Spirit",
+      "material_id": 59763
+    },
+    {
+      "id": 6697,
+      "name": "Royal Spirit",
+      "material_id": 59764
+    },
+    {
+      "id": 6698,
+      "name": "Royal Spirit",
+      "material_id": 59765
+    },
+    {
+      "id": 6699,
+      "name": "Royal Spirit",
+      "material_id": 59766
+    },
+    {
+      "id": 6700,
+      "name": "Azure Ocean Chapter",
+      "material_id": 60239,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6701,
+      "name": "Slumbering Noble Spirit",
+      "material_id": 59964,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited Pt.1",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6702,
+      "name": "Slumbering Noble Spirit",
+      "material_id": 59965,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited Pt.1",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6703,
+      "name": "Slumbering Noble Spirit",
+      "material_id": 59966,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited Pt.1",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6704,
+      "name": "Slumbering Noble Spirit",
+      "material_id": 59967,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited Pt.1",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6705,
+      "name": "Slumbering Noble Spirit",
+      "material_id": 59968,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited Pt.1",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6706,
+      "name": "Slumbering Royal Spirit",
+      "material_id": 59969,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited Pt.1 and Twilight Temple Revisited·Pt.2.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6707,
+      "name": "Slumbering Royal Spirit",
+      "material_id": 59970,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited Pt.1 and Twilight Temple Revisited·Pt.2.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6708,
+      "name": "Slumbering Royal Spirit",
+      "material_id": 59971,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited Pt.1 and Twilight Temple Revisited·Pt.2.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6709,
+      "name": "Slumbering Royal Spirit",
+      "material_id": 59972,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited Pt.1 and Twilight Temple Revisited·Pt.2.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6710,
+      "name": "Slumbering Royal Spirit",
+      "material_id": 59973,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5234,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited Pt.1 and Twilight Temple Revisited·Pt.2.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6711,
+      "name": "Slumbering Sacred Spirit",
+      "material_id": 59978,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_instance_1_id": 5745,
+      "source_instance_1_desc": "There is a chance to loot this item from Twilight Temple Revisited·Pt.2.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6712,
+      "name": "Zenith Skull Shard (Bound)",
+      "material_id": 64531,
+      "material_desc": "You can use Saintess' Tear to trade for this item in Western Continent.",
+      "source_recipe_id_1": 11231
+    },
+    {
+      "id": 6713,
+      "name": "Bound Moonlight Crystal",
+      "material_id": 62130,
+      "material_desc": "You can use Gold Blade Token to trade for this item in Northern Realm."
+    },
+    {
+      "id": 6714,
+      "name": "Moonlight Crystal Box",
+      "material_id": 64630,
+      "material_desc": "You can acquire this item from Palette of Fortune.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 6715,
+      "name": "Moon Stone of Punishment",
+      "material_id": 60098,
+      "material_desc": "An advanced hear gear that everyone covets. It is said that one can acquire it from the Treasures.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 7558,
+      "name": "Empyreal Purple Dragon Scale",
+      "material_id": 69280,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.\r\n"
+    },
+    {
+      "id": 7559,
+      "name": "Empyreal Purple Dragon Scale",
+      "material_id": 69281,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.\r\n",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 7560,
+      "name": "Dream Spirit Jadepad",
+      "material_id": 65908,
+      "material_desc": "An advanced ring that everyone covets. It is said that one can acquire it from the Treasures.",
+      "source_offline_shop": 1,
+      "source_box": 1,
+      "unk2": 1
+    },
+    {
+      "id": 7561,
+      "name": "Crane Stone",
+      "material_id": 68151,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 7562,
+      "name": "Storm Stone",
+      "material_id": 68152,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 7563,
+      "name": "Virtue Stone",
+      "material_id": 68153,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 7564,
+      "name": "Courage Stone",
+      "material_id": 68154,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.",
+      "source_offline_shop": 1,
+      "unk2": 1
+    },
+    {
+      "id": 7613,
+      "name": "Ringstar Weave: Glow (Bound)",
+      "material_id": 70471,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item.\r\n"
+    },
+    {
+      "id": 7614,
+      "name": "Arcstar Dust: Radiance (Bound)",
+      "material_id": 70479,
+      "material_desc": "Please check the highlighted icon above to learn how to get this item."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "list_index": 56,
+  "list_name": "NPC_DECOMPOSE_SERVICE",
+  "list_type": 56,
+  "item_count": 4,
+  "item_size": 72,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "id_decompose_skill"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 2099,
+      "name": "Decompose Items"
+    },
+    {
+      "id": 3574,
+      "name": "Decompose Weapon",
+      "id_decompose_skill": 158
+    },
+    {
+      "id": 3575,
+      "name": "Decompose Equipment",
+      "id_decompose_skill": 159
+    },
+    {
+      "id": 3576,
+      "name": "Decompose Ornament",
+      "id_decompose_skill": 160
+    }
+  ]
+}

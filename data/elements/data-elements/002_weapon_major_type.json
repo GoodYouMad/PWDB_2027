@@ -1,0 +1,74 @@
+{
+  "list_index": 2,
+  "list_name": "WEAPON_MAJOR_TYPE",
+  "list_type": 2,
+  "item_count": 14,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": "Sword"
+    },
+    {
+      "id": 5,
+      "name": "Polearm"
+    },
+    {
+      "id": 9,
+      "name": "A/H"
+    },
+    {
+      "id": 13,
+      "name": "Ranged"
+    },
+    {
+      "id": 182,
+      "name": "Fists"
+    },
+    {
+      "id": 291,
+      "name": "Long Whip"
+    },
+    {
+      "id": 292,
+      "name": "Magic"
+    },
+    {
+      "id": 23749,
+      "name": "Daggers"
+    },
+    {
+      "id": 25333,
+      "name": "Spheres"
+    },
+    {
+      "id": 44878,
+      "name": "Saber"
+    },
+    {
+      "id": 44879,
+      "name": "Scythe"
+    },
+    {
+      "id": 59830,
+      "name": "Sword Shield"
+    },
+    {
+      "id": 59831,
+      "name": "Firearm"
+    },
+    {
+      "id": 69843,
+      "name": "Cudgel"
+    }
+  ]
+}

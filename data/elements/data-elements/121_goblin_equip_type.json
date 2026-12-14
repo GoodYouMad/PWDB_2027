@@ -1,0 +1,30 @@
+{
+  "list_index": 121,
+  "list_name": "GOBLIN_EQUIP_TYPE",
+  "list_type": 121,
+  "item_count": 3,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 22179,
+      "name": "Test"
+    },
+    {
+      "id": 23832,
+      "name": "N/A测试装备珠"
+    },
+    {
+      "id": 23981,
+      "name": "Mirror Charm Jade Orb"
+    }
+  ]
+}

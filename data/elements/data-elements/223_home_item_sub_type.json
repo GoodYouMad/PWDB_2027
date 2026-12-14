@@ -1,0 +1,130 @@
+{
+  "list_index": 223,
+  "list_name": "HOME_ITEM_SUB_TYPE",
+  "list_type": 223,
+  "item_count": 28,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 4,
+      "name": "Building"
+    },
+    {
+      "id": 6,
+      "name": "Wall"
+    },
+    {
+      "id": 7,
+      "name": "Door"
+    },
+    {
+      "id": 8,
+      "name": "Scene"
+    },
+    {
+      "id": 9,
+      "name": "Facility"
+    },
+    {
+      "id": 10,
+      "name": "Carve"
+    },
+    {
+      "id": 109,
+      "name": "Art"
+    },
+    {
+      "id": 110,
+      "name": "Decor"
+    },
+    {
+      "id": 111,
+      "name": "Relief"
+    },
+    {
+      "id": 112,
+      "name": "Paint"
+    },
+    {
+      "id": 113,
+      "name": "Hanging"
+    },
+    {
+      "id": 115,
+      "name": "Bed"
+    },
+    {
+      "id": 116,
+      "name": "Shelf"
+    },
+    {
+      "id": 117,
+      "name": "Table"
+    },
+    {
+      "id": 118,
+      "name": "View"
+    },
+    {
+      "id": 119,
+      "name": "Lamp"
+    },
+    {
+      "id": 120,
+      "name": "Interior"
+    },
+    {
+      "id": 122,
+      "name": "Tree"
+    },
+    {
+      "id": 123,
+      "name": "Flower"
+    },
+    {
+      "id": 125,
+      "name": "Farm"
+    },
+    {
+      "id": 126,
+      "name": "Resource"
+    },
+    {
+      "id": 127,
+      "name": "Produce"
+    },
+    {
+      "id": 128,
+      "name": "Other"
+    },
+    {
+      "id": 475,
+      "name": "Trophy"
+    },
+    {
+      "id": 542,
+      "name": "Festival"
+    },
+    {
+      "id": 543,
+      "name": "Feats"
+    },
+    {
+      "id": 723,
+      "name": "Minion"
+    },
+    {
+      "id": 820,
+      "name": "Fidelity"
+    }
+  ]
+}

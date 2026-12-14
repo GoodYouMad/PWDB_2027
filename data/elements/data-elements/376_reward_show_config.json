@@ -1,0 +1,96 @@
+{
+  "list_index": 376,
+  "list_name": "REWARD_SHOW_CONFIG",
+  "list_type": 376,
+  "item_count": 7,
+  "item_size": 124,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "item_1_id",
+    "item_1_count",
+    "item_2_id",
+    "item_2_count",
+    "item_3_id",
+    "item_3_count",
+    "item_4_id",
+    "item_4_count",
+    "item_5_id",
+    "item_5_count",
+    "item_6_id",
+    "item_6_count",
+    "relm_exp",
+    "silver"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 7036,
+      "name": "Splashing Waves Reward List",
+      "silver": 1000
+    },
+    {
+      "id": 7041,
+      "name": "Whisper of Hearts Reward List",
+      "item_1_id": 47493,
+      "item_1_count": 10
+    },
+    {
+      "id": 7042,
+      "name": "Immense Knowledge Reward List",
+      "relm_exp": 9600
+    },
+    {
+      "id": 7043,
+      "name": "Word Collector Reward List",
+      "item_1_id": 66172,
+      "item_1_count": 1,
+      "item_2_id": 66173,
+      "item_2_count": 1,
+      "item_3_id": 66857,
+      "item_3_count": 1
+    },
+    {
+      "id": 7044,
+      "name": "Ocean Treasure Reward List",
+      "item_1_id": 42398,
+      "item_1_count": 1,
+      "item_2_id": 42397,
+      "item_2_count": 10,
+      "item_3_id": 42172,
+      "item_3_count": 300
+    },
+    {
+      "id": 7045,
+      "name": "Old Dreams Reward List",
+      "item_1_id": 67725,
+      "item_1_count": 1
+    },
+    {
+      "id": 7144,
+      "name": "Dungeon Reward List",
+      "item_1_id": 42202,
+      "item_1_count": 10,
+      "item_2_id": 68891,
+      "item_2_count": 1
+    }
+  ]
+}

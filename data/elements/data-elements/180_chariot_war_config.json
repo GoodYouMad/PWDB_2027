@@ -1,0 +1,38 @@
+{
+  "list_index": 180,
+  "list_name": "CHARIOT_WAR_CONFIG",
+  "list_type": 180,
+  "item_count": 1,
+  "item_size": 92,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "mines_1_id",
+    "mines_1_power",
+    "mines_2_id",
+    "mines_2_power",
+    "mines_3_id",
+    "mines_3_power"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 1444,
+      "name": "Cross-server Event Config",
+      "mines_1_id": 40954,
+      "mines_1_power": 10,
+      "mines_2_id": 40955,
+      "mines_2_power": 30
+    }
+  ]
+}

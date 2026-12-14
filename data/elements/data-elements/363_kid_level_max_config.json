@@ -1,0 +1,52 @@
+{
+  "list_index": 363,
+  "list_name": "KID_LEVEL_MAX_CONFIG",
+  "list_type": 363,
+  "item_count": 1,
+  "item_size": 108,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "level_max_1",
+    "level_max_2",
+    "level_max_3",
+    "level_max_4",
+    "level_max_5",
+    "level_max_6",
+    "level_max_7",
+    "level_max_8",
+    "level_max_9",
+    "level_max_10"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 6877,
+      "name": "等级上限配置",
+      "level_max_1": 10,
+      "level_max_2": 20,
+      "level_max_3": 30,
+      "level_max_4": 40,
+      "level_max_5": 50,
+      "level_max_6": 60,
+      "level_max_7": 70,
+      "level_max_8": 80,
+      "level_max_9": 90,
+      "level_max_10": 105
+    }
+  ]
+}

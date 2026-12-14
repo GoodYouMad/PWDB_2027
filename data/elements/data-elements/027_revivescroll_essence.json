@@ -1,0 +1,283 @@
+{
+  "list_index": 27,
+  "list_name": "REVIVESCROLL_ESSENCE",
+  "list_type": 27,
+  "item_count": 28,
+  "item_size": 352,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "use_time",
+    "cool_time",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "float",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 3043,
+      "name": "Resurrection Scroll",
+      "file_matter": "Models\\Matters\\物品\\复活卷轴\\复活卷轴.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\复活卷轴.dds",
+      "use_time": 4.0,
+      "cool_time": 1800000,
+      "price": 2000,
+      "shop_price": 47600,
+      "pile_num_max": 999
+    },
+    {
+      "id": 3044,
+      "name": "Coin(s)",
+      "file_matter": "Models\\Matters\\物品\\金币\\金币.ecm",
+      "pile_num_max": 1
+    },
+    {
+      "id": 3073,
+      "name": "Pickaxe",
+      "file_matter": "Models\\Matters\\物品\\复活卷轴\\复活卷轴.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\镐子.dds",
+      "price": 500,
+      "shop_price": 1900,
+      "pile_num_max": 1
+    },
+    {
+      "id": 3406,
+      "name": "Emerald Shovel",
+      "file_matter": "Models\\Matters\\物品\\复活卷轴\\复活卷轴.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\镐子.dds",
+      "pile_num_max": 1,
+      "proc_type": 51
+    },
+    {
+      "id": 3602,
+      "name": "Garden Hoe",
+      "file_icon": "Surfaces\\图标\\通用物品\\镐子.dds",
+      "pile_num_max": 1,
+      "proc_type": 23
+    },
+    {
+      "id": 3603,
+      "name": "Scissors",
+      "file_icon": "Surfaces\\图标\\通用物品\\冰魄弹.dds",
+      "pile_num_max": 1,
+      "proc_type": 23
+    },
+    {
+      "id": 3873,
+      "name": "Destruction Orb",
+      "file_matter": "Models\\Matters\\物品\\复活卷轴\\复活卷轴.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\幽魂珠.dds",
+      "use_time": 1.0,
+      "price": 1,
+      "shop_price": 4,
+      "pile_num_max": 1,
+      "proc_type": 51
+    },
+    {
+      "id": 3874,
+      "name": "Chaos Orb",
+      "file_matter": "Models\\Matters\\物品\\复活卷轴\\复活卷轴.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\玄冥珠.dds",
+      "pile_num_max": 1,
+      "proc_type": 51
+    },
+    {
+      "id": 4312,
+      "name": "Nanmuwood Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 500,
+      "shop_price": 2000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 4313,
+      "name": "Iron Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 1000,
+      "shop_price": 4000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 4314,
+      "name": "Bronze Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 1500,
+      "shop_price": 6000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 4315,
+      "name": "Silver Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 2000,
+      "shop_price": 8000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 4316,
+      "name": "Gold Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 2500,
+      "shop_price": 10000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 6816,
+      "name": "Darklair Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 250,
+      "shop_price": 1000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 6817,
+      "name": "Lava Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 250,
+      "shop_price": 1000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 6818,
+      "name": "Stonespike Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 250,
+      "shop_price": 1000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 8810,
+      "name": "Platinum Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 3000,
+      "shop_price": 12000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 8811,
+      "name": "Diamond Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 3500,
+      "shop_price": 14000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 8812,
+      "name": "Perfect Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 4000,
+      "shop_price": 16000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 8995,
+      "name": "Glacial Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 3000,
+      "shop_price": 12000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 8996,
+      "name": "Sandstorm Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 3000,
+      "shop_price": 12000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 8997,
+      "name": "Celestial Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 3000,
+      "shop_price": 12000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 8998,
+      "name": "Demonic Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 3000,
+      "shop_price": 12000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 9003,
+      "name": "Forest Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 2500,
+      "shop_price": 10000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 9004,
+      "name": "Dragon's Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 2500,
+      "shop_price": 10000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 9005,
+      "name": "Archdevil's Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\紫金钥匙.dds",
+      "price": 2500,
+      "shop_price": 10000,
+      "pile_num_max": 10
+    },
+    {
+      "id": 32021,
+      "name": "Divine Revival Scroll",
+      "file_matter": "Models\\Matters\\物品\\复活卷轴\\复活卷轴.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\复活卷轴.dds",
+      "use_time": 4.0,
+      "cool_time": 3000,
+      "price": 1,
+      "shop_price": 47600,
+      "pile_num_max": 100,
+      "proc_type": 16659
+    },
+    {
+      "id": 61691,
+      "name": "Silver Coins",
+      "file_matter": "Models\\场景动画模型\\2019\\一堆金币\\一堆金币.ecm",
+      "pile_num_max": 1
+    }
+  ]
+}

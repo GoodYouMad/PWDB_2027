@@ -1,0 +1,110 @@
+{
+  "list_index": 201,
+  "list_name": "ASTROLABE_INC_EXP_ESSENCE",
+  "list_type": 201,
+  "item_count": 6,
+  "item_size": 356,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "swallow_exp",
+    "require_level_min",
+    "require_level_max",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 47377,
+      "name": "Astrobana Pearl Lv1",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "星魂百纳丹1级.dds",
+      "swallow_exp": 1,
+      "require_level_max": 49,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 47501,
+      "name": "Astrobana Pearl Lv2",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "星魂百纳丹2级.dds",
+      "swallow_exp": 4,
+      "require_level_max": 49,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 47502,
+      "name": "Astrobana Pearl Lv3",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "星魂百纳丹3级.dds",
+      "swallow_exp": 10,
+      "require_level_max": 49,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 47503,
+      "name": "GM Astrobana Pearl",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "星魂百纳丹3级.dds",
+      "swallow_exp": 100,
+      "require_level_max": 69,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 9999,
+      "proc_type": 8
+    },
+    {
+      "id": 62270,
+      "name": "Astrobana Pearl Ultimate",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "星魂百纳丹5级.dds",
+      "swallow_exp": 10,
+      "require_level_max": 69,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 9999,
+      "proc_type": 8
+    },
+    {
+      "id": 67991,
+      "name": "Astrobana Pearl Ultimate",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "星魂百纳丹5级.dds",
+      "swallow_exp": 10,
+      "require_level_max": 69,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    }
+  ]
+}

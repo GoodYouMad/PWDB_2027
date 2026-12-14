@@ -1,0 +1,1754 @@
+{
+  "list_index": 162,
+  "list_name": "PET_EVOLVED_SKILL_CONFIG",
+  "list_type": 162,
+  "item_count": 216,
+  "item_size": 84,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "skills_1_id",
+    "skills_1_level",
+    "skills_2_id",
+    "skills_2_level"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 1039,
+      "name": "★Reckless",
+      "skills_1_id": 2059,
+      "skills_1_level": 4,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1040,
+      "name": "★Tenacious",
+      "skills_1_id": 2094,
+      "skills_1_level": 4,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1041,
+      "name": "★Merciless",
+      "skills_1_id": 2096,
+      "skills_1_level": 4,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1042,
+      "name": "★Silent",
+      "skills_1_id": 2098,
+      "skills_1_level": 4,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1043,
+      "name": "★Cunning",
+      "skills_1_id": 2100,
+      "skills_1_level": 4,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1044,
+      "name": "★Serene",
+      "skills_1_id": 2102,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1045,
+      "name": "★Boisterous",
+      "skills_1_id": 2104,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1046,
+      "name": "★Loony",
+      "skills_1_id": 2106,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1047,
+      "name": "★Sinister",
+      "skills_1_id": 2108,
+      "skills_1_level": 4,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1048,
+      "name": "★Caustic",
+      "skills_1_id": 2112,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1065,
+      "name": "★Cunning",
+      "skills_1_id": 2114,
+      "skills_1_level": 4,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1066,
+      "name": "★Intrepid",
+      "skills_1_id": 2128,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1067,
+      "name": "★Upstanding",
+      "skills_1_id": 2131,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1068,
+      "name": "★Timid",
+      "skills_1_id": 2132,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1069,
+      "name": "★Despotic",
+      "skills_1_id": 2133,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1070,
+      "name": "★Acute",
+      "skills_1_id": 2110,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1071,
+      "name": "★Fiery",
+      "skills_1_id": 2118,
+      "skills_1_level": 6,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1072,
+      "name": "★Keen",
+      "skills_1_id": 2120,
+      "skills_1_level": 6,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1073,
+      "name": "★Zealous",
+      "skills_1_id": 2125,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1074,
+      "name": "★Savage",
+      "skills_1_id": 2062,
+      "skills_1_level": 4,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1075,
+      "name": "★Agile",
+      "skills_1_id": 2122,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1076,
+      "name": "★Subtle",
+      "skills_1_id": 2146,
+      "skills_1_level": 5,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1077,
+      "name": "★Resolute",
+      "skills_1_id": 2123,
+      "skills_1_level": 9,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1078,
+      "name": "★Unyielding",
+      "skills_1_id": 2124,
+      "skills_1_level": 4,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1079,
+      "name": "★Tenacious",
+      "skills_1_id": 2129,
+      "skills_1_level": 8,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1080,
+      "name": "★Courageous",
+      "skills_1_id": 2126,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1081,
+      "name": "★Chivalrous",
+      "skills_1_id": 2059,
+      "skills_1_level": 4,
+      "skills_2_id": 2127,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1082,
+      "name": "★Fierce",
+      "skills_1_id": 2118,
+      "skills_1_level": 6,
+      "skills_2_id": 2127,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1083,
+      "name": "★Valiant",
+      "skills_1_id": 2128,
+      "skills_1_level": 1,
+      "skills_2_id": 2127,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1084,
+      "name": "★Brave",
+      "skills_1_id": 2134,
+      "skills_1_level": 3,
+      "skills_2_id": 2127,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1085,
+      "name": "★Brash",
+      "skills_1_id": 2059,
+      "skills_1_level": 4,
+      "skills_2_id": 2061,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1086,
+      "name": "★Irascible",
+      "skills_1_id": 2118,
+      "skills_1_level": 6,
+      "skills_2_id": 2061,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1087,
+      "name": "★Leisurely",
+      "skills_1_id": 2128,
+      "skills_1_level": 1,
+      "skills_2_id": 2061,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1088,
+      "name": "★Calm",
+      "skills_1_id": 2134,
+      "skills_1_level": 3,
+      "skills_2_id": 2061,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1089,
+      "name": "★Seasoned",
+      "skills_1_id": 2126,
+      "skills_1_level": 3,
+      "skills_2_id": 2061,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1090,
+      "name": "★Sly",
+      "skills_1_id": 2062,
+      "skills_1_level": 4,
+      "skills_2_id": 2061,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1091,
+      "name": "★Eccentric",
+      "skills_1_id": 2122,
+      "skills_1_level": 3,
+      "skills_2_id": 2061,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1092,
+      "name": "★Indifferent",
+      "skills_1_id": 2146,
+      "skills_1_level": 5,
+      "skills_2_id": 2061,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1093,
+      "name": "★Worrisome",
+      "skills_1_id": 2123,
+      "skills_1_level": 9,
+      "skills_2_id": 2061,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1094,
+      "name": "★Cautious",
+      "skills_1_id": 2124,
+      "skills_1_level": 4,
+      "skills_2_id": 2061,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1095,
+      "name": "☆Reckless",
+      "skills_1_id": 2059,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1096,
+      "name": "☆Tenacious",
+      "skills_1_id": 2094,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1097,
+      "name": "☆Merciless",
+      "skills_1_id": 2096,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1098,
+      "name": "☆Silent",
+      "skills_1_id": 2098,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1099,
+      "name": "☆Cunning",
+      "skills_1_id": 2100,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1100,
+      "name": "☆Serene",
+      "skills_1_id": 2102,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1101,
+      "name": "☆Boisterous",
+      "skills_1_id": 2104,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1102,
+      "name": "☆Loony",
+      "skills_1_id": 2106,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1103,
+      "name": "☆Sinister",
+      "skills_1_id": 2108,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1104,
+      "name": "☆Caustic",
+      "skills_1_id": 2112,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1105,
+      "name": "☆Cunning",
+      "skills_1_id": 2114,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1106,
+      "name": "☆Intrepid",
+      "skills_1_id": 2128,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1107,
+      "name": "☆Upstanding",
+      "skills_1_id": 2131,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1108,
+      "name": "☆Timid",
+      "skills_1_id": 2132,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1109,
+      "name": "☆Despotic",
+      "skills_1_id": 2133,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1110,
+      "name": "☆Acute",
+      "skills_1_id": 2110,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1111,
+      "name": "☆Fiery",
+      "skills_1_id": 2118,
+      "skills_1_level": 4,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1112,
+      "name": "☆Keen",
+      "skills_1_id": 2120,
+      "skills_1_level": 4,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1113,
+      "name": "☆Zealous",
+      "skills_1_id": 2125,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1114,
+      "name": "☆Savage",
+      "skills_1_id": 2062,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1115,
+      "name": "☆Agile",
+      "skills_1_id": 2122,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1116,
+      "name": "☆Subtle",
+      "skills_1_id": 2146,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1117,
+      "name": "☆Resolute",
+      "skills_1_id": 2123,
+      "skills_1_level": 6,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1118,
+      "name": "☆Unyielding",
+      "skills_1_id": 2124,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1119,
+      "name": "☆Tenacious",
+      "skills_1_id": 2129,
+      "skills_1_level": 6,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1120,
+      "name": "☆Courageous",
+      "skills_1_id": 2126,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1121,
+      "name": "☆Chivalrous",
+      "skills_1_id": 2059,
+      "skills_1_level": 3,
+      "skills_2_id": 2127,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1122,
+      "name": "☆Fierce",
+      "skills_1_id": 2118,
+      "skills_1_level": 4,
+      "skills_2_id": 2127,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1123,
+      "name": "☆Valiant",
+      "skills_1_id": 2128,
+      "skills_1_level": 1,
+      "skills_2_id": 2127,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1124,
+      "name": "☆Brave",
+      "skills_1_id": 2134,
+      "skills_1_level": 2,
+      "skills_2_id": 2127,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1125,
+      "name": "Reckless",
+      "skills_1_id": 2059,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1126,
+      "name": "Tenacious",
+      "skills_1_id": 2094,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1127,
+      "name": "Merciless",
+      "skills_1_id": 2096,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1128,
+      "name": "Silent",
+      "skills_1_id": 2098,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1129,
+      "name": "Cunning",
+      "skills_1_id": 2100,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1130,
+      "name": "Serene",
+      "skills_1_id": 2102,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1131,
+      "name": "Boisterous",
+      "skills_1_id": 2104,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1132,
+      "name": "Loony",
+      "skills_1_id": 2106,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1133,
+      "name": "Sinister",
+      "skills_1_id": 2108,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1134,
+      "name": "Caustic",
+      "skills_1_id": 2112,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1135,
+      "name": "Cunning",
+      "skills_1_id": 2114,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1136,
+      "name": "Intrepid",
+      "skills_1_id": 2128,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1137,
+      "name": "Upstanding",
+      "skills_1_id": 2131,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1138,
+      "name": "Timid",
+      "skills_1_id": 2132,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1139,
+      "name": "Despotic",
+      "skills_1_id": 2133,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1140,
+      "name": "Acute",
+      "skills_1_id": 2110,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1141,
+      "name": "Fiery",
+      "skills_1_id": 2118,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1142,
+      "name": "Keen",
+      "skills_1_id": 2120,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1143,
+      "name": "Zealous",
+      "skills_1_id": 2125,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1144,
+      "name": "Savage",
+      "skills_1_id": 2062,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1145,
+      "name": "Agile",
+      "skills_1_id": 2122,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1146,
+      "name": "Subtle",
+      "skills_1_id": 2146,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1147,
+      "name": "Resolute",
+      "skills_1_id": 2123,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1148,
+      "name": "Unyielding",
+      "skills_1_id": 2124,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1149,
+      "name": "Tenacious",
+      "skills_1_id": 2129,
+      "skills_1_level": 4,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1150,
+      "name": "Courageous",
+      "skills_1_id": 2126,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1151,
+      "name": "Chivalrous",
+      "skills_1_id": 2059,
+      "skills_1_level": 2,
+      "skills_2_id": 2127,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1152,
+      "name": "Fierce",
+      "skills_1_id": 2118,
+      "skills_1_level": 2,
+      "skills_2_id": 2127,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1153,
+      "name": "Valiant",
+      "skills_1_id": 2128,
+      "skills_1_level": 1,
+      "skills_2_id": 2127,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1154,
+      "name": "Brave",
+      "skills_1_id": 2134,
+      "skills_1_level": 1,
+      "skills_2_id": 2127,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1174,
+      "name": "☆Brash",
+      "skills_1_id": 2059,
+      "skills_1_level": 3,
+      "skills_2_id": 2061,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1175,
+      "name": "☆Irascible",
+      "skills_1_id": 2118,
+      "skills_1_level": 4,
+      "skills_2_id": 2061,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1176,
+      "name": "☆Leisurely",
+      "skills_1_id": 2128,
+      "skills_1_level": 1,
+      "skills_2_id": 2061,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1177,
+      "name": "☆Calm",
+      "skills_1_id": 2134,
+      "skills_1_level": 2,
+      "skills_2_id": 2061,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1178,
+      "name": "☆Seasoned",
+      "skills_1_id": 2126,
+      "skills_1_level": 2,
+      "skills_2_id": 2061,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1179,
+      "name": "☆Sly",
+      "skills_1_id": 2062,
+      "skills_1_level": 3,
+      "skills_2_id": 2061,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1180,
+      "name": "☆Eccentric",
+      "skills_1_id": 2122,
+      "skills_1_level": 2,
+      "skills_2_id": 2061,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1181,
+      "name": "☆Indifferent",
+      "skills_1_id": 2146,
+      "skills_1_level": 3,
+      "skills_2_id": 2061,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1182,
+      "name": "☆Worrisome",
+      "skills_1_id": 2123,
+      "skills_1_level": 6,
+      "skills_2_id": 2061,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1183,
+      "name": "☆Cautious",
+      "skills_1_id": 2124,
+      "skills_1_level": 3,
+      "skills_2_id": 2061,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1184,
+      "name": "☆Cold",
+      "skills_1_id": 2129,
+      "skills_1_level": 6,
+      "skills_2_id": 2061,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1185,
+      "name": "☆Bright",
+      "skills_1_id": 2130,
+      "skills_1_level": 3,
+      "skills_2_id": 2121,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1186,
+      "name": "☆Righteous",
+      "skills_1_id": 2136,
+      "skills_1_level": 4,
+      "skills_2_id": 2121,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1187,
+      "name": "☆Strict",
+      "skills_1_id": 2110,
+      "skills_1_level": 2,
+      "skills_2_id": 2121,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1188,
+      "name": "☆Insane",
+      "skills_1_id": 2118,
+      "skills_1_level": 4,
+      "skills_2_id": 2121,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1189,
+      "name": "☆Sensitive",
+      "skills_1_id": 2120,
+      "skills_1_level": 4,
+      "skills_2_id": 2121,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1190,
+      "name": "☆Fair",
+      "skills_1_id": 2125,
+      "skills_1_level": 2,
+      "skills_2_id": 2121,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1191,
+      "name": "☆Acerbic",
+      "skills_1_id": 2110,
+      "skills_1_level": 2,
+      "skills_2_id": 2130,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1192,
+      "name": "☆Enraged",
+      "skills_1_id": 2118,
+      "skills_1_level": 4,
+      "skills_2_id": 2130,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1193,
+      "name": "☆Optimistic",
+      "skills_1_id": 2120,
+      "skills_1_level": 4,
+      "skills_2_id": 2130,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1194,
+      "name": "☆Cordial",
+      "skills_1_id": 2125,
+      "skills_1_level": 2,
+      "skills_2_id": 2130,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1195,
+      "name": "☆Ruthless",
+      "skills_1_id": 2110,
+      "skills_1_level": 2,
+      "skills_2_id": 2136,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1196,
+      "name": "☆Raving",
+      "skills_1_id": 2118,
+      "skills_1_level": 4,
+      "skills_2_id": 2136,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1197,
+      "name": "☆Energetic",
+      "skills_1_id": 2120,
+      "skills_1_level": 4,
+      "skills_2_id": 2136,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1198,
+      "name": "☆Radical",
+      "skills_1_id": 2125,
+      "skills_1_level": 2,
+      "skills_2_id": 2136,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1199,
+      "name": "☆Impetuous",
+      "skills_1_id": 2062,
+      "skills_1_level": 3,
+      "skills_2_id": 2116,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1200,
+      "name": "☆Naughty",
+      "skills_1_id": 2122,
+      "skills_1_level": 2,
+      "skills_2_id": 2116,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1201,
+      "name": "☆Mischievous",
+      "skills_1_id": 2146,
+      "skills_1_level": 3,
+      "skills_2_id": 2116,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1202,
+      "name": "☆Arrogant",
+      "skills_1_id": 2123,
+      "skills_1_level": 6,
+      "skills_2_id": 2116,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1203,
+      "name": "☆Egotistical",
+      "skills_1_id": 2124,
+      "skills_1_level": 3,
+      "skills_2_id": 2116,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1204,
+      "name": "☆Hopeful",
+      "skills_1_id": 2129,
+      "skills_1_level": 6,
+      "skills_2_id": 2116,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1205,
+      "name": "☆Confident",
+      "skills_1_id": 2135,
+      "skills_1_level": 2,
+      "skills_2_id": 2116,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1206,
+      "name": "☆Pompous",
+      "skills_1_id": 2062,
+      "skills_1_level": 3,
+      "skills_2_id": 2135,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1207,
+      "name": "☆Careless",
+      "skills_1_id": 2122,
+      "skills_1_level": 2,
+      "skills_2_id": 2135,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1208,
+      "name": "☆Naive",
+      "skills_1_id": 2146,
+      "skills_1_level": 3,
+      "skills_2_id": 2135,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1209,
+      "name": "☆Inflexible",
+      "skills_1_id": 2123,
+      "skills_1_level": 6,
+      "skills_2_id": 2135,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1210,
+      "name": "☆Daring",
+      "skills_1_id": 2124,
+      "skills_1_level": 3,
+      "skills_2_id": 2135,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1211,
+      "name": "☆Selfless",
+      "skills_1_id": 2129,
+      "skills_1_level": 6,
+      "skills_2_id": 2135,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1212,
+      "name": "☆Staunch",
+      "skills_1_id": 2123,
+      "skills_1_level": 6,
+      "skills_2_id": 2124,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1213,
+      "name": "☆Stalwart",
+      "skills_1_id": 2129,
+      "skills_1_level": 6,
+      "skills_2_id": 2124,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1214,
+      "name": "☆Conservative",
+      "skills_1_id": 2061,
+      "skills_1_level": 2,
+      "skills_2_id": 2058,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1215,
+      "name": "☆Earnest",
+      "skills_1_id": 2061,
+      "skills_1_level": 2,
+      "skills_2_id": 2127,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1216,
+      "name": "Brash",
+      "skills_1_id": 2059,
+      "skills_1_level": 2,
+      "skills_2_id": 2061,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1217,
+      "name": "Irascible",
+      "skills_1_id": 2118,
+      "skills_1_level": 2,
+      "skills_2_id": 2061,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1218,
+      "name": "Leisurely",
+      "skills_1_id": 2128,
+      "skills_1_level": 1,
+      "skills_2_id": 2061,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1219,
+      "name": "Calm",
+      "skills_1_id": 2134,
+      "skills_1_level": 1,
+      "skills_2_id": 2061,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1220,
+      "name": "Seasoned",
+      "skills_1_id": 2126,
+      "skills_1_level": 1,
+      "skills_2_id": 2061,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1221,
+      "name": "Sly",
+      "skills_1_id": 2062,
+      "skills_1_level": 2,
+      "skills_2_id": 2061,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1222,
+      "name": "Eccentric",
+      "skills_1_id": 2122,
+      "skills_1_level": 1,
+      "skills_2_id": 2061,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1223,
+      "name": "Indifferent",
+      "skills_1_id": 2146,
+      "skills_1_level": 2,
+      "skills_2_id": 2061,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1224,
+      "name": "Worrisome",
+      "skills_1_id": 2123,
+      "skills_1_level": 3,
+      "skills_2_id": 2061,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1225,
+      "name": "Cautious",
+      "skills_1_id": 2124,
+      "skills_1_level": 2,
+      "skills_2_id": 2061,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1226,
+      "name": "Cold",
+      "skills_1_id": 2129,
+      "skills_1_level": 4,
+      "skills_2_id": 2061,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1227,
+      "name": "Bright",
+      "skills_1_id": 2130,
+      "skills_1_level": 2,
+      "skills_2_id": 2121,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1228,
+      "name": "Righteous",
+      "skills_1_id": 2136,
+      "skills_1_level": 3,
+      "skills_2_id": 2121,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1229,
+      "name": "Strict",
+      "skills_1_id": 2110,
+      "skills_1_level": 1,
+      "skills_2_id": 2121,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1230,
+      "name": "Insane",
+      "skills_1_id": 2118,
+      "skills_1_level": 2,
+      "skills_2_id": 2121,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1231,
+      "name": "Sensitive",
+      "skills_1_id": 2120,
+      "skills_1_level": 2,
+      "skills_2_id": 2121,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1232,
+      "name": "Fair",
+      "skills_1_id": 2125,
+      "skills_1_level": 1,
+      "skills_2_id": 2121,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1233,
+      "name": "Acerbic",
+      "skills_1_id": 2110,
+      "skills_1_level": 1,
+      "skills_2_id": 2130,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1234,
+      "name": "Enraged",
+      "skills_1_id": 2118,
+      "skills_1_level": 2,
+      "skills_2_id": 2130,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1235,
+      "name": "Optimistic",
+      "skills_1_id": 2120,
+      "skills_1_level": 2,
+      "skills_2_id": 2130,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1236,
+      "name": "Cordial",
+      "skills_1_id": 2125,
+      "skills_1_level": 1,
+      "skills_2_id": 2130,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1237,
+      "name": "Ruthless",
+      "skills_1_id": 2110,
+      "skills_1_level": 1,
+      "skills_2_id": 2136,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1238,
+      "name": "Raving",
+      "skills_1_id": 2118,
+      "skills_1_level": 2,
+      "skills_2_id": 2136,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1239,
+      "name": "Energetic",
+      "skills_1_id": 2120,
+      "skills_1_level": 2,
+      "skills_2_id": 2136,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1240,
+      "name": "Radical",
+      "skills_1_id": 2125,
+      "skills_1_level": 1,
+      "skills_2_id": 2136,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1241,
+      "name": "Impetuous",
+      "skills_1_id": 2062,
+      "skills_1_level": 2,
+      "skills_2_id": 2116,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1242,
+      "name": "Naughty",
+      "skills_1_id": 2122,
+      "skills_1_level": 1,
+      "skills_2_id": 2116,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1243,
+      "name": "Mischievous",
+      "skills_1_id": 2146,
+      "skills_1_level": 2,
+      "skills_2_id": 2116,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1244,
+      "name": "Arrogant",
+      "skills_1_id": 2123,
+      "skills_1_level": 3,
+      "skills_2_id": 2116,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1245,
+      "name": "Egotistical",
+      "skills_1_id": 2124,
+      "skills_1_level": 2,
+      "skills_2_id": 2116,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1246,
+      "name": "Hopeful",
+      "skills_1_id": 2129,
+      "skills_1_level": 4,
+      "skills_2_id": 2116,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1247,
+      "name": "Confident",
+      "skills_1_id": 2135,
+      "skills_1_level": 1,
+      "skills_2_id": 2116,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1248,
+      "name": "Pompous",
+      "skills_1_id": 2062,
+      "skills_1_level": 2,
+      "skills_2_id": 2135,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1249,
+      "name": "Careless",
+      "skills_1_id": 2122,
+      "skills_1_level": 1,
+      "skills_2_id": 2135,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1250,
+      "name": "Naive",
+      "skills_1_id": 2146,
+      "skills_1_level": 2,
+      "skills_2_id": 2135,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1251,
+      "name": "Inflexible",
+      "skills_1_id": 2123,
+      "skills_1_level": 3,
+      "skills_2_id": 2135,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1252,
+      "name": "Daring",
+      "skills_1_id": 2124,
+      "skills_1_level": 2,
+      "skills_2_id": 2135,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1253,
+      "name": "Selfless",
+      "skills_1_id": 2129,
+      "skills_1_level": 4,
+      "skills_2_id": 2135,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1254,
+      "name": "Staunch",
+      "skills_1_id": 2123,
+      "skills_1_level": 3,
+      "skills_2_id": 2124,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1255,
+      "name": "Stalwart",
+      "skills_1_id": 2129,
+      "skills_1_level": 4,
+      "skills_2_id": 2124,
+      "skills_2_level": 2
+    },
+    {
+      "id": 1256,
+      "name": "Conservative",
+      "skills_1_id": 2061,
+      "skills_1_level": 1,
+      "skills_2_id": 2058,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1257,
+      "name": "Earnest",
+      "skills_1_id": 2061,
+      "skills_1_level": 1,
+      "skills_2_id": 2127,
+      "skills_2_level": 1
+    },
+    {
+      "id": 1258,
+      "name": "★Cold",
+      "skills_1_id": 2129,
+      "skills_1_level": 8,
+      "skills_2_id": 2061,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1259,
+      "name": "★Bright",
+      "skills_1_id": 2130,
+      "skills_1_level": 4,
+      "skills_2_id": 2121,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1260,
+      "name": "★Righteous",
+      "skills_1_id": 2136,
+      "skills_1_level": 5,
+      "skills_2_id": 2121,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1261,
+      "name": "★Strict",
+      "skills_1_id": 2110,
+      "skills_1_level": 3,
+      "skills_2_id": 2121,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1262,
+      "name": "★Insane",
+      "skills_1_id": 2118,
+      "skills_1_level": 6,
+      "skills_2_id": 2121,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1263,
+      "name": "★Sensitive",
+      "skills_1_id": 2120,
+      "skills_1_level": 6,
+      "skills_2_id": 2121,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1264,
+      "name": "★Fair",
+      "skills_1_id": 2125,
+      "skills_1_level": 3,
+      "skills_2_id": 2121,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1265,
+      "name": "★Acerbic",
+      "skills_1_id": 2110,
+      "skills_1_level": 3,
+      "skills_2_id": 2130,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1266,
+      "name": "★Enraged",
+      "skills_1_id": 2118,
+      "skills_1_level": 6,
+      "skills_2_id": 2130,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1267,
+      "name": "★Optimistic",
+      "skills_1_id": 2120,
+      "skills_1_level": 6,
+      "skills_2_id": 2130,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1268,
+      "name": "★Cordial",
+      "skills_1_id": 2125,
+      "skills_1_level": 3,
+      "skills_2_id": 2130,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1269,
+      "name": "★Ruthless",
+      "skills_1_id": 2110,
+      "skills_1_level": 3,
+      "skills_2_id": 2136,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1270,
+      "name": "★Raving",
+      "skills_1_id": 2118,
+      "skills_1_level": 6,
+      "skills_2_id": 2136,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1271,
+      "name": "★Energetic",
+      "skills_1_id": 2120,
+      "skills_1_level": 6,
+      "skills_2_id": 2136,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1272,
+      "name": "★Radical",
+      "skills_1_id": 2125,
+      "skills_1_level": 3,
+      "skills_2_id": 2136,
+      "skills_2_level": 5
+    },
+    {
+      "id": 1273,
+      "name": "★Impetuous",
+      "skills_1_id": 2062,
+      "skills_1_level": 4,
+      "skills_2_id": 2116,
+      "skills_2_level": 8
+    },
+    {
+      "id": 1274,
+      "name": "★Naughty",
+      "skills_1_id": 2122,
+      "skills_1_level": 3,
+      "skills_2_id": 2116,
+      "skills_2_level": 8
+    },
+    {
+      "id": 1275,
+      "name": "★Mischievous",
+      "skills_1_id": 2146,
+      "skills_1_level": 5,
+      "skills_2_id": 2116,
+      "skills_2_level": 8
+    },
+    {
+      "id": 1276,
+      "name": "★Arrogant",
+      "skills_1_id": 2123,
+      "skills_1_level": 9,
+      "skills_2_id": 2116,
+      "skills_2_level": 8
+    },
+    {
+      "id": 1277,
+      "name": "★Egotistical",
+      "skills_1_id": 2124,
+      "skills_1_level": 4,
+      "skills_2_id": 2116,
+      "skills_2_level": 8
+    },
+    {
+      "id": 1278,
+      "name": "★Hopeful",
+      "skills_1_id": 2129,
+      "skills_1_level": 8,
+      "skills_2_id": 2116,
+      "skills_2_level": 8
+    },
+    {
+      "id": 1279,
+      "name": "★Confident",
+      "skills_1_id": 2135,
+      "skills_1_level": 3,
+      "skills_2_id": 2116,
+      "skills_2_level": 8
+    },
+    {
+      "id": 1280,
+      "name": "★Pompous",
+      "skills_1_id": 2062,
+      "skills_1_level": 4,
+      "skills_2_id": 2135,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1281,
+      "name": "★Careless",
+      "skills_1_id": 2122,
+      "skills_1_level": 3,
+      "skills_2_id": 2135,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1282,
+      "name": "★Naive",
+      "skills_1_id": 2146,
+      "skills_1_level": 5,
+      "skills_2_id": 2135,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1283,
+      "name": "★Inflexible",
+      "skills_1_id": 2123,
+      "skills_1_level": 9,
+      "skills_2_id": 2135,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1284,
+      "name": "★Daring",
+      "skills_1_id": 2124,
+      "skills_1_level": 4,
+      "skills_2_id": 2135,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1285,
+      "name": "★Selfless",
+      "skills_1_id": 2129,
+      "skills_1_level": 8,
+      "skills_2_id": 2135,
+      "skills_2_level": 3
+    },
+    {
+      "id": 1286,
+      "name": "★Staunch",
+      "skills_1_id": 2123,
+      "skills_1_level": 9,
+      "skills_2_id": 2124,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1287,
+      "name": "★Stalwart",
+      "skills_1_id": 2129,
+      "skills_1_level": 8,
+      "skills_2_id": 2124,
+      "skills_2_level": 4
+    },
+    {
+      "id": 1288,
+      "name": "★Conservative",
+      "skills_1_id": 2061,
+      "skills_1_level": 3,
+      "skills_2_id": 2058,
+      "skills_2_level": 6
+    },
+    {
+      "id": 1289,
+      "name": "★Earnest",
+      "skills_1_id": 2061,
+      "skills_1_level": 3,
+      "skills_2_id": 2127,
+      "skills_2_level": 3
+    }
+  ]
+}

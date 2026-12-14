@@ -1,0 +1,125 @@
+{
+  "list_index": 272,
+  "list_name": "FACTION_TARGET_CONFIG",
+  "list_type": 272,
+  "item_count": 12,
+  "item_size": 600,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "desc",
+    "require_complete_times",
+    "faction_score",
+    "faction_money",
+    "auto_active",
+    "time_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "wstring:512",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 4794,
+      "name": "n/a帮派目标测试",
+      "desc": "n/a帮派目标测试1 默认激活 日清",
+      "require_complete_times": 3,
+      "faction_score": 100,
+      "faction_money": 200,
+      "time_type": 1
+    },
+    {
+      "id": 4806,
+      "name": "n/a帮派目标测试2",
+      "desc": "n/a帮派目标测试2 非默认激活 周清",
+      "require_complete_times": 5,
+      "faction_score": 200,
+      "faction_money": 400
+    },
+    {
+      "id": 4921,
+      "name": "Fa: L.L.E.U., F.P., T.L., C.A.",
+      "desc": "Complete ^FF9E00Low Level Endless Universe^C9F0F8 or ^FF9E00Flowsilver Palace^C9F0F8 or ^FF9E00Twilight Library^C9F0F8 or ^FF9E00Cloud Abode^C9F0F8 with a Faction Squad for 3 times.",
+      "require_complete_times": 3,
+      "faction_score": 300,
+      "faction_money": 300,
+      "auto_active": 1
+    },
+    {
+      "id": 4922,
+      "name": "Fa: H L.E. U.,M. W. T,U. P,W. M",
+      "desc": "Complete ^FF9E00High Level Endless Universe^C9F0F8 or ^FF9E00Moon Watcher Tower^C9F0F8 or ^FF9E00Uncharted Paradise^C9F0F8 or ^FF9E00Whispering Mausoleum^C9F0F8 with a Faction Squad for 3 times.",
+      "require_complete_times": 3,
+      "faction_score": 300,
+      "faction_money": 300,
+      "auto_active": 1
+    },
+    {
+      "id": 4923,
+      "name": "Faction: Und. Hall, I. U., D.H.",
+      "desc": "Complete ^FF9E00Undercurrent Hall^C9F0F8 or ^FF9E00Icebound Underworld Level Ten^C9F0F8 or ^FF9E00Dawnlight Halls^C9F0F8 with a Faction Squad for 3 times.",
+      "require_complete_times": 3,
+      "faction_score": 300,
+      "faction_money": 300,
+      "auto_active": 1
+    },
+    {
+      "id": 4924,
+      "name": "n/a日重置_副本01",
+      "desc": "Complete any instance in a Faction Party to complete.",
+      "require_complete_times": 1,
+      "faction_score": 500,
+      "faction_money": 500,
+      "time_type": 1
+    },
+    {
+      "id": 4925,
+      "name": "Flowsilver PLC Raid, Twi. LBR",
+      "desc": "Complete ^FF9E00Flowsilver Palace^C9F0F8 or ^FF9E00Twilight Library^C9F0F8 with a Faction Squad for 3 times.",
+      "require_complete_times": 3,
+      "faction_score": 200
+    },
+    {
+      "id": 4926,
+      "name": "Uncharted PRD Raid/Icebound UDW",
+      "desc": "Complete ^FF9E00Uncharted Paradise^C9F0F8 or ^FF9E00Icebound Underworld Level Ten^C9F0F8 with a Faction Squad for 2 times.",
+      "require_complete_times": 2,
+      "faction_score": 200
+    },
+    {
+      "id": 4927,
+      "name": "Dawnlight Halls / Cloud Abode ",
+      "desc": "Complete ^FF9E00Dawnlight Halls^C9F0F8 or ^FF9E00Cloud Abode^C9F0F8 with a Faction Squad for 1 time.",
+      "require_complete_times": 1,
+      "faction_score": 200
+    },
+    {
+      "id": 4928,
+      "name": "Wraith Comamnder Elimination",
+      "desc": "At least 20 Faction members have defeated Wraith Commander Haspon and acquire his Corrupted Soul.",
+      "require_complete_times": 20,
+      "faction_money": 300
+    },
+    {
+      "id": 4929,
+      "name": "Arigora Battles",
+      "desc": "Faction members have participated Arigora Colosseum battles for 200 times.",
+      "require_complete_times": 200,
+      "faction_money": 300
+    },
+    {
+      "id": 4930,
+      "name": "Cute Pet",
+      "desc": "Faction members have been blessed by Faction Pet for 200 times.",
+      "require_complete_times": 200,
+      "faction_money": 300
+    }
+  ]
+}

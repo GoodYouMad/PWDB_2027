@@ -1,0 +1,226 @@
+{
+  "list_index": 68,
+  "list_name": "RECIPE_MAJOR_TYPE",
+  "list_type": 68,
+  "item_count": 52,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": "Weapon"
+    },
+    {
+      "id": 5,
+      "name": "Armor"
+    },
+    {
+      "id": 8,
+      "name": "Access."
+    },
+    {
+      "id": 383,
+      "name": "Herb"
+    },
+    {
+      "id": 389,
+      "name": "Charm of Optimization"
+    },
+    {
+      "id": 429,
+      "name": "Equip Material"
+    },
+    {
+      "id": 470,
+      "name": "Medica Material"
+    },
+    {
+      "id": 498,
+      "name": "AeroS"
+    },
+    {
+      "id": 501,
+      "name": "Clothes"
+    },
+    {
+      "id": 633,
+      "name": "Gems Formulations"
+    },
+    {
+      "id": 1109,
+      "name": "Magic Stones"
+    },
+    {
+      "id": 1120,
+      "name": "Market Activity Use of Formula"
+    },
+    {
+      "id": 1164,
+      "name": "Ammo"
+    },
+    {
+      "id": 1231,
+      "name": "Skill Item Formulation"
+    },
+    {
+      "id": 1536,
+      "name": "Pet egg"
+    },
+    {
+      "id": 1763,
+      "name": "Purified probability of item"
+    },
+    {
+      "id": 2040,
+      "name": "Misc."
+    },
+    {
+      "id": 2155,
+      "name": "N/A覆霜城圣境装备"
+    },
+    {
+      "id": 2265,
+      "name": "N/A新物品配方"
+    },
+    {
+      "id": 2720,
+      "name": "N/A测试用配方目录不要新加了"
+    },
+    {
+      "id": 3068,
+      "name": "N/A资料片相关"
+    },
+    {
+      "id": 3655,
+      "name": "Flyer Ticket"
+    },
+    {
+      "id": 3767,
+      "name": "Genie Recipe"
+    },
+    {
+      "id": 3996,
+      "name": "09 FC Material Exchange"
+    },
+    {
+      "id": 4200,
+      "name": "Nirvana Palace Blueprints"
+    },
+    {
+      "id": 4542,
+      "name": "About Regional Quests"
+    },
+    {
+      "id": 4774,
+      "name": "N/A新生产技能"
+    },
+    {
+      "id": 4848,
+      "name": "N/A库任务"
+    },
+    {
+      "id": 4958,
+      "name": "Faction Instance Manufacture"
+    },
+    {
+      "id": 5163,
+      "name": "N/A2011资料片装备生产"
+    },
+    {
+      "id": 5270,
+      "name": "N/A北美专用MTest002"
+    },
+    {
+      "id": 5505,
+      "name": "Previewable"
+    },
+    {
+      "id": 5612,
+      "name": "Realm War Reward"
+    },
+    {
+      "id": 6569,
+      "name": "n/a2013资料片技能书生产"
+    },
+    {
+      "id": 6908,
+      "name": "2014 Expansion-related"
+    },
+    {
+      "id": 7813,
+      "name": "Ten-year Anniversary Recipe"
+    },
+    {
+      "id": 7859,
+      "name": "2015 Recipe for Production"
+    },
+    {
+      "id": 8780,
+      "name": "n/a2015年11月资料片相关配方"
+    },
+    {
+      "id": 9214,
+      "name": "2016 Event Recipes"
+    },
+    {
+      "id": 9465,
+      "name": "n/a竞技场相关配方"
+    },
+    {
+      "id": 9470,
+      "name": "n/a2016白帝城"
+    },
+    {
+      "id": 9519,
+      "name": "n/a2016年竞技场相关配方"
+    },
+    {
+      "id": 9666,
+      "name": "JP Only"
+    },
+    {
+      "id": 9718,
+      "name": "2017 Crafting Recipes"
+    },
+    {
+      "id": 9896,
+      "name": "Avatar Trade"
+    },
+    {
+      "id": 10046,
+      "name": "n/a2018相关生产配方"
+    },
+    {
+      "id": 10445,
+      "name": "Artifact Soul Reforge"
+    },
+    {
+      "id": 11042,
+      "name": "2019 Crafting Recipe"
+    },
+    {
+      "id": 11132,
+      "name": "For TW "
+    },
+    {
+      "id": 11142,
+      "name": "2019 RI Craft Recipe"
+    },
+    {
+      "id": 11295,
+      "name": "2020 Crafting Recipe"
+    },
+    {
+      "id": 11923,
+      "name": "2021 Crafting Recipe"
+    }
+  ]
+}

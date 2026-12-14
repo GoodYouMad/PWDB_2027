@@ -1,0 +1,370 @@
+{
+  "list_index": 314,
+  "list_name": "HIGH_POLY_CUSTOMIZEDATA_ESSENCE",
+  "list_type": 314,
+  "item_count": 58,
+  "item_size": 324,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_data",
+    "file_icon"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128"
+  ],
+  "items": [
+    {
+      "id": 2180,
+      "name": "Preset 01",
+      "file_data": "facedata\\高模\\人族女\\正常脸.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\预设女01.tga"
+    },
+    {
+      "id": 2181,
+      "name": "Preset 02",
+      "file_data": "facedata\\高模\\人族女\\预设02.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\预设女02.tga"
+    },
+    {
+      "id": 2182,
+      "name": "Preset 03",
+      "file_data": "facedata\\高模\\人族女\\预设03.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\预设女03.tga"
+    },
+    {
+      "id": 2214,
+      "name": "Preset 04",
+      "file_data": "facedata\\高模\\人族女\\预设04.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\预设女04.tga"
+    },
+    {
+      "id": 2218,
+      "name": "Preset 05",
+      "file_data": "facedata\\高模\\人族女\\预设05.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\预设女05.tga"
+    },
+    {
+      "id": 2219,
+      "name": "Preset 06",
+      "file_data": "facedata\\高模\\人族女\\预设06.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\预设女06.tga"
+    },
+    {
+      "id": 2371,
+      "name": "Preset 01",
+      "file_data": "facedata\\高模\\羽族男\\正常脸.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男01.tga"
+    },
+    {
+      "id": 2388,
+      "name": "Preset 07",
+      "file_data": "facedata\\高模\\人族女\\预设07.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\预设女07.tga"
+    },
+    {
+      "id": 2389,
+      "name": "Preset 02",
+      "file_data": "facedata\\高模\\羽族男\\预设02.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男02.tga"
+    },
+    {
+      "id": 2390,
+      "name": "Preset 03",
+      "file_data": "facedata\\高模\\羽族男\\预设03.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男03.tga"
+    },
+    {
+      "id": 2391,
+      "name": "Preset 04",
+      "file_data": "facedata\\高模\\羽族男\\预设04.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男04.tga"
+    },
+    {
+      "id": 2392,
+      "name": "Preset 05",
+      "file_data": "facedata\\高模\\羽族男\\预设05.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男05.tga"
+    },
+    {
+      "id": 2393,
+      "name": "Preset 06",
+      "file_data": "facedata\\高模\\羽族男\\预设06.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男06.tga"
+    },
+    {
+      "id": 2394,
+      "name": "Preset 07",
+      "file_data": "facedata\\高模\\羽族男\\预设07.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男07.tga"
+    },
+    {
+      "id": 2398,
+      "name": "Preset 08",
+      "file_data": "facedata\\高模\\羽族男\\预设08.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男08.tga"
+    },
+    {
+      "id": 2399,
+      "name": "Preset 09",
+      "file_data": "facedata\\高模\\羽族男\\预设09.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男09.tga"
+    },
+    {
+      "id": 2400,
+      "name": "Preset 10",
+      "file_data": "facedata\\高模\\羽族男\\预设10.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男10.tga"
+    },
+    {
+      "id": 2401,
+      "name": "Preset 11",
+      "file_data": "facedata\\高模\\羽族男\\预设11.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男11.tga"
+    },
+    {
+      "id": 2402,
+      "name": "Preset 12",
+      "file_data": "facedata\\高模\\羽族男\\预设12.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男12.tga"
+    },
+    {
+      "id": 2403,
+      "name": "Preset 08",
+      "file_data": "facedata\\高模\\人族女\\预设08.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\预设女08.tga"
+    },
+    {
+      "id": 2404,
+      "name": "Preset 09",
+      "file_data": "facedata\\高模\\人族女\\预设09.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\预设女09.tga"
+    },
+    {
+      "id": 2405,
+      "name": "Preset 10",
+      "file_data": "facedata\\高模\\人族女\\预设10.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\预设女10.tga"
+    },
+    {
+      "id": 2406,
+      "name": "Preset 11",
+      "file_data": "facedata\\高模\\人族女\\预设11.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\预设女11.tga"
+    },
+    {
+      "id": 2407,
+      "name": "Preset 12",
+      "file_data": "facedata\\高模\\人族女\\预设12.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\预设女12.tga"
+    },
+    {
+      "id": 2408,
+      "name": "Body Preset 01",
+      "file_data": "facedata\\高模\\羽族男\\正常脸.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\普通男身材.tga"
+    },
+    {
+      "id": 2409,
+      "name": "Body Preset 02",
+      "file_data": "facedata\\高模\\羽族男\\身体预设02.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\清秀男身材.tga"
+    },
+    {
+      "id": 2410,
+      "name": "Body Preset 03",
+      "file_data": "facedata\\高模\\羽族男\\身体预设03.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\深沉男身材.tga"
+    },
+    {
+      "id": 2411,
+      "name": "Body Preset 04",
+      "file_data": "facedata\\高模\\羽族男\\身体预设04.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\英俊男身材.tga"
+    },
+    {
+      "id": 2412,
+      "name": "Body Preset 01",
+      "file_data": "facedata\\高模\\人族女\\正常脸.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\普通女身材.tga"
+    },
+    {
+      "id": 2413,
+      "name": "Body Preset 02",
+      "file_data": "facedata\\高模\\人族女\\身体预设02.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\可爱女身材.tga"
+    },
+    {
+      "id": 2414,
+      "name": "Body Preset 03",
+      "file_data": "facedata\\高模\\人族女\\身体预设03.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\高贵女身材.tga"
+    },
+    {
+      "id": 2415,
+      "name": "Body Preset 04",
+      "file_data": "facedata\\高模\\人族女\\身体预设04.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\清纯女身材.tga"
+    },
+    {
+      "id": 2416,
+      "name": "Male Body Preset 05",
+      "file_data": "facedata\\高模\\羽族男\\身体预设05.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\英武男身材.tga"
+    },
+    {
+      "id": 2417,
+      "name": "Female Body Preset 05",
+      "file_data": "facedata\\高模\\人族女\\身体预设05.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\狂野女身材.tga"
+    },
+    {
+      "id": 2513,
+      "name": "Male01_Human",
+      "file_data": "facedata\\高模\\羽族男\\正常脸.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男01_人族.tga"
+    },
+    {
+      "id": 2514,
+      "name": "Male02_Human",
+      "file_data": "facedata\\高模\\羽族男\\预设02.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男02_人族.tga"
+    },
+    {
+      "id": 2515,
+      "name": "Male03_Human",
+      "file_data": "facedata\\高模\\羽族男\\预设03.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男03_人族.tga"
+    },
+    {
+      "id": 2516,
+      "name": "Male04_Human",
+      "file_data": "facedata\\高模\\羽族男\\预设04.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男04_人族.tga"
+    },
+    {
+      "id": 2517,
+      "name": "Male05_Human",
+      "file_data": "facedata\\高模\\羽族男\\预设05.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男05_人族.tga"
+    },
+    {
+      "id": 2518,
+      "name": "Male06_Human",
+      "file_data": "facedata\\高模\\羽族男\\预设06.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男06_人族.tga"
+    },
+    {
+      "id": 2519,
+      "name": "Male07_Human",
+      "file_data": "facedata\\高模\\羽族男\\预设07.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男07_人族.tga"
+    },
+    {
+      "id": 2520,
+      "name": "Male08_Human",
+      "file_data": "facedata\\高模\\羽族男\\预设08.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男08_人族.tga"
+    },
+    {
+      "id": 2521,
+      "name": "Male09_Human",
+      "file_data": "facedata\\高模\\羽族男\\预设09.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男09_人族.tga"
+    },
+    {
+      "id": 2522,
+      "name": "Male10_Human",
+      "file_data": "facedata\\高模\\羽族男\\预设10.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男10_人族.tga"
+    },
+    {
+      "id": 2523,
+      "name": "Male11_Human",
+      "file_data": "facedata\\高模\\羽族男\\预设11.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男11_人族.tga"
+    },
+    {
+      "id": 2524,
+      "name": "Male12_Human",
+      "file_data": "facedata\\高模\\羽族男\\预设12.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\预设男12_人族.tga"
+    },
+    {
+      "id": 2571,
+      "name": "White Dawn",
+      "file_data": "facedata\\高模\\妖族男\\预设01.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\白霄.tga"
+    },
+    {
+      "id": 2572,
+      "name": "Red Plume",
+      "file_data": "facedata\\高模\\妖族男\\预设02.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\红翎.tga"
+    },
+    {
+      "id": 2575,
+      "name": "Long Cloud",
+      "file_data": "facedata\\高模\\妖族男\\关羽.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\关羽.tga"
+    },
+    {
+      "id": 2576,
+      "name": "General",
+      "file_data": "facedata\\高模\\妖族男\\将军.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\将军.tga"
+    },
+    {
+      "id": 2577,
+      "name": "Diligent",
+      "file_data": "facedata\\高模\\妖族男\\敬业.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\敬业.tga"
+    },
+    {
+      "id": 2578,
+      "name": "Saiyan",
+      "file_data": "facedata\\高模\\妖族男\\赛亚.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\赛亚.tga"
+    },
+    {
+      "id": 2579,
+      "name": "Divine",
+      "file_data": "facedata\\高模\\妖族男\\神威.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\神威.tga"
+    },
+    {
+      "id": 2580,
+      "name": "Gorgeous",
+      "file_data": "facedata\\高模\\妖族男\\帅男.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\帅男.tga"
+    },
+    {
+      "id": 2581,
+      "name": "Sky",
+      "file_data": "facedata\\高模\\妖族男\\小空.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\小空.tga"
+    },
+    {
+      "id": 2582,
+      "name": "Heroic",
+      "file_data": "facedata\\高模\\妖族男\\英姿.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\英姿.tga"
+    },
+    {
+      "id": 2583,
+      "name": "Superior",
+      "file_data": "facedata\\高模\\妖族男\\优越.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\优越.tga"
+    },
+    {
+      "id": 2584,
+      "name": "Cinnabar Sand",
+      "file_data": "facedata\\高模\\妖族男\\朱砂.ini",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\朱砂.tga"
+    }
+  ]
+}

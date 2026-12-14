@@ -1,0 +1,52 @@
+{
+  "list_index": 163,
+  "list_name": "MONEY_CONVERTIBLE_ESSENCE",
+  "list_type": 163,
+  "item_count": 2,
+  "item_size": 344,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 37612,
+      "name": "Bank Check (10 Golds)",
+      "file_matter": "Models\\Matters\\物品\\普通易容卷轴\\普通易容卷轴.ecm",
+      "file_icon": "钱庄通票2.dds",
+      "price": 10,
+      "shop_price": 50000000,
+      "pile_num_max": 9999,
+      "proc_type": 17
+    },
+    {
+      "id": 37613,
+      "name": "Bank Check (1 Gold)",
+      "file_matter": "Models\\Matters\\物品\\普通易容卷轴\\普通易容卷轴.ecm",
+      "file_icon": "钱庄通票1.dds",
+      "price": 1,
+      "shop_price": 5000000,
+      "pile_num_max": 9999,
+      "proc_type": 17
+    }
+  ]
+}

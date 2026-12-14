@@ -1,0 +1,37 @@
+{
+  "list_index": 372,
+  "list_name": "NEW_HAND_EVENT_EXPUP",
+  "list_type": 372,
+  "item_count": 1,
+  "item_size": 88,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "exp_bonus_max_reincarnation",
+    "exp_bonus_max_level",
+    "exp_bonus_rate",
+    "realm_exp_max_relm_level",
+    "realm_exp_rate"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 7028,
+      "name": "Beginner Event 1",
+      "exp_bonus_max_reincarnation": 2,
+      "exp_bonus_max_level": 100,
+      "exp_bonus_rate": 100,
+      "realm_exp_max_relm_level": 41,
+      "realm_exp_rate": 100
+    }
+  ]
+}

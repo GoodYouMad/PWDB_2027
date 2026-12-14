@@ -1,0 +1,54 @@
+{
+  "list_index": 329,
+  "list_name": "CAMP_TOKEN_UPGRADE_ESSENCE",
+  "list_type": 329,
+  "item_count": 2,
+  "item_size": 348,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "swallow_exp",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 62848,
+      "name": "Soul Split Panacea",
+      "file_icon": "分灵散.dds",
+      "swallow_exp": 1,
+      "price": 1,
+      "shop_price": 10000,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 65701,
+      "name": "Soul Split Panacea",
+      "file_icon": "分灵散.dds",
+      "swallow_exp": 1,
+      "price": 1,
+      "shop_price": 10000,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    }
+  ]
+}

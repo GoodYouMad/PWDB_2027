@@ -1,0 +1,163 @@
+{
+  "list_index": 357,
+  "list_name": "COURSE_SUITE_ESSENCE",
+  "list_type": 357,
+  "item_count": 12,
+  "item_size": 124,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "type_mask",
+    "unk2",
+    "bonus_1_max_count",
+    "bonus_1_type",
+    "bonus_1_unk6",
+    "bonus_1_increase",
+    "bonus_2_max_count",
+    "bonus_2_type",
+    "bonus_2_unk6",
+    "bonus_2_increase",
+    "bonus_3_max_count",
+    "bonus_3_type",
+    "bonus_3_unk6",
+    "bonus_3_increase"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 66226,
+      "name": "Luneskan Knight",
+      "type_mask": 1,
+      "bonus_1_max_count": 2,
+      "bonus_1_unk6": 10000,
+      "bonus_1_increase": 2000
+    },
+    {
+      "id": 66255,
+      "name": "Glacier City",
+      "type_mask": 2,
+      "bonus_1_max_count": 5,
+      "bonus_1_unk6": 10000,
+      "bonus_1_increase": 6000
+    },
+    {
+      "id": 66256,
+      "name": "The City of Tideswell",
+      "type_mask": 4,
+      "bonus_1_max_count": 3,
+      "bonus_1_type": 1,
+      "bonus_1_unk6": 10000,
+      "bonus_1_increase": 5000
+    },
+    {
+      "id": 66257,
+      "name": "Archosaur City",
+      "type_mask": 8,
+      "bonus_1_max_count": 2,
+      "bonus_1_type": 1,
+      "bonus_1_unk6": 10000,
+      "bonus_1_increase": 1000
+    },
+    {
+      "id": 66258,
+      "name": "Morai",
+      "type_mask": 16,
+      "bonus_1_max_count": 3,
+      "bonus_1_type": 2,
+      "bonus_1_unk6": 10000,
+      "bonus_1_increase": 10000,
+      "bonus_2_max_count": 6,
+      "bonus_2_type": 1,
+      "bonus_2_unk6": 10000,
+      "bonus_2_increase": 15000
+    },
+    {
+      "id": 66259,
+      "name": "Neverfall",
+      "type_mask": 32,
+      "bonus_1_unk6": 10000
+    },
+    {
+      "id": 66260,
+      "name": "Cxi",
+      "type_mask": 64,
+      "bonus_1_max_count": 3,
+      "bonus_1_unk6": 10000,
+      "bonus_1_increase": 10000
+    },
+    {
+      "id": 66261,
+      "name": "Arcane Academy",
+      "type_mask": 128,
+      "unk2": 1,
+      "bonus_1_max_count": 1,
+      "bonus_1_unk6": 10000,
+      "bonus_1_increase": 5000
+    },
+    {
+      "id": 66262,
+      "name": "Traveler",
+      "type_mask": 65536,
+      "bonus_1_max_count": 3,
+      "bonus_1_unk6": 10000,
+      "bonus_1_increase": 3000,
+      "bonus_2_max_count": 6,
+      "bonus_2_unk6": 10000,
+      "bonus_2_increase": 10000
+    },
+    {
+      "id": 66263,
+      "name": "Prophet",
+      "type_mask": 131072,
+      "bonus_1_max_count": 3,
+      "bonus_1_unk6": 10000,
+      "bonus_1_increase": 5000,
+      "bonus_2_max_count": 4,
+      "bonus_2_unk6": 10000,
+      "bonus_2_increase": 10000
+    },
+    {
+      "id": 66264,
+      "name": "Warrior",
+      "type_mask": 262144,
+      "bonus_1_max_count": 2,
+      "bonus_1_unk6": 10000,
+      "bonus_1_increase": 3500,
+      "bonus_2_max_count": 4,
+      "bonus_2_unk6": 10000,
+      "bonus_2_increase": 7000,
+      "bonus_3_max_count": 5,
+      "bonus_3_unk6": 10000,
+      "bonus_3_increase": 10500
+    },
+    {
+      "id": 66265,
+      "name": "Guard",
+      "type_mask": 524288,
+      "bonus_1_max_count": 3,
+      "bonus_1_unk6": 5000,
+      "bonus_1_increase": 5000,
+      "bonus_2_max_count": 6,
+      "bonus_2_unk6": 5000,
+      "bonus_2_increase": 16000
+    }
+  ]
+}

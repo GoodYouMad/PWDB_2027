@@ -1,0 +1,1070 @@
+{
+  "list_index": 69,
+  "list_name": "RECIPE_SUB_TYPE",
+  "list_type": 69,
+  "item_count": 263,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 2,
+      "name": "Sword"
+    },
+    {
+      "id": 6,
+      "name": "Bracelet"
+    },
+    {
+      "id": 9,
+      "name": "Ring"
+    },
+    {
+      "id": 63,
+      "name": "Long Whip"
+    },
+    {
+      "id": 68,
+      "name": "Leg Wear"
+    },
+    {
+      "id": 90,
+      "name": "Amulet"
+    },
+    {
+      "id": 113,
+      "name": "Polearm"
+    },
+    {
+      "id": 138,
+      "name": "Robe"
+    },
+    {
+      "id": 165,
+      "name": "Body Wear"
+    },
+    {
+      "id": 168,
+      "name": "Head Wear"
+    },
+    {
+      "id": 169,
+      "name": "Boots"
+    },
+    {
+      "id": 170,
+      "name": "Magic"
+    },
+    {
+      "id": 227,
+      "name": "A/H"
+    },
+    {
+      "id": 277,
+      "name": "Bow"
+    },
+    {
+      "id": 323,
+      "name": "Fists"
+    },
+    {
+      "id": 358,
+      "name": "Pendant"
+    },
+    {
+      "id": 384,
+      "name": "Healing Potions"
+    },
+    {
+      "id": 385,
+      "name": "Increase Mana Point"
+    },
+    {
+      "id": 386,
+      "name": "Increase HP and Mana"
+    },
+    {
+      "id": 387,
+      "name": "Antidotes"
+    },
+    {
+      "id": 390,
+      "name": "Utility Charm"
+    },
+    {
+      "id": 406,
+      "name": "Magical Attack Booster Charm"
+    },
+    {
+      "id": 407,
+      "name": "Defense Booster Charm"
+    },
+    {
+      "id": 408,
+      "name": "Barrier Charm"
+    },
+    {
+      "id": 427,
+      "name": "Instant Antidote"
+    },
+    {
+      "id": 430,
+      "name": "Lumber"
+    },
+    {
+      "id": 435,
+      "name": "Metals"
+    },
+    {
+      "id": 440,
+      "name": "Stones"
+    },
+    {
+      "id": 445,
+      "name": "Textiles"
+    },
+    {
+      "id": 450,
+      "name": "Energy Sources"
+    },
+    {
+      "id": 455,
+      "name": "Accessories"
+    },
+    {
+      "id": 460,
+      "name": "Oils"
+    },
+    {
+      "id": 465,
+      "name": "Leather"
+    },
+    {
+      "id": 471,
+      "name": "Classified Material"
+    },
+    {
+      "id": 475,
+      "name": "Herb"
+    },
+    {
+      "id": 481,
+      "name": "Sachet Type"
+    },
+    {
+      "id": 487,
+      "name": "Coloured material"
+    },
+    {
+      "id": 499,
+      "name": "AeroS"
+    },
+    {
+      "id": 500,
+      "name": "Medium"
+    },
+    {
+      "id": 502,
+      "name": "Body Wear"
+    },
+    {
+      "id": 503,
+      "name": "Leg Wear"
+    },
+    {
+      "id": 504,
+      "name": "Bracelet"
+    },
+    {
+      "id": 505,
+      "name": "Boots"
+    },
+    {
+      "id": 634,
+      "name": "Gems Inlay"
+    },
+    {
+      "id": 705,
+      "name": "Semi-Manufactured Goods"
+    },
+    {
+      "id": 1110,
+      "name": "Magic Stones"
+    },
+    {
+      "id": 1121,
+      "name": "Activity of CB Wolf grandmother"
+    },
+    {
+      "id": 1165,
+      "name": "Bow"
+    },
+    {
+      "id": 1166,
+      "name": "Crossbow"
+    },
+    {
+      "id": 1167,
+      "name": "Slingshot"
+    },
+    {
+      "id": 1232,
+      "name": "Basic Skill Item"
+    },
+    {
+      "id": 1537,
+      "name": "Synthesize pet view"
+    },
+    {
+      "id": 1538,
+      "name": "Pet Love Card"
+    },
+    {
+      "id": 1764,
+      "name": "Bless stone"
+    },
+    {
+      "id": 2012,
+      "name": "Speed Up"
+    },
+    {
+      "id": 2041,
+      "name": "Frostcovered City"
+    },
+    {
+      "id": 2050,
+      "name": "The Lunar Glade"
+    },
+    {
+      "id": 2078,
+      "name": "The Lunar Glade"
+    },
+    {
+      "id": 2131,
+      "name": "The Lunar Glade"
+    },
+    {
+      "id": 2151,
+      "name": "N/A商城道具转换"
+    },
+    {
+      "id": 2156,
+      "name": "Weapon"
+    },
+    {
+      "id": 2157,
+      "name": "Armor"
+    },
+    {
+      "id": 2158,
+      "name": "Access."
+    },
+    {
+      "id": 2185,
+      "name": "Mrtl."
+    },
+    {
+      "id": 2266,
+      "name": "N/A天书配方"
+    },
+    {
+      "id": 2267,
+      "name": "N/A技能书配方"
+    },
+    {
+      "id": 2399,
+      "name": "N/A商城卖技能书特殊配方"
+    },
+    {
+      "id": 2412,
+      "name": "Pet Trade"
+    },
+    {
+      "id": 2728,
+      "name": "N/A08新年活动配方"
+    },
+    {
+      "id": 2735,
+      "name": "N/A飞剑加速配方"
+    },
+    {
+      "id": 2816,
+      "name": "N/A天人功能测试"
+    },
+    {
+      "id": 2824,
+      "name": "N/A神秘商人奖励兑换配方"
+    },
+    {
+      "id": 2882,
+      "name": "N/A寻龙材料配方"
+    },
+    {
+      "id": 2913,
+      "name": "N/A资料版"
+    },
+    {
+      "id": 2975,
+      "name": "N/A资料版"
+    },
+    {
+      "id": 3021,
+      "name": "N/A资料版"
+    },
+    {
+      "id": 3046,
+      "name": "The Tournament"
+    },
+    {
+      "id": 3069,
+      "name": "N/A任务用"
+    },
+    {
+      "id": 3074,
+      "name": "N/A技能书用"
+    },
+    {
+      "id": 3105,
+      "name": "N/A随机生产用"
+    },
+    {
+      "id": 3111,
+      "name": "N/A停服转蛋"
+    },
+    {
+      "id": 3113,
+      "name": "Cards"
+    },
+    {
+      "id": 3242,
+      "name": "N/A商城端午节促销用配方"
+    },
+    {
+      "id": 3249,
+      "name": "N/A资料片橙装生产配方"
+    },
+    {
+      "id": 3332,
+      "name": "N/A08例行活动_大逃杀"
+    },
+    {
+      "id": 3356,
+      "name": "N/A赌装备配方"
+    },
+    {
+      "id": 3471,
+      "name": "N/A赌装备防具配方"
+    },
+    {
+      "id": 3573,
+      "name": "N/A赌装备饰品配方"
+    },
+    {
+      "id": 3628,
+      "name": "N/A08例行活动_新冥兽城"
+    },
+    {
+      "id": 3641,
+      "name": "N/A商城促销用"
+    },
+    {
+      "id": 3656,
+      "name": "Flyer Ticket"
+    },
+    {
+      "id": 3660,
+      "name": "N/A声望牌子配方"
+    },
+    {
+      "id": 3663,
+      "name": "N/A签到活动配方"
+    },
+    {
+      "id": 3715,
+      "name": "N/A圣诞活动巧克力"
+    },
+    {
+      "id": 3742,
+      "name": "09 Valentine's Day Crafting"
+    },
+    {
+      "id": 3768,
+      "name": "Infliction"
+    },
+    {
+      "id": 3769,
+      "name": "Longevity"
+    },
+    {
+      "id": 3770,
+      "name": "Zeal"
+    },
+    {
+      "id": 3771,
+      "name": "Discipline"
+    },
+    {
+      "id": 3778,
+      "name": "EURO|欧洲新手卡武器"
+    },
+    {
+      "id": 3791,
+      "name": "EURO|欧洲新手卡防具"
+    },
+    {
+      "id": 3819,
+      "name": "Genie Gear"
+    },
+    {
+      "id": 3940,
+      "name": "Warsong City"
+    },
+    {
+      "id": 3947,
+      "name": "May 09 Box of Luck"
+    },
+    {
+      "id": 3997,
+      "name": "Badge of Jin Frag. Exchange"
+    },
+    {
+      "id": 4119,
+      "name": "N/A09年8月非常完美包"
+    },
+    {
+      "id": 4144,
+      "name": "Aquadash Exchange"
+    },
+    {
+      "id": 4150,
+      "name": "09中秋|09国庆中秋活动配方"
+    },
+    {
+      "id": 4162,
+      "name": "JP|日本活动"
+    },
+    {
+      "id": 4201,
+      "name": "Nirvance Palace Manufacture"
+    },
+    {
+      "id": 4242,
+      "name": "N/A神月拳套升级轮回武器配方02"
+    },
+    {
+      "id": 4261,
+      "name": "N/A神月防具升级轮回防具配方18"
+    },
+    {
+      "id": 4281,
+      "name": "N/A神月升级轮回武器二次升级配方19"
+    },
+    {
+      "id": 4300,
+      "name": "N/A神月升级轮回防具二次升级配方18"
+    },
+    {
+      "id": 4320,
+      "name": "N/A神月升级轮回武器三次升级配方19"
+    },
+    {
+      "id": 4339,
+      "name": "N/A神月升级轮回防具三次升级配方18"
+    },
+    {
+      "id": 4385,
+      "name": "N/A黄昏幡杖升级轮回武器配方04"
+    },
+    {
+      "id": 4404,
+      "name": "N/A黄昏防具升级轮回防具配方18"
+    },
+    {
+      "id": 4424,
+      "name": "N/A黄昏升级轮回武器二次升级配方19"
+    },
+    {
+      "id": 4443,
+      "name": "N/A黄昏升级轮回防具二次升级配方18"
+    },
+    {
+      "id": 4463,
+      "name": "N/A黄昏升级轮回武器三次升级配方19"
+    },
+    {
+      "id": 4482,
+      "name": "Tideborn Dagger"
+    },
+    {
+      "id": 4499,
+      "name": "Tideborn Soulsphere"
+    },
+    {
+      "id": 4543,
+      "name": "Shattered Cloud Islands"
+    },
+    {
+      "id": 4547,
+      "name": "N/A反隐药水配方"
+    },
+    {
+      "id": 4567,
+      "name": "Shattered Cloud Reward"
+    },
+    {
+      "id": 4576,
+      "name": "Shattered Cloud Islands"
+    },
+    {
+      "id": 4580,
+      "name": "N/A折戟台骑宠白豹"
+    },
+    {
+      "id": 4593,
+      "name": "N/A生产大师相关"
+    },
+    {
+      "id": 4628,
+      "name": "N/A彩票用5级天书生产"
+    },
+    {
+      "id": 4698,
+      "name": "Celestial Neutrality"
+    },
+    {
+      "id": 4761,
+      "name": "N/A10年丛林遗迹活动"
+    },
+    {
+      "id": 4771,
+      "name": "Rank IX Manufacture"
+    },
+    {
+      "id": 4775,
+      "name": "N/A磨刀石配方"
+    },
+    {
+      "id": 4849,
+      "name": "N/A库任务武器"
+    },
+    {
+      "id": 4898,
+      "name": "N/A库任务杂类"
+    },
+    {
+      "id": 4940,
+      "name": "Ashura's Hollow"
+    },
+    {
+      "id": 4959,
+      "name": "Weapon Upgrade Recipe"
+    },
+    {
+      "id": 4960,
+      "name": "Armor Upgrade Recipe"
+    },
+    {
+      "id": 4961,
+      "name": "Weapon Reset Recipe"
+    },
+    {
+      "id": 4962,
+      "name": "Armor Reset Recipe"
+    },
+    {
+      "id": 5034,
+      "name": "N/A关卡用生产"
+    },
+    {
+      "id": 5081,
+      "name": "Rank 9 Upgrade Recipe"
+    },
+    {
+      "id": 5143,
+      "name": "Trade"
+    },
+    {
+      "id": 5150,
+      "name": "For US only"
+    },
+    {
+      "id": 5164,
+      "name": "N/A武器继承生产配方"
+    },
+    {
+      "id": 5165,
+      "name": "N/A装备普通生产配方"
+    },
+    {
+      "id": 5195,
+      "name": "Treasure Map Manufacture"
+    },
+    {
+      "id": 5218,
+      "name": "N/A上签兑换"
+    },
+    {
+      "id": 5260,
+      "name": "Brew of Morai"
+    },
+    {
+      "id": 5271,
+      "name": "N/AGM20品KTest013"
+    },
+    {
+      "id": 5329,
+      "name": "N/AGM21品KTest050"
+    },
+    {
+      "id": 5411,
+      "name": "N/AGM20品2次随机KTest051"
+    },
+    {
+      "id": 5412,
+      "name": "N/AGM21品2次随机KTest052"
+    },
+    {
+      "id": 5503,
+      "name": "Event"
+    },
+    {
+      "id": 5506,
+      "name": "Nirvana Palace Weapon"
+    },
+    {
+      "id": 5507,
+      "name": "Faction Base Weapon"
+    },
+    {
+      "id": 5508,
+      "name": "Faction Base Armor"
+    },
+    {
+      "id": 5613,
+      "name": "Realm War Weapon"
+    },
+    {
+      "id": 5614,
+      "name": "Realm War Armor"
+    },
+    {
+      "id": 5615,
+      "name": "Realm War Accessory"
+    },
+    {
+      "id": 5616,
+      "name": "Realm War Material"
+    },
+    {
+      "id": 5655,
+      "name": "Armor Conversion"
+    },
+    {
+      "id": 5776,
+      "name": "Accessory Conversion"
+    },
+    {
+      "id": 5837,
+      "name": "Lv16 Weapon Reforge "
+    },
+    {
+      "id": 5853,
+      "name": "Focus"
+    },
+    {
+      "id": 5886,
+      "name": "N/A特权卡装备分解"
+    },
+    {
+      "id": 6005,
+      "name": "N/A北美国战相关"
+    },
+    {
+      "id": 6070,
+      "name": "N/A帮派基地新加"
+    },
+    {
+      "id": 6076,
+      "name": "Flyer/Egg Recycle"
+    },
+    {
+      "id": 6128,
+      "name": "2014 Golden Snake Blessing Exch"
+    },
+    {
+      "id": 6133,
+      "name": "N/A10人仙魔99副本"
+    },
+    {
+      "id": 6151,
+      "name": "May 1st Event"
+    },
+    {
+      "id": 6158,
+      "name": "Bound Order Skill Book"
+    },
+    {
+      "id": 6244,
+      "name": "Upgrade Flyers"
+    },
+    {
+      "id": 6275,
+      "name": "N/A2013年6月轮回升级新八军"
+    },
+    {
+      "id": 6438,
+      "name": "N/A2013年PK赛补给品"
+    },
+    {
+      "id": 6497,
+      "name": "n/a2013新手赛马筹码兑换"
+    },
+    {
+      "id": 6557,
+      "name": "n/a2013流银宫转生境界技能相关"
+    },
+    {
+      "id": 6570,
+      "name": "Skillbook Recipe"
+    },
+    {
+      "id": 6672,
+      "name": "n/a2013跨服活动奖励"
+    },
+    {
+      "id": 6685,
+      "name": "N/A2013伏波堂奖励"
+    },
+    {
+      "id": 6690,
+      "name": "N/A2013飞剑加速配方"
+    },
+    {
+      "id": 6886,
+      "name": "N/A2014千里传情"
+    },
+    {
+      "id": 6909,
+      "name": "2014 Faction PVP Prize Exchange"
+    },
+    {
+      "id": 6973,
+      "name": "N/A测试用目录"
+    },
+    {
+      "id": 6975,
+      "name": "N/A2014三季度中转天书相关配方"
+    },
+    {
+      "id": 7008,
+      "name": "2014 New Rank 8 Upgrades"
+    },
+    {
+      "id": 7010,
+      "name": "September 2014 Expansion Pack"
+    },
+    {
+      "id": 7227,
+      "name": "2014 New Class Equipment"
+    },
+    {
+      "id": 7532,
+      "name": "2014 Order Upgrades"
+    },
+    {
+      "id": 7533,
+      "name": "N/A2014武神16品升级"
+    },
+    {
+      "id": 7790,
+      "name": "2014 Event Reward Exchange Info"
+    },
+    {
+      "id": 7814,
+      "name": "Anniversary Crafting"
+    },
+    {
+      "id": 7820,
+      "name": "2014 Health/Mana Charm Upgrade"
+    },
+    {
+      "id": 7860,
+      "name": "2015 Repymnt Revenge Manufactre"
+    },
+    {
+      "id": 7862,
+      "name": "N/A2015第一季度彩票相关"
+    },
+    {
+      "id": 7992,
+      "name": "2015第二季度彩票相关"
+    },
+    {
+      "id": 8017,
+      "name": "n/a2015回流服装备生产"
+    },
+    {
+      "id": 8044,
+      "name": "n/a2015跨服帮派战相关"
+    },
+    {
+      "id": 8048,
+      "name": "n/a2015北美彩票兑换"
+    },
+    {
+      "id": 8055,
+      "name": "n/a2015战灵相关新配方"
+    },
+    {
+      "id": 8080,
+      "name": "n/a2015第三季度彩票相关"
+    },
+    {
+      "id": 8172,
+      "name": "n/a2014随机副本兑换"
+    },
+    {
+      "id": 8675,
+      "name": "n/a2015在线活动相关配方"
+    },
+    {
+      "id": 8760,
+      "name": "n/a2015新比武活动生产"
+    },
+    {
+      "id": 8781,
+      "name": "n/a2015凌云技能书生产配方"
+    },
+    {
+      "id": 8868,
+      "name": "n/a2015家园代币及17品材料生产配方"
+    },
+    {
+      "id": 8894,
+      "name": "n/a2015新17品武器生产配方"
+    },
+    {
+      "id": 9083,
+      "name": "n/a北美9军升级国服9军"
+    },
+    {
+      "id": 9173,
+      "name": "n/a2015第四季度彩票相关"
+    },
+    {
+      "id": 9215,
+      "name": "2016 Spring Festival Event"
+    },
+    {
+      "id": 9245,
+      "name": "Summon Old Friend event recipe"
+    },
+    {
+      "id": 9297,
+      "name": "2016 S1 Lottery Craft Recipe"
+    },
+    {
+      "id": 9329,
+      "name": "n/a2016五一活动相关生产配方"
+    },
+    {
+      "id": 9359,
+      "name": "2016 Dragon Boat Festival Event"
+    },
+    {
+      "id": 9405,
+      "name": "n/a2016神兽兑换配方"
+    },
+    {
+      "id": 9466,
+      "name": "n/a测试配方"
+    },
+    {
+      "id": 9471,
+      "name": "n/a日常奖励配方"
+    },
+    {
+      "id": 9504,
+      "name": "n/a怀旧副本奖励配方"
+    },
+    {
+      "id": 9520,
+      "name": "Reward Craft Recipe"
+    },
+    {
+      "id": 9521,
+      "name": "Gear Upgrade Recipe"
+    },
+    {
+      "id": 9629,
+      "name": "Strange Town Reward Recipe"
+    },
+    {
+      "id": 9667,
+      "name": "JP New Lottery Exchange"
+    },
+    {
+      "id": 9719,
+      "name": "2017 Dragon Boat Festival Event"
+    },
+    {
+      "id": 9734,
+      "name": "2017 S1 Lottery Craft"
+    },
+    {
+      "id": 9740,
+      "name": "2017 Lottery Ticket Recipe"
+    },
+    {
+      "id": 9783,
+      "name": "n/a2017产出调整相关配方"
+    },
+    {
+      "id": 9897,
+      "name": "Avatar Recipe"
+    },
+    {
+      "id": 9950,
+      "name": "2017 New Faction Base"
+    },
+    {
+      "id": 10001,
+      "name": "2017 AL Recipe"
+    },
+    {
+      "id": 10040,
+      "name": "n/a2017年圣诞节相关配方"
+    },
+    {
+      "id": 10047,
+      "name": "n/a2018冰妄地狱相关配方"
+    },
+    {
+      "id": 10096,
+      "name": "n/a2018春节活动相关配方"
+    },
+    {
+      "id": 10115,
+      "name": "n/a2018一季度彩票配方"
+    },
+    {
+      "id": 10208,
+      "name": "Tome Recipe"
+    },
+    {
+      "id": 10441,
+      "name": "2018 WC Recipe"
+    },
+    {
+      "id": 10446,
+      "name": "Artifact Soul Reforge Test"
+    },
+    {
+      "id": 10463,
+      "name": "2018 New Twilight Recipe"
+    },
+    {
+      "id": 10644,
+      "name": "2018 New Class Recipes"
+    },
+    {
+      "id": 10935,
+      "name": "2018 M/A"
+    },
+    {
+      "id": 11043,
+      "name": "S1 Lottery Exchange"
+    },
+    {
+      "id": 11049,
+      "name": "Twilight Bracers I"
+    },
+    {
+      "id": 11117,
+      "name": "North Realm Recipe"
+    },
+    {
+      "id": 11133,
+      "name": "2019 TW Ghost Festival"
+    },
+    {
+      "id": 11143,
+      "name": "2019 RI Craft Recipe"
+    },
+    {
+      "id": 11188,
+      "name": "2019"
+    },
+    {
+      "id": 11215,
+      "name": "Altar of Saintess Crafting"
+    },
+    {
+      "id": 11296,
+      "name": "2020 Monthly Card Craft "
+    },
+    {
+      "id": 11309,
+      "name": "2020 Epidemic Craft"
+    },
+    {
+      "id": 11323,
+      "name": "2020 Lottery Ticket"
+    },
+    {
+      "id": 11379,
+      "name": "2020NewBR Crafting"
+    },
+    {
+      "id": 11616,
+      "name": "2020 Adjusted Crafting"
+    },
+    {
+      "id": 11671,
+      "name": "2020 CI Event Crafting"
+    },
+    {
+      "id": 11691,
+      "name": "2020RedIns_Crafting"
+    },
+    {
+      "id": 11752,
+      "name": "2020 G18 Weapon Recipe"
+    },
+    {
+      "id": 11924,
+      "name": "2021 New Year Crafting"
+    },
+    {
+      "id": 11934,
+      "name": "2021 Lottery Crafting"
+    },
+    {
+      "id": 11938,
+      "name": "2021 FoR Event Crafting"
+    },
+    {
+      "id": 11969,
+      "name": "2020 New Class Recipe"
+    },
+    {
+      "id": 11970,
+      "name": "2021 New Class Recipe"
+    },
+    {
+      "id": 12114,
+      "name": "2021NewBR Crafting"
+    },
+    {
+      "id": 12115,
+      "name": "2021NewArenaCrafting"
+    }
+  ]
+}

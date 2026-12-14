@@ -1,0 +1,28 @@
+{
+  "list_index": 188,
+  "list_name": "GT_CONFIG",
+  "list_type": 188,
+  "item_count": 1,
+  "item_size": 76,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "inc_attack_degree",
+    "inc_defend_degree"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 1637,
+      "name": "GT Online Reward",
+      "inc_attack_degree": 1,
+      "inc_defend_degree": 1
+    }
+  ]
+}

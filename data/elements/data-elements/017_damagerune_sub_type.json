@@ -1,0 +1,30 @@
+{
+  "list_index": 17,
+  "list_name": "DAMAGERUNE_SUB_TYPE",
+  "list_type": 17,
+  "item_count": 3,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 403,
+      "name": "Attack Up"
+    },
+    {
+      "id": 404,
+      "name": "Magic Up"
+    },
+    {
+      "id": 12366,
+      "name": "N/A法攻优化符7"
+    }
+  ]
+}

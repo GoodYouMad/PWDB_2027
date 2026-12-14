@@ -1,0 +1,22 @@
+{
+  "list_index": 353,
+  "list_name": "FAST_PRODUCE_ITEM_TYPE",
+  "list_type": 353,
+  "item_count": 1,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 65777,
+      "name": "2020_新吃鸡"
+    }
+  ]
+}

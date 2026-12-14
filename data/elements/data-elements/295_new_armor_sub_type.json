@@ -1,0 +1,95 @@
+{
+  "list_index": 295,
+  "list_name": "NEW_ARMOR_SUB_TYPE",
+  "list_type": 295,
+  "item_count": 15,
+  "item_size": 72,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "equip_mask"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 59715,
+      "name": "New Armor Test 1",
+      "equip_mask": 338
+    },
+    {
+      "id": 59904,
+      "name": "Arcane Headgear",
+      "equip_mask": 2
+    },
+    {
+      "id": 59905,
+      "name": "Helmet",
+      "equip_mask": 2
+    },
+    {
+      "id": 59906,
+      "name": "Arcane Robe",
+      "equip_mask": 16
+    },
+    {
+      "id": 59907,
+      "name": "Light",
+      "equip_mask": 16
+    },
+    {
+      "id": 59908,
+      "name": "Heavy Plate",
+      "equip_mask": 16
+    },
+    {
+      "id": 59909,
+      "name": "Arcane Leggings",
+      "equip_mask": 64
+    },
+    {
+      "id": 59910,
+      "name": "Light Leggings",
+      "equip_mask": 64
+    },
+    {
+      "id": 59911,
+      "name": "Heavy Leggings",
+      "equip_mask": 64
+    },
+    {
+      "id": 59912,
+      "name": "Light Footwear",
+      "equip_mask": 128
+    },
+    {
+      "id": 59913,
+      "name": "Arcane Footwear",
+      "equip_mask": 128
+    },
+    {
+      "id": 59914,
+      "name": "Heavy Footwear",
+      "equip_mask": 128
+    },
+    {
+      "id": 59915,
+      "name": "Arcane Wristguards",
+      "equip_mask": 256
+    },
+    {
+      "id": 59916,
+      "name": "Light Wristguards",
+      "equip_mask": 256
+    },
+    {
+      "id": 59917,
+      "name": "Heavy Wristguards",
+      "equip_mask": 256
+    }
+  ]
+}

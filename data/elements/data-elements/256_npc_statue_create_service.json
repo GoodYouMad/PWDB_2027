@@ -1,0 +1,153 @@
+{
+  "list_index": 256,
+  "list_name": "NPC_STATUE_CREATE_SERVICE",
+  "list_type": 256,
+  "item_count": 11,
+  "item_size": 96,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "id_src_npc",
+    "timelength",
+    "require_item_id",
+    "require_item_count",
+    "price",
+    "model_scale",
+    "unk2"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "float",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 52168,
+      "name": "Statue Create Test",
+      "id_src_npc": 52167,
+      "timelength": 60,
+      "require_item_id": 50410,
+      "require_item_count": 1,
+      "price": 1,
+      "model_scale": 5.0,
+      "unk2": 30001
+    },
+    {
+      "id": 55356,
+      "name": "Statue: Gold Wax",
+      "id_src_npc": 55355,
+      "timelength": 15552000,
+      "require_item_id": 55353,
+      "require_item_count": 1,
+      "price": 10000000,
+      "model_scale": 5.0,
+      "unk2": 30002
+    },
+    {
+      "id": 56054,
+      "name": "Statue: Dragon Blood",
+      "id_src_npc": 56068,
+      "timelength": 7776000,
+      "require_item_id": 56075,
+      "require_item_count": 1,
+      "price": 10000000,
+      "model_scale": 5.0,
+      "unk2": 30003
+    },
+    {
+      "id": 56055,
+      "name": "Statue: Sovereign",
+      "id_src_npc": 56069,
+      "timelength": 15552000,
+      "require_item_id": 56076,
+      "require_item_count": 1,
+      "price": 10000000,
+      "model_scale": 5.0,
+      "unk2": 30004
+    },
+    {
+      "id": 56056,
+      "name": "Statue: Altitude",
+      "id_src_npc": 56070,
+      "timelength": 604800,
+      "require_item_id": 56077,
+      "require_item_count": 1,
+      "price": 10000000,
+      "model_scale": 5.0,
+      "unk2": 30005
+    },
+    {
+      "id": 56057,
+      "name": "Statue: Starry Sky",
+      "id_src_npc": 56071,
+      "timelength": 15552000,
+      "require_item_id": 56078,
+      "require_item_count": 1,
+      "price": 10000000,
+      "model_scale": 5.0,
+      "unk2": 30006
+    },
+    {
+      "id": 56058,
+      "name": "Statue: Astral Light",
+      "id_src_npc": 56072,
+      "timelength": 15552000,
+      "require_item_id": 56079,
+      "require_item_count": 1,
+      "price": 10000000,
+      "model_scale": 5.0,
+      "unk2": 30007
+    },
+    {
+      "id": 56059,
+      "name": "Statue: Mystic Diamond",
+      "id_src_npc": 56073,
+      "timelength": 604800,
+      "require_item_id": 56080,
+      "require_item_count": 1,
+      "price": 10000000,
+      "model_scale": 5.0,
+      "unk2": 30008
+    },
+    {
+      "id": 56060,
+      "name": "Statue: Heaven Crystal",
+      "id_src_npc": 56074,
+      "timelength": 604800,
+      "require_item_id": 56081,
+      "require_item_count": 1,
+      "price": 10000000,
+      "model_scale": 5.0,
+      "unk2": 30009
+    },
+    {
+      "id": 57997,
+      "name": "Statue: Vast Space",
+      "id_src_npc": 57992,
+      "timelength": 7776000,
+      "require_item_id": 57995,
+      "require_item_count": 1,
+      "price": 10000000,
+      "model_scale": 5.0,
+      "unk2": 30010
+    },
+    {
+      "id": 57998,
+      "name": "Statue: Brilliant Star",
+      "id_src_npc": 57994,
+      "timelength": 7776000,
+      "require_item_id": 57996,
+      "require_item_count": 1,
+      "price": 10000000,
+      "model_scale": 5.0,
+      "unk2": 30011
+    }
+  ]
+}

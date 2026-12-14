@@ -1,0 +1,53 @@
+{
+  "list_index": 135,
+  "list_name": "WEDDING_INVITECARD_ESSENCE",
+  "list_type": 135,
+  "item_count": 3,
+  "item_size": 344,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 28444,
+      "name": "Card of Marriage",
+      "file_icon": "Surfaces\\图标\\婚庆\\婚礼请柬.dds",
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 28445,
+      "name": "Wedding Invitation",
+      "file_icon": "Surfaces\\图标\\婚庆\\婚庆喜帖.dds",
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 61344,
+      "name": "Float Coupon",
+      "file_icon": "花车礼券.dds",
+      "pile_num_max": 1,
+      "proc_type": 16411
+    }
+  ]
+}

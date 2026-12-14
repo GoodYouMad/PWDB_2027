@@ -1,0 +1,39 @@
+{
+  "list_index": 98,
+  "list_name": "PET_FACETICKET_ESSENCE",
+  "list_type": 98,
+  "item_count": 1,
+  "item_size": 344,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 8795,
+      "name": "Makeover Scroll for Pet",
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1
+    }
+  ]
+}

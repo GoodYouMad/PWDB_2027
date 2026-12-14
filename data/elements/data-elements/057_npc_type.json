@@ -1,0 +1,30 @@
+{
+  "list_index": 57,
+  "list_name": "NPC_TYPE",
+  "list_type": 57,
+  "item_count": 3,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 3214,
+      "name": "Normal"
+    },
+    {
+      "id": 3216,
+      "name": "Guard"
+    },
+    {
+      "id": 26230,
+      "name": "Friendly Scene Guard"
+    }
+  ]
+}

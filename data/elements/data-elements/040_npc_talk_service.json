@@ -1,0 +1,651 @@
+{
+  "list_index": 40,
+  "list_name": "NPC_TALK_SERVICE",
+  "list_type": 40,
+  "item_count": 127,
+  "item_size": 72,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "id_dialog"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 3104,
+      "name": "I'd like to know more.",
+      "id_dialog": 1270
+    },
+    {
+      "id": 3105,
+      "name": "I'd like to know more.",
+      "id_dialog": 1274
+    },
+    {
+      "id": 3106,
+      "name": "I'd like to know more.",
+      "id_dialog": 1275
+    },
+    {
+      "id": 3107,
+      "name": "I want to know more.",
+      "id_dialog": 1278
+    },
+    {
+      "id": 3108,
+      "name": "I want to know more.",
+      "id_dialog": 655
+    },
+    {
+      "id": 3557,
+      "name": "Destiny of his Truth?",
+      "id_dialog": 1449
+    },
+    {
+      "id": 3558,
+      "name": "Destiny of his Truth?",
+      "id_dialog": 1450
+    },
+    {
+      "id": 3559,
+      "name": "Destiny of his Truth?",
+      "id_dialog": 1451
+    },
+    {
+      "id": 3570,
+      "name": "I'd like to know.",
+      "id_dialog": 1484
+    },
+    {
+      "id": 3571,
+      "name": "Please tell me.",
+      "id_dialog": 1487
+    },
+    {
+      "id": 3572,
+      "name": "I'd like to know.",
+      "id_dialog": 1486
+    },
+    {
+      "id": 3573,
+      "name": "Why are you all alone, milady?",
+      "id_dialog": 1485
+    },
+    {
+      "id": 4320,
+      "name": "Combine Soulgem",
+      "id_dialog": 1767
+    },
+    {
+      "id": 4321,
+      "name": "Combing Equipment",
+      "id_dialog": 1768
+    },
+    {
+      "id": 4367,
+      "name": "Hints for Combining",
+      "id_dialog": 1799
+    },
+    {
+      "id": 6749,
+      "name": "Faction Introduction",
+      "id_dialog": 2094
+    },
+    {
+      "id": 6839,
+      "name": "PW Commerce Agent"
+    },
+    {
+      "id": 11022,
+      "name": "Territory War Info.",
+      "id_dialog": 3314
+    },
+    {
+      "id": 11160,
+      "name": "What is the Dragon Quest?",
+      "id_dialog": 3315
+    },
+    {
+      "id": 11675,
+      "name": "Learn the rules",
+      "id_dialog": 3316
+    },
+    {
+      "id": 11760,
+      "name": "Show me how to build things.",
+      "id_dialog": 3318
+    },
+    {
+      "id": 11761,
+      "name": "About Pet...",
+      "id_dialog": 3317
+    },
+    {
+      "id": 12321,
+      "name": "What sort of place is this?",
+      "id_dialog": 3319
+    },
+    {
+      "id": 12424,
+      "name": "Pet Introduction",
+      "id_dialog": 3320
+    },
+    {
+      "id": 12803,
+      "name": "Guardian's advice",
+      "id_dialog": 3321
+    },
+    {
+      "id": 12886,
+      "name": "Treasure Raid Criteria",
+      "id_dialog": 3322
+    },
+    {
+      "id": 13638,
+      "name": "Consult",
+      "id_dialog": 3323
+    },
+    {
+      "id": 13951,
+      "name": "Where can I buy the gifts?",
+      "id_dialog": 3324
+    },
+    {
+      "id": 14302,
+      "name": "Introduction of Paperclip-Villa",
+      "id_dialog": 3325
+    },
+    {
+      "id": 14304,
+      "name": "Gold Trading Guide",
+      "id_dialog": 3326
+    },
+    {
+      "id": 16491,
+      "name": "Looks friendly.(Closing up...)",
+      "id_dialog": 3327
+    },
+    {
+      "id": 18230,
+      "name": "Introduction",
+      "id_dialog": 3324
+    },
+    {
+      "id": 18231,
+      "name": "Introduction",
+      "id_dialog": 3328
+    },
+    {
+      "id": 19072,
+      "name": "Introduction",
+      "id_dialog": 3329
+    },
+    {
+      "id": 20998,
+      "name": "No problem. What can I do?",
+      "id_dialog": 3330
+    },
+    {
+      "id": 20999,
+      "name": "Listen to the introduction.",
+      "id_dialog": 3331
+    },
+    {
+      "id": 21000,
+      "name": "Listen to the introduction.",
+      "id_dialog": 3332
+    },
+    {
+      "id": 21001,
+      "name": "Listen to the introduction.",
+      "id_dialog": 3333
+    },
+    {
+      "id": 21002,
+      "name": "Listen to the introduction.",
+      "id_dialog": 3334
+    },
+    {
+      "id": 21205,
+      "name": "About Warsoul",
+      "id_dialog": 3335
+    },
+    {
+      "id": 21545,
+      "name": "Guide to Ashura's Ground",
+      "id_dialog": 3336
+    },
+    {
+      "id": 23009,
+      "name": "Introduction to Arena",
+      "id_dialog": 3340
+    },
+    {
+      "id": 24697,
+      "name": "Warsong Introduction",
+      "id_dialog": 3341
+    },
+    {
+      "id": 26638,
+      "name": "Blunted Lance Battle Guide",
+      "id_dialog": 3342
+    },
+    {
+      "id": 26962,
+      "name": "Shattered Cloud Battle Guide",
+      "id_dialog": 3342
+    },
+    {
+      "id": 26995,
+      "name": " ",
+      "id_dialog": 3343
+    },
+    {
+      "id": 27002,
+      "name": "Why do you want the Medals?",
+      "id_dialog": 3344
+    },
+    {
+      "id": 30735,
+      "name": "Manor of Justice Introduction",
+      "id_dialog": 3345
+    },
+    {
+      "id": 31551,
+      "name": "Theater of Blood Tutorial",
+      "id_dialog": 3346
+    },
+    {
+      "id": 32681,
+      "name": "Trial of Eternity Information",
+      "id_dialog": 3347
+    },
+    {
+      "id": 32682,
+      "name": "How to play Trial of Sacrifice",
+      "id_dialog": 3349
+    },
+    {
+      "id": 32683,
+      "name": "Trial of Duty Information",
+      "id_dialog": 3348
+    },
+    {
+      "id": 32694,
+      "name": "Trial of Balance Information",
+      "id_dialog": 3350
+    },
+    {
+      "id": 32769,
+      "name": "Tower of Trials Information",
+      "id_dialog": 3351
+    },
+    {
+      "id": 33004,
+      "name": "Trial of Exodus Instructions",
+      "id_dialog": 3352
+    },
+    {
+      "id": 33041,
+      "name": "Trial of Elements Information",
+      "id_dialog": 3353
+    },
+    {
+      "id": 33042,
+      "name": "Trial of Defense Information",
+      "id_dialog": 3354
+    },
+    {
+      "id": 33043,
+      "name": "Teleporter of Sal. Instructions",
+      "id_dialog": 3355
+    },
+    {
+      "id": 33056,
+      "name": "Reforging Instructions",
+      "id_dialog": 3356
+    },
+    {
+      "id": 33057,
+      "name": "Reshaping Instructions",
+      "id_dialog": 3357
+    },
+    {
+      "id": 33058,
+      "name": "Honing Instructions",
+      "id_dialog": 3358
+    },
+    {
+      "id": 33103,
+      "name": "New Rank 9 Reforge Instruction",
+      "id_dialog": 3359
+    },
+    {
+      "id": 33987,
+      "name": "Intro to the Three Orders",
+      "id_dialog": 3360
+    },
+    {
+      "id": 34259,
+      "name": "N/A蓬莱势力npc功能介绍",
+      "id_dialog": 3361
+    },
+    {
+      "id": 34260,
+      "name": "N/A蓬莱势力npc功能介绍1"
+    },
+    {
+      "id": 34288,
+      "name": "Event available 20:00-21:00",
+      "id_dialog": 3362
+    },
+    {
+      "id": 34289,
+      "name": "Event available 21:00-22:00",
+      "id_dialog": 3363
+    },
+    {
+      "id": 34410,
+      "name": "Into the Endless Universe",
+      "id_dialog": 3348
+    },
+    {
+      "id": 35212,
+      "name": "How do I get the Endless Pill?",
+      "id_dialog": 3364
+    },
+    {
+      "id": 35237,
+      "name": "How can we defeat Locen?",
+      "id_dialog": 3365
+    },
+    {
+      "id": 35255,
+      "name": "^e3e3e3How to Win",
+      "id_dialog": 3366
+    },
+    {
+      "id": 35266,
+      "name": "Adv. Endless Universe Entrance",
+      "id_dialog": 3367
+    },
+    {
+      "id": 35561,
+      "name": "Realm of Reflection",
+      "id_dialog": 3348
+    },
+    {
+      "id": 35641,
+      "name": "Spirit of the Forge Intro",
+      "id_dialog": 3356
+    },
+    {
+      "id": 35730,
+      "name": "Realm of Reflection Intro.",
+      "id_dialog": 3368
+    },
+    {
+      "id": 36838,
+      "name": "About Nation War",
+      "id_dialog": 3369
+    },
+    {
+      "id": 37405,
+      "name": "Gear Signature Introduction",
+      "id_dialog": 3370
+    },
+    {
+      "id": 37788,
+      "name": "Penguin Fairyland Introduction",
+      "id_dialog": 3371
+    },
+    {
+      "id": 37849,
+      "name": "Styren Lord Challenge Event",
+      "id_dialog": 3373
+    },
+    {
+      "id": 37850,
+      "name": "Seat of Torment Info",
+      "id_dialog": 3372
+    },
+    {
+      "id": 39172,
+      "name": "Ingenuity",
+      "id_dialog": 3374
+    },
+    {
+      "id": 40049,
+      "name": "Introduction of Upgrading",
+      "id_dialog": 3375
+    },
+    {
+      "id": 41485,
+      "name": "Sunset Valley Introduction",
+      "id_dialog": 3376
+    },
+    {
+      "id": 42394,
+      "name": "Reawakening Introduction",
+      "id_dialog": 3377
+    },
+    {
+      "id": 42436,
+      "name": "War Avatar Introduction",
+      "id_dialog": 3378
+    },
+    {
+      "id": 43840,
+      "name": "Territory Resources Plunder War",
+      "id_dialog": 3320
+    },
+    {
+      "id": 43841,
+      "name": "About Territory Resources War ",
+      "id_dialog": 3379
+    },
+    {
+      "id": 45828,
+      "name": "Rebirth Instructions",
+      "id_dialog": 3380
+    },
+    {
+      "id": 45829,
+      "name": "Alter Instructions",
+      "id_dialog": 3381
+    },
+    {
+      "id": 45830,
+      "name": "Purification Instructions",
+      "id_dialog": 3382
+    },
+    {
+      "id": 45831,
+      "name": "Genesis Instructions",
+      "id_dialog": 3383
+    },
+    {
+      "id": 45832,
+      "name": "Revelation Instructions",
+      "id_dialog": 3384
+    },
+    {
+      "id": 46101,
+      "name": "Celesti./Penum. Reforge Instru.",
+      "id_dialog": 3385
+    },
+    {
+      "id": 46126,
+      "name": "Reforging Instructions",
+      "id_dialog": 3386
+    },
+    {
+      "id": 46905,
+      "name": "Quiz and Answer Rules",
+      "id_dialog": 3387
+    },
+    {
+      "id": 47132,
+      "name": "Read this before Gender Swap!",
+      "id_dialog": 3388
+    },
+    {
+      "id": 48096,
+      "name": "Heavenfall Temple Rules",
+      "id_dialog": 3389
+    },
+    {
+      "id": 50428,
+      "name": "The Uncharted Paradise",
+      "id_dialog": 3390
+    },
+    {
+      "id": 50450,
+      "name": "Bridge of Unity",
+      "id_dialog": 3392
+    },
+    {
+      "id": 50451,
+      "name": "The Lords of Elysium",
+      "id_dialog": 3391
+    },
+    {
+      "id": 50461,
+      "name": "Lords of Elysium: Forge",
+      "id_dialog": 3393
+    },
+    {
+      "id": 50462,
+      "name": "Lords of Elysium: Reforge",
+      "id_dialog": 3394
+    },
+    {
+      "id": 52165,
+      "name": "Arena Matchmaking",
+      "id_dialog": 3395
+    },
+    {
+      "id": 54828,
+      "name": "Dawnlight Halls Introduction",
+      "id_dialog": 3396
+    },
+    {
+      "id": 55111,
+      "name": "Arigora Legend: Starblaze",
+      "id_dialog": 3397
+    },
+    {
+      "id": 55112,
+      "name": "Arigora Legend: Starshift",
+      "id_dialog": 3398
+    },
+    {
+      "id": 55163,
+      "name": "Fireborn Temple Difficulties",
+      "id_dialog": 3399
+    },
+    {
+      "id": 55164,
+      "name": "Demonslayer Temple Difficulties",
+      "id_dialog": 3401
+    },
+    {
+      "id": 55165,
+      "name": "Toxic Spring Difficulties",
+      "id_dialog": 3400
+    },
+    {
+      "id": 55166,
+      "name": "Cinderash Temple Difficulties",
+      "id_dialog": 3402
+    },
+    {
+      "id": 56235,
+      "name": "The Airship Race",
+      "id_dialog": 3403
+    },
+    {
+      "id": 57557,
+      "name": "New Faction Base Guide",
+      "id_dialog": 3389
+    },
+    {
+      "id": 57791,
+      "name": "Drift Race Guide",
+      "id_dialog": 3404
+    },
+    {
+      "id": 57792,
+      "name": "Whack-A-Mole Guide"
+    },
+    {
+      "id": 57793,
+      "name": "Shooting Gallery Guide",
+      "id_dialog": 3405
+    },
+    {
+      "id": 57794,
+      "name": "Tiger Gauntlet Guide",
+      "id_dialog": 3406
+    },
+    {
+      "id": 60112,
+      "name": "Tavern Owner's Difficulty",
+      "id_dialog": 3407
+    },
+    {
+      "id": 60113,
+      "name": "Poet's Prophecy",
+      "id_dialog": 3409
+    },
+    {
+      "id": 60114,
+      "name": "Blacksmith's Bad Luck",
+      "id_dialog": 3408
+    },
+    {
+      "id": 61117,
+      "name": "About Level Guardian",
+      "id_dialog": 3396
+    },
+    {
+      "id": 61198,
+      "name": "201811 Test"
+    },
+    {
+      "id": 62160,
+      "name": "Battle of Survival Introduction",
+      "id_dialog": 3411
+    },
+    {
+      "id": 62161,
+      "name": "North Realm Content",
+      "id_dialog": 3412
+    },
+    {
+      "id": 66579,
+      "name": "Chrono Hunt Introduction",
+      "id_dialog": 3391
+    },
+    {
+      "id": 67505,
+      "name": "2020 Obsolete",
+      "id_dialog": 3385
+    },
+    {
+      "id": 67506,
+      "name": "Obsolete",
+      "id_dialog": 3413
+    },
+    {
+      "id": 70793,
+      "name": "2021 Tcn Main Final Easter Egg",
+      "id_dialog": 3414
+    }
+  ]
+}

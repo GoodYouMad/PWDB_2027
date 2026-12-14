@@ -1,0 +1,50 @@
+{
+  "list_index": 340,
+  "list_name": "FASHION_NEW_SUB_TYPE",
+  "list_type": 340,
+  "item_count": 6,
+  "item_size": 72,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "equip_fashion_mask"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 64640,
+      "name": "Arm Fashion",
+      "equip_fashion_mask": 65536
+    },
+    {
+      "id": 64641,
+      "name": "Legwear Fashion",
+      "equip_fashion_mask": 16384
+    },
+    {
+      "id": 64642,
+      "name": "Body Fashion",
+      "equip_fashion_mask": 8192
+    },
+    {
+      "id": 64643,
+      "name": "Head",
+      "equip_fashion_mask": 33554432
+    },
+    {
+      "id": 64644,
+      "name": "Weapon",
+      "equip_fashion_mask": 536870912
+    },
+    {
+      "id": 64645,
+      "name": "Boots",
+      "equip_fashion_mask": 32768
+    }
+  ]
+}

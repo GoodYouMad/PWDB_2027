@@ -1,0 +1,171 @@
+{
+  "list_index": 66,
+  "list_name": "COLORPICKER_ESSENCE",
+  "list_type": 66,
+  "item_count": 20,
+  "item_size": 208,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_colorpicker",
+    "color_part_id",
+    "character_combo_id",
+    "gender_id"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 214,
+      "name": "Skin Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\皮肤.tga",
+      "character_combo_id": 28611
+    },
+    {
+      "id": 215,
+      "name": "Eye Shadow Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼影.tga",
+      "color_part_id": 1,
+      "character_combo_id": 27843
+    },
+    {
+      "id": 216,
+      "name": "Eyebrow Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼影.tga",
+      "color_part_id": 2,
+      "character_combo_id": 27843
+    },
+    {
+      "id": 217,
+      "name": "Lip Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼影.tga",
+      "color_part_id": 3,
+      "character_combo_id": 27843
+    },
+    {
+      "id": 218,
+      "name": "Hair Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼影.tga",
+      "color_part_id": 4,
+      "character_combo_id": 28611
+    },
+    {
+      "id": 219,
+      "name": "Eye Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼睛.tga",
+      "color_part_id": 5,
+      "character_combo_id": 28611
+    },
+    {
+      "id": 220,
+      "name": "Facial Hair Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼影.tga",
+      "color_part_id": 6,
+      "character_combo_id": 28611
+    },
+    {
+      "id": 221,
+      "name": "Skin Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\皮肤.tga",
+      "character_combo_id": 8139,
+      "gender_id": 1
+    },
+    {
+      "id": 222,
+      "name": "Eye Shadow Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼影.tga",
+      "color_part_id": 1,
+      "character_combo_id": 7371,
+      "gender_id": 1
+    },
+    {
+      "id": 223,
+      "name": "Eyebrow Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼影.tga",
+      "color_part_id": 2,
+      "character_combo_id": 7371,
+      "gender_id": 1
+    },
+    {
+      "id": 224,
+      "name": "Lip Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼影.tga",
+      "color_part_id": 3,
+      "character_combo_id": 7371,
+      "gender_id": 1
+    },
+    {
+      "id": 225,
+      "name": "Hair Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼影.tga",
+      "color_part_id": 4,
+      "character_combo_id": 8139,
+      "gender_id": 1
+    },
+    {
+      "id": 226,
+      "name": "Eye Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼睛.tga",
+      "color_part_id": 5,
+      "character_combo_id": 8139,
+      "gender_id": 1
+    },
+    {
+      "id": 232,
+      "name": "Eye Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼睛.tga",
+      "color_part_id": 5,
+      "character_combo_id": 16
+    },
+    {
+      "id": 839,
+      "name": "Tideborn Male Skin Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\影族皮肤.tga",
+      "character_combo_id": 36
+    },
+    {
+      "id": 840,
+      "name": "Tideborn Male Hair Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼影.tga",
+      "color_part_id": 4,
+      "character_combo_id": 36
+    },
+    {
+      "id": 841,
+      "name": "Tideborn Male Eyeball Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼睛.tga",
+      "color_part_id": 5,
+      "character_combo_id": 36
+    },
+    {
+      "id": 842,
+      "name": "Tideborn Female Skin Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\影族皮肤.tga",
+      "character_combo_id": 36,
+      "gender_id": 1
+    },
+    {
+      "id": 843,
+      "name": "Tideborn Female Hair Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼影.tga",
+      "color_part_id": 4,
+      "character_combo_id": 36,
+      "gender_id": 1
+    },
+    {
+      "id": 844,
+      "name": "Tideborn Female Eyeball Color",
+      "file_colorpicker": "Surfaces\\图标\\个性化\\眼睛.tga",
+      "color_part_id": 5,
+      "character_combo_id": 36,
+      "gender_id": 1
+    }
+  ]
+}

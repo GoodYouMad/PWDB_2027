@@ -1,0 +1,92 @@
+{
+  "list_index": 322,
+  "list_name": "RED_BOOK_UPGRADE_ITEM",
+  "list_type": 322,
+  "item_count": 5,
+  "item_size": 356,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "require_level",
+    "swallow_exp",
+    "open_red_book",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 62342,
+      "name": "Memoire Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "2019小红本流仙匙.dds",
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 1,
+      "proc_type": 8
+    },
+    {
+      "id": 62343,
+      "name": "Pill of Reminiscence",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\2019小红本汇灵丹.dds",
+      "swallow_exp": 100,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 62456,
+      "name": "Pill of Reminiscence",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\2019小红本汇灵神丹.dds",
+      "swallow_exp": 1000,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 9999,
+      "proc_type": 8
+    },
+    {
+      "id": 68012,
+      "name": "Memoire Key",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "2019小红本流仙匙.dds",
+      "open_red_book": 1,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 1,
+      "proc_type": 19
+    },
+    {
+      "id": 68086,
+      "name": "Pill of Reminiscence",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\2019小红本汇灵神丹.dds",
+      "swallow_exp": 1000,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    }
+  ]
+}

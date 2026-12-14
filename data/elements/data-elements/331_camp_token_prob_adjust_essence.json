@@ -1,0 +1,104 @@
+{
+  "list_index": 331,
+  "list_name": "CAMP_TOKEN_PROB_ADJUST_ESSENCE",
+  "list_type": 331,
+  "item_count": 7,
+  "item_size": 348,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "adjust_probability",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "float",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 62849,
+      "name": "Soul Nail Disk",
+      "file_icon": "定灵盘.dds",
+      "adjust_probability": 1.0,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 10,
+      "proc_type": 16403
+    },
+    {
+      "id": 64157,
+      "name": "Soul Guide Incense",
+      "file_icon": "引灵香.dds",
+      "adjust_probability": 0.05000000074505806,
+      "price": 1,
+      "shop_price": 100000,
+      "pile_num_max": 99999,
+      "proc_type": 16403
+    },
+    {
+      "id": 64158,
+      "name": "Soul Keep Powder",
+      "file_icon": "蕴灵粉.dds",
+      "adjust_probability": 0.10000000149011612,
+      "price": 1,
+      "shop_price": 100000,
+      "pile_num_max": 99999,
+      "proc_type": 16403
+    },
+    {
+      "id": 64159,
+      "name": "Soul Extract Pill",
+      "file_icon": "汲灵丸.dds",
+      "adjust_probability": 0.15000000596046448,
+      "price": 1,
+      "shop_price": 100000,
+      "pile_num_max": 99999,
+      "proc_type": 16403
+    },
+    {
+      "id": 64160,
+      "name": "Soul Detect Ruler",
+      "file_icon": "察灵尺.dds",
+      "adjust_probability": 0.20000000298023224,
+      "price": 1,
+      "shop_price": 100000,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 65702,
+      "name": "Soul Extract Pill",
+      "file_icon": "汲灵丸.dds",
+      "adjust_probability": 0.15000000596046448,
+      "price": 1,
+      "shop_price": 100000,
+      "pile_num_max": 99999,
+      "proc_type": 16403
+    },
+    {
+      "id": 68145,
+      "name": "Soul Nail Disk",
+      "file_icon": "定灵盘.dds",
+      "adjust_probability": 1.0,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 10,
+      "proc_type": 1
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "list_index": 184,
+  "list_name": "POKER_SUB_TYPE",
+  "list_type": 184,
+  "item_count": 6,
+  "item_size": 80,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "type",
+    "equip_mask"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int64"
+  ],
+  "items": [
+    {
+      "id": 41061,
+      "name": "Destroyer",
+      "equip_mask": 270582939648
+    },
+    {
+      "id": 41062,
+      "name": "Battle",
+      "type": 1,
+      "equip_mask": 270582939648
+    },
+    {
+      "id": 41063,
+      "name": "Longevity",
+      "type": 2,
+      "equip_mask": 270582939648
+    },
+    {
+      "id": 41064,
+      "name": "Durability",
+      "type": 3,
+      "equip_mask": 270582939648
+    },
+    {
+      "id": 41065,
+      "name": "Soulprime",
+      "type": 4,
+      "equip_mask": 270582939648
+    },
+    {
+      "id": 41066,
+      "name": "Lifeprime",
+      "type": 5,
+      "equip_mask": 270582939648
+    }
+  ]
+}

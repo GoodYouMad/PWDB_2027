@@ -1,0 +1,32 @@
+{
+  "list_index": 26,
+  "list_name": "UNIONSCROLL_ESSENCE",
+  "list_type": 26,
+  "item_size": 348,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "use_time",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "float",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "item_count": 0
+}

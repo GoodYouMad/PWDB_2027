@@ -1,0 +1,22 @@
+{
+  "list_index": 164,
+  "list_name": "STONE_CHANGE_RECIPE_TYPE",
+  "list_type": 164,
+  "item_count": 1,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 6113,
+      "name": "Gem Inversion Recipe"
+    }
+  ]
+}

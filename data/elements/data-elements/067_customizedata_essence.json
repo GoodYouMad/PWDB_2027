@@ -1,0 +1,2528 @@
+{
+  "list_index": 67,
+  "list_name": "CUSTOMIZEDATA_ESSENCE",
+  "list_type": 67,
+  "item_count": 363,
+  "item_size": 332,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_data",
+    "file_icon",
+    "character_combo_id",
+    "gender_id"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 262,
+      "name": "Tigren Barbarian",
+      "file_data": "facedata\\妖兽男\\预定义\\妖兽男标准.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\妖兽虎.tga",
+      "character_combo_id": 16
+    },
+    {
+      "id": 482,
+      "name": "Lionen Barbarian",
+      "file_data": "facedata\\妖兽男\\预定义\\妖兽男标准01.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\妖兽狮.tga",
+      "character_combo_id": 16
+    },
+    {
+      "id": 483,
+      "name": "Lycan Barbarian",
+      "file_data": "facedata\\妖兽男\\预定义\\妖兽男标准02.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\妖兽狼.tga",
+      "character_combo_id": 16
+    },
+    {
+      "id": 484,
+      "name": "Pandaren Barbarian",
+      "file_data": "facedata\\妖兽男\\预定义\\妖兽男标准03.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\妖兽熊猫.tga",
+      "character_combo_id": 16
+    },
+    {
+      "id": 602,
+      "name": "Standard",
+      "file_data": "facedata\\法师女\\预定义\\01法师女标准1.ini",
+      "character_combo_id": 4098,
+      "gender_id": 1
+    },
+    {
+      "id": 603,
+      "name": "Standard",
+      "file_data": "facedata\\法师女\\预定义\\02法师女标准2.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 604,
+      "name": "Elegant",
+      "file_data": "facedata\\法师女\\预定义\\03法师女端庄1.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 605,
+      "name": "Elegant",
+      "file_data": "facedata\\法师女\\预定义\\04法师女端庄2.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 606,
+      "name": "Noble",
+      "file_data": "facedata\\法师女\\预定义\\05法师女高贵1.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 607,
+      "name": "Noble",
+      "file_data": "facedata\\法师女\\预定义\\06法师女高贵2.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 608,
+      "name": "Proud",
+      "file_data": "facedata\\法师女\\预定义\\07法师女孤傲1.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 609,
+      "name": "Proud",
+      "file_data": "facedata\\法师女\\预定义\\法师女预定义6.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 610,
+      "name": "Cute",
+      "file_data": "facedata\\法师女\\预定义\\09法师女可爱1.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 611,
+      "name": "Cute",
+      "file_data": "facedata\\法师女\\预定义\\法师女预定义7.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 612,
+      "name": "Wild",
+      "file_data": "facedata\\法师女\\预定义\\法师女预定义8.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 613,
+      "name": "Wild",
+      "file_data": "facedata\\法师女\\预定义\\12法师女狂野2.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 614,
+      "name": "Stylish",
+      "file_data": "facedata\\法师女\\预定义\\法师女预定义9.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 615,
+      "name": "Stylish",
+      "file_data": "facedata\\法师女\\预定义\\14法师女另类2.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 616,
+      "name": "Conservative",
+      "file_data": "facedata\\法师女\\预定义\\15法师女清纯1.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 617,
+      "name": "Conservative",
+      "file_data": "facedata\\法师女\\预定义\\16法师女清纯2.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 618,
+      "name": "Exotic",
+      "file_data": "facedata\\法师女\\预定义\\17法师女异域1.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 619,
+      "name": "Exotic",
+      "file_data": "facedata\\法师女\\预定义\\法师女预定义10.ini",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 620,
+      "name": "Standard",
+      "file_data": "facedata\\武侠男\\预定义\\01武侠男标准1.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 621,
+      "name": "Standard",
+      "file_data": "facedata\\武侠男\\预定义\\02武侠男标准2.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 622,
+      "name": "Sturdy",
+      "file_data": "facedata\\武侠男\\预定义\\03武侠男英武1.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 623,
+      "name": "Sturdy",
+      "file_data": "facedata\\武侠男\\预定义\\武侠男预定义6.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 624,
+      "name": "Handsome",
+      "file_data": "facedata\\武侠男\\预定义\\05武侠男英俊1.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 625,
+      "name": "Handsome",
+      "file_data": "facedata\\武侠男\\预定义\\06武侠男英俊2.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 626,
+      "name": "Brave",
+      "file_data": "facedata\\武侠男\\预定义\\武侠男预定义7.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 627,
+      "name": "Brave",
+      "file_data": "facedata\\武侠男\\预定义\\武侠男预定义8.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 628,
+      "name": "Cute",
+      "file_data": "facedata\\武侠男\\预定义\\09武侠男可爱1.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 629,
+      "name": "Cute",
+      "file_data": "facedata\\武侠男\\预定义\\10武侠男可爱2.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 630,
+      "name": "Stylish",
+      "file_data": "facedata\\武侠男\\预定义\\11武侠男另类1.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 631,
+      "name": "Stylish",
+      "file_data": "facedata\\武侠男\\预定义\\武侠男预定义9.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 632,
+      "name": "Classic",
+      "file_data": "facedata\\武侠男\\预定义\\13武侠男清秀1.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 633,
+      "name": "Classic",
+      "file_data": "facedata\\武侠男\\预定义\\14武侠男清秀2.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 634,
+      "name": "Serious",
+      "file_data": "facedata\\武侠男\\预定义\\15武侠男深沉1.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 635,
+      "name": "Serious",
+      "file_data": "facedata\\武侠男\\预定义\\16武侠男深沉2.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 636,
+      "name": "Exotic",
+      "file_data": "facedata\\武侠男\\预定义\\武侠男预定义10.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 637,
+      "name": "Exotic",
+      "file_data": "facedata\\武侠男\\预定义\\18武侠男异域2.ini",
+      "character_combo_id": 1
+    },
+    {
+      "id": 689,
+      "name": "Standard",
+      "file_data": "facedata\\武侠男\\预定义\\法师男标准1.ini",
+      "character_combo_id": 2
+    },
+    {
+      "id": 690,
+      "name": "Standard",
+      "file_data": "facedata\\武侠男\\预定义\\法师男标准2.ini",
+      "character_combo_id": 2
+    },
+    {
+      "id": 691,
+      "name": "Cute",
+      "file_data": "facedata\\武侠男\\预定义\\法师男可爱1.ini",
+      "character_combo_id": 2
+    },
+    {
+      "id": 692,
+      "name": "Cute",
+      "file_data": "facedata\\武侠男\\预定义\\法师男可爱2.ini",
+      "character_combo_id": 2
+    },
+    {
+      "id": 693,
+      "name": "Stylish",
+      "file_data": "facedata\\武侠男\\预定义\\法师男另类1.ini",
+      "character_combo_id": 2
+    },
+    {
+      "id": 694,
+      "name": "Stylish",
+      "file_data": "facedata\\武侠男\\预定义\\法师男另类2.ini",
+      "character_combo_id": 2
+    },
+    {
+      "id": 695,
+      "name": "Classic",
+      "file_data": "facedata\\武侠男\\预定义\\法师男清秀1.ini",
+      "character_combo_id": 2
+    },
+    {
+      "id": 696,
+      "name": "Classic",
+      "file_data": "facedata\\武侠男\\预定义\\法师男清秀2.ini",
+      "character_combo_id": 2
+    },
+    {
+      "id": 697,
+      "name": "Serious",
+      "file_data": "facedata\\武侠男\\预定义\\法师男深沉1.ini",
+      "character_combo_id": 2
+    },
+    {
+      "id": 698,
+      "name": "Serious",
+      "file_data": "facedata\\武侠男\\预定义\\法师男深沉2.ini",
+      "character_combo_id": 2
+    },
+    {
+      "id": 699,
+      "name": "Handsome",
+      "file_data": "facedata\\武侠男\\预定义\\法师男英俊1.ini",
+      "character_combo_id": 2
+    },
+    {
+      "id": 700,
+      "name": "Handsome",
+      "file_data": "facedata\\武侠男\\预定义\\法师男英俊2.ini",
+      "character_combo_id": 2
+    },
+    {
+      "id": 701,
+      "name": "Sturdy",
+      "file_data": "facedata\\武侠男\\预定义\\法师男英武1.ini",
+      "character_combo_id": 2
+    },
+    {
+      "id": 702,
+      "name": "Sturdy",
+      "file_data": "facedata\\武侠男\\预定义\\法师男英武2.ini",
+      "character_combo_id": 2
+    },
+    {
+      "id": 703,
+      "name": "Standard",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男预定义6.ini",
+      "character_combo_id": 8384
+    },
+    {
+      "id": 704,
+      "name": "Standard",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男标准2.ini",
+      "character_combo_id": 192
+    },
+    {
+      "id": 705,
+      "name": "Cute",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男可爱1.ini",
+      "character_combo_id": 192
+    },
+    {
+      "id": 706,
+      "name": "Cute",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男可爱2.ini",
+      "character_combo_id": 192
+    },
+    {
+      "id": 707,
+      "name": "Stylish",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男另类1.ini",
+      "character_combo_id": 192
+    },
+    {
+      "id": 708,
+      "name": "Stylish",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男另类2.ini",
+      "character_combo_id": 192
+    },
+    {
+      "id": 709,
+      "name": "Classic",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男预定义7.ini",
+      "character_combo_id": 192
+    },
+    {
+      "id": 710,
+      "name": "Classic",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男清秀2.ini",
+      "character_combo_id": 192
+    },
+    {
+      "id": 711,
+      "name": "Serious",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男深沉1.ini",
+      "character_combo_id": 192
+    },
+    {
+      "id": 712,
+      "name": "Serious",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男深沉2.ini",
+      "character_combo_id": 192
+    },
+    {
+      "id": 713,
+      "name": "Handsome",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男预定义8.ini",
+      "character_combo_id": 192
+    },
+    {
+      "id": 714,
+      "name": "Handsome",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男英俊2.ini",
+      "character_combo_id": 192
+    },
+    {
+      "id": 715,
+      "name": "Sturdy",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男预定义9.ini",
+      "character_combo_id": 192
+    },
+    {
+      "id": 716,
+      "name": "Sturdy",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男预定义10.ini",
+      "character_combo_id": 192
+    },
+    {
+      "id": 717,
+      "name": "Standard",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女标准1.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 718,
+      "name": "Standard",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女标准1.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 719,
+      "name": "Standard",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女标准2.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 720,
+      "name": "Elegant",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女端庄1.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 721,
+      "name": "Elegant",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女端庄2.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 722,
+      "name": "Noble",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女高贵1.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 723,
+      "name": "Noble",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女高贵2.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 724,
+      "name": "Proud",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女孤傲1.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 725,
+      "name": "Proud",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女预定义6.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 726,
+      "name": "Cute",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女可爱1.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 727,
+      "name": "Cute",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女可爱2.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 728,
+      "name": "Wild",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女预定义7.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 729,
+      "name": "Wild",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女预定义8.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 730,
+      "name": "Stylish",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女另类1.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 731,
+      "name": "Stylish",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女预定义9.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 732,
+      "name": "Conservative",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女清纯1.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 733,
+      "name": "Conservative",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女清纯2.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 734,
+      "name": "Exotic",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女异域1.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 735,
+      "name": "Exotic",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女预定义10.ini",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 736,
+      "name": "Standard",
+      "file_data": "facedata\\法师女\\预定义\\武侠女标准1.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 737,
+      "name": "Standard",
+      "file_data": "facedata\\法师女\\预定义\\武侠女标准2.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 738,
+      "name": "Elegant",
+      "file_data": "facedata\\法师女\\预定义\\武侠女端庄1.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 739,
+      "name": "Elegant",
+      "file_data": "facedata\\法师女\\预定义\\武侠女端庄2.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 740,
+      "name": "Noble",
+      "file_data": "facedata\\法师女\\预定义\\武侠女预定义6.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 741,
+      "name": "Noble",
+      "file_data": "facedata\\法师女\\预定义\\武侠女高贵2.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 742,
+      "name": "Proud",
+      "file_data": "facedata\\法师女\\预定义\\武侠女预定义7.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 743,
+      "name": "Proud",
+      "file_data": "facedata\\法师女\\预定义\\武侠女孤傲2.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 744,
+      "name": "Cute",
+      "file_data": "facedata\\法师女\\预定义\\武侠女可爱1.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 745,
+      "name": "Cute",
+      "file_data": "facedata\\法师女\\预定义\\武侠女可爱2.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 746,
+      "name": "Wild",
+      "file_data": "facedata\\法师女\\预定义\\武侠女预定义8.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 747,
+      "name": "Wild",
+      "file_data": "facedata\\法师女\\预定义\\武侠女狂野2.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 748,
+      "name": "Stylish",
+      "file_data": "facedata\\法师女\\预定义\\武侠女预定义9.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 749,
+      "name": "Stylish",
+      "file_data": "facedata\\法师女\\预定义\\武侠女另类2.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 750,
+      "name": "Conservative",
+      "file_data": "facedata\\法师女\\预定义\\武侠女清纯1.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 751,
+      "name": "Conservative",
+      "file_data": "facedata\\法师女\\预定义\\武侠女清纯2.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 752,
+      "name": "Exotic",
+      "file_data": "facedata\\法师女\\预定义\\武侠女异域1.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 753,
+      "name": "Exotic",
+      "file_data": "facedata\\法师女\\预定义\\武侠女预定义10.ini",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 754,
+      "name": "Standard",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女标准2.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 755,
+      "name": "Elegant",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女端庄1.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 756,
+      "name": "Elegant",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女端庄2.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 757,
+      "name": "Noble",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女高贵1.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 758,
+      "name": "Noble",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女高贵2.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 759,
+      "name": "Proud",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女孤傲1.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 760,
+      "name": "Proud",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女预定义6.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 761,
+      "name": "Cute",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女可爱1.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 762,
+      "name": "Cute",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女可爱2.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 763,
+      "name": "Wild",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女预定义7.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 764,
+      "name": "Wild",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女预定义8.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 765,
+      "name": "Stylish",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女另类1.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 766,
+      "name": "Stylish",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女预定义9.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 767,
+      "name": "Conservative",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女清纯1.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 768,
+      "name": "Conservative",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女清纯2.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 769,
+      "name": "Exotic",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女异域1.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 770,
+      "name": "Exotic",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女预定义10.ini",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 777,
+      "name": "Bunny 1",
+      "file_data": "facedata\\法师女\\预定义\\妖精女标准1.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 778,
+      "name": "Standard 1",
+      "file_data": "facedata\\法师女\\预定义\\妖精女标准2.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 779,
+      "name": "Evil 1",
+      "file_data": "facedata\\法师女\\预定义\\妖精女端庄1.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 780,
+      "name": "Cute 1",
+      "file_data": "facedata\\法师女\\预定义\\妖精女端庄2.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 781,
+      "name": "Kitty 1",
+      "file_data": "facedata\\法师女\\预定义\\妖精女高贵1.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 782,
+      "name": "Standard 2",
+      "file_data": "facedata\\法师女\\预定义\\妖精预定义6.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 783,
+      "name": "Bunny 2",
+      "file_data": "facedata\\法师女\\预定义\\妖精女孤傲1.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 784,
+      "name": "Standard 3",
+      "file_data": "facedata\\法师女\\预定义\\妖精女孤傲2.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 785,
+      "name": "Evil 2",
+      "file_data": "facedata\\法师女\\预定义\\妖精预定义7.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 786,
+      "name": "Cute 2",
+      "file_data": "facedata\\法师女\\预定义\\妖精女可爱2.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 787,
+      "name": "Kitty 2",
+      "file_data": "facedata\\法师女\\预定义\\妖精预定义8.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 788,
+      "name": "Standard 4",
+      "file_data": "facedata\\法师女\\预定义\\妖精女狂野2.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 789,
+      "name": "Bunny 3",
+      "file_data": "facedata\\法师女\\预定义\\妖精预定义9.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 790,
+      "name": "Standard 5",
+      "file_data": "facedata\\法师女\\预定义\\妖精女另类2.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 791,
+      "name": "Evil 3",
+      "file_data": "facedata\\法师女\\预定义\\妖精预定义10.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 792,
+      "name": "Cute 3",
+      "file_data": "facedata\\法师女\\预定义\\妖精女清纯2.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 793,
+      "name": "Kitty 3",
+      "file_data": "facedata\\法师女\\预定义\\妖精女异域1.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 794,
+      "name": "Standard",
+      "file_data": "facedata\\法师女\\预定义\\妖精女异域2.ini",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 807,
+      "name": "Fair",
+      "file_data": "facedata\\影族男\\预定义\\刺客男标准01.ini",
+      "character_combo_id": 32
+    },
+    {
+      "id": 808,
+      "name": "Wild",
+      "file_data": "facedata\\影族男\\预定义\\刺客男标准02.ini",
+      "character_combo_id": 32
+    },
+    {
+      "id": 809,
+      "name": "Regal",
+      "file_data": "facedata\\影族男\\预定义\\刺客男标准03.ini",
+      "character_combo_id": 32
+    },
+    {
+      "id": 810,
+      "name": "Fierce",
+      "file_data": "facedata\\影族男\\预定义\\刺客男标准04.ini",
+      "character_combo_id": 32
+    },
+    {
+      "id": 811,
+      "name": "Kind",
+      "file_data": "facedata\\影族男\\预定义\\刺客男标准05.ini",
+      "character_combo_id": 32
+    },
+    {
+      "id": 812,
+      "name": "Sassy",
+      "file_data": "facedata\\影族女\\预定义\\刺客女标准01.ini",
+      "character_combo_id": 32,
+      "gender_id": 1
+    },
+    {
+      "id": 813,
+      "name": "Gentle",
+      "file_data": "facedata\\影族女\\预定义\\刺客女标准02.ini",
+      "character_combo_id": 32,
+      "gender_id": 1
+    },
+    {
+      "id": 814,
+      "name": "Slim",
+      "file_data": "facedata\\影族女\\预定义\\刺客女标准03.ini",
+      "character_combo_id": 32,
+      "gender_id": 1
+    },
+    {
+      "id": 815,
+      "name": "Cold",
+      "file_data": "facedata\\影族女\\预定义\\刺客女标准04.ini",
+      "character_combo_id": 32,
+      "gender_id": 1
+    },
+    {
+      "id": 816,
+      "name": "Curious",
+      "file_data": "facedata\\影族女\\预定义\\刺客女标准05.ini",
+      "character_combo_id": 32,
+      "gender_id": 1
+    },
+    {
+      "id": 817,
+      "name": "Fair",
+      "file_data": "facedata\\影族男\\预定义\\巫师男标准01.ini",
+      "character_combo_id": 4
+    },
+    {
+      "id": 818,
+      "name": "Wild",
+      "file_data": "facedata\\影族男\\预定义\\巫师男标准02.ini",
+      "character_combo_id": 4
+    },
+    {
+      "id": 819,
+      "name": "Regal",
+      "file_data": "facedata\\影族男\\预定义\\巫师男标准03.ini",
+      "character_combo_id": 4
+    },
+    {
+      "id": 820,
+      "name": "Fierce",
+      "file_data": "facedata\\影族男\\预定义\\巫师男标准04.ini",
+      "character_combo_id": 4
+    },
+    {
+      "id": 821,
+      "name": "Kind",
+      "file_data": "facedata\\影族男\\预定义\\巫师男标准05.ini",
+      "character_combo_id": 4
+    },
+    {
+      "id": 822,
+      "name": "Sassy",
+      "file_data": "facedata\\影族女\\预定义\\巫师女标准01.ini",
+      "character_combo_id": 4,
+      "gender_id": 1
+    },
+    {
+      "id": 823,
+      "name": "Gentle",
+      "file_data": "facedata\\影族女\\预定义\\巫师女标准02.ini",
+      "character_combo_id": 4,
+      "gender_id": 1
+    },
+    {
+      "id": 824,
+      "name": "Slim",
+      "file_data": "facedata\\影族女\\预定义\\巫师女标准03.ini",
+      "character_combo_id": 4,
+      "gender_id": 1
+    },
+    {
+      "id": 825,
+      "name": "Cold",
+      "file_data": "facedata\\影族女\\预定义\\巫师女标准04.ini",
+      "character_combo_id": 4,
+      "gender_id": 1
+    },
+    {
+      "id": 826,
+      "name": "Curious",
+      "file_data": "facedata\\影族女\\预定义\\巫师女标准05.ini",
+      "character_combo_id": 4,
+      "gender_id": 1
+    },
+    {
+      "id": 913,
+      "name": "Suave",
+      "file_data": "facedata\\影族男\\预定义\\刺客男标准06.ini",
+      "character_combo_id": 32
+    },
+    {
+      "id": 914,
+      "name": "Standard",
+      "file_data": "facedata\\影族男\\预定义\\刺客男标准07.ini",
+      "character_combo_id": 32
+    },
+    {
+      "id": 915,
+      "name": "Emotional",
+      "file_data": "facedata\\影族男\\预定义\\刺客男标准08.ini",
+      "character_combo_id": 32
+    },
+    {
+      "id": 916,
+      "name": "Aloof",
+      "file_data": "facedata\\影族男\\预定义\\刺客男标准09.ini",
+      "character_combo_id": 32
+    },
+    {
+      "id": 917,
+      "name": "Stylish",
+      "file_data": "facedata\\影族男\\预定义\\刺客男标准10.ini",
+      "character_combo_id": 32
+    },
+    {
+      "id": 918,
+      "name": "Tall",
+      "file_data": "facedata\\影族女\\预定义\\刺客女标准06.ini",
+      "character_combo_id": 32,
+      "gender_id": 1
+    },
+    {
+      "id": 919,
+      "name": "Fair",
+      "file_data": "facedata\\影族女\\预定义\\刺客女标准07.ini",
+      "character_combo_id": 32,
+      "gender_id": 1
+    },
+    {
+      "id": 920,
+      "name": "Exotic",
+      "file_data": "facedata\\影族女\\预定义\\刺客女标准08.ini",
+      "character_combo_id": 32,
+      "gender_id": 1
+    },
+    {
+      "id": 921,
+      "name": "Entranced",
+      "file_data": "facedata\\影族女\\预定义\\刺客女标准09.ini",
+      "character_combo_id": 32,
+      "gender_id": 1
+    },
+    {
+      "id": 922,
+      "name": "Cute",
+      "file_data": "facedata\\影族女\\预定义\\刺客女标准10.ini",
+      "character_combo_id": 32,
+      "gender_id": 1
+    },
+    {
+      "id": 923,
+      "name": "Suave",
+      "file_data": "facedata\\影族男\\预定义\\巫师男标准06.ini",
+      "character_combo_id": 4
+    },
+    {
+      "id": 924,
+      "name": "Standard",
+      "file_data": "facedata\\影族男\\预定义\\巫师男标准07.ini",
+      "character_combo_id": 4
+    },
+    {
+      "id": 925,
+      "name": "Emotional",
+      "file_data": "facedata\\影族男\\预定义\\巫师男标准08.ini",
+      "character_combo_id": 4
+    },
+    {
+      "id": 926,
+      "name": "Aloof",
+      "file_data": "facedata\\影族男\\预定义\\巫师男标准09.ini",
+      "character_combo_id": 4
+    },
+    {
+      "id": 927,
+      "name": "Stylish",
+      "file_data": "facedata\\影族男\\预定义\\巫师男标准10.ini",
+      "character_combo_id": 4
+    },
+    {
+      "id": 928,
+      "name": "Tall",
+      "file_data": "facedata\\影族女\\预定义\\巫师女标准06.ini",
+      "character_combo_id": 4,
+      "gender_id": 1
+    },
+    {
+      "id": 929,
+      "name": "Fair",
+      "file_data": "facedata\\影族女\\预定义\\巫师女标准07.ini",
+      "character_combo_id": 4,
+      "gender_id": 1
+    },
+    {
+      "id": 930,
+      "name": "Exotic",
+      "file_data": "facedata\\影族女\\预定义\\巫师女标准08.ini",
+      "character_combo_id": 4,
+      "gender_id": 1
+    },
+    {
+      "id": 931,
+      "name": "Entranced",
+      "file_data": "facedata\\影族女\\预定义\\巫师女标准09.ini",
+      "character_combo_id": 4,
+      "gender_id": 1
+    },
+    {
+      "id": 932,
+      "name": "Cute",
+      "file_data": "facedata\\影族女\\预定义\\巫师女标准10.ini",
+      "character_combo_id": 4,
+      "gender_id": 1
+    },
+    {
+      "id": 1123,
+      "name": "Fearless",
+      "file_data": "facedata\\灵族男\\预定义\\剑灵男标准01.ini",
+      "character_combo_id": 256
+    },
+    {
+      "id": 1124,
+      "name": "Charming",
+      "file_data": "facedata\\灵族男\\预定义\\剑灵男标准02.ini",
+      "character_combo_id": 256
+    },
+    {
+      "id": 1125,
+      "name": "Rustic",
+      "file_data": "facedata\\灵族男\\预定义\\剑灵男标准03.ini",
+      "character_combo_id": 256
+    },
+    {
+      "id": 1126,
+      "name": "Refined",
+      "file_data": "facedata\\灵族男\\预定义\\剑灵男标准04.ini",
+      "character_combo_id": 256
+    },
+    {
+      "id": 1127,
+      "name": "Brash",
+      "file_data": "facedata\\灵族男\\预定义\\剑灵男标准05.ini",
+      "character_combo_id": 256
+    },
+    {
+      "id": 1128,
+      "name": "Fearless",
+      "file_data": "facedata\\灵族男\\预定义\\魅灵男标准01.ini",
+      "character_combo_id": 512
+    },
+    {
+      "id": 1129,
+      "name": "Charming",
+      "file_data": "facedata\\灵族男\\预定义\\魅灵男标准02.ini",
+      "character_combo_id": 512
+    },
+    {
+      "id": 1130,
+      "name": "Rustic",
+      "file_data": "facedata\\灵族男\\预定义\\魅灵男标准03.ini",
+      "character_combo_id": 512
+    },
+    {
+      "id": 1131,
+      "name": "Refined",
+      "file_data": "facedata\\灵族男\\预定义\\魅灵男标准04.ini",
+      "character_combo_id": 512
+    },
+    {
+      "id": 1132,
+      "name": "Brash",
+      "file_data": "facedata\\灵族男\\预定义\\魅灵男标准05.ini",
+      "character_combo_id": 512
+    },
+    {
+      "id": 1133,
+      "name": "Fair",
+      "file_data": "facedata\\灵族女\\预定义\\剑灵女标准01.ini",
+      "character_combo_id": 256,
+      "gender_id": 1
+    },
+    {
+      "id": 1134,
+      "name": "Fair",
+      "file_data": "facedata\\灵族女\\预定义\\剑灵女标准02.ini",
+      "character_combo_id": 256,
+      "gender_id": 1
+    },
+    {
+      "id": 1135,
+      "name": "Wild",
+      "file_data": "facedata\\灵族女\\预定义\\剑灵女标准03.ini",
+      "character_combo_id": 256,
+      "gender_id": 1
+    },
+    {
+      "id": 1136,
+      "name": "Wild",
+      "file_data": "facedata\\灵族女\\预定义\\剑灵女标准04.ini",
+      "character_combo_id": 256,
+      "gender_id": 1
+    },
+    {
+      "id": 1137,
+      "name": "Elegant",
+      "file_data": "facedata\\灵族女\\预定义\\剑灵女标准05.ini",
+      "character_combo_id": 256,
+      "gender_id": 1
+    },
+    {
+      "id": 1138,
+      "name": "Fair",
+      "file_data": "facedata\\灵族女\\预定义\\魅灵女标准01.ini",
+      "character_combo_id": 512,
+      "gender_id": 1
+    },
+    {
+      "id": 1139,
+      "name": "Fair",
+      "file_data": "facedata\\灵族女\\预定义\\魅灵女标准02.ini",
+      "character_combo_id": 512,
+      "gender_id": 1
+    },
+    {
+      "id": 1140,
+      "name": "Wild",
+      "file_data": "facedata\\灵族女\\预定义\\魅灵女标准03.ini",
+      "character_combo_id": 512,
+      "gender_id": 1
+    },
+    {
+      "id": 1141,
+      "name": "Wild",
+      "file_data": "facedata\\灵族女\\预定义\\魅灵女标准04.ini",
+      "character_combo_id": 512,
+      "gender_id": 1
+    },
+    {
+      "id": 1142,
+      "name": "Elegant",
+      "file_data": "facedata\\灵族女\\预定义\\魅灵女标准05.ini",
+      "character_combo_id": 512,
+      "gender_id": 1
+    },
+    {
+      "id": 1173,
+      "name": "Elegant",
+      "file_data": "facedata\\灵族女\\预定义\\剑灵女标准06.ini",
+      "character_combo_id": 256,
+      "gender_id": 1
+    },
+    {
+      "id": 1174,
+      "name": "Youthful",
+      "file_data": "facedata\\灵族女\\预定义\\剑灵女标准07.ini",
+      "character_combo_id": 256,
+      "gender_id": 1
+    },
+    {
+      "id": 1175,
+      "name": "Youthful",
+      "file_data": "facedata\\灵族女\\预定义\\剑灵女标准08.ini",
+      "character_combo_id": 256,
+      "gender_id": 1
+    },
+    {
+      "id": 1176,
+      "name": "Exotic",
+      "file_data": "facedata\\灵族女\\预定义\\剑灵女标准09.ini",
+      "character_combo_id": 256,
+      "gender_id": 1
+    },
+    {
+      "id": 1177,
+      "name": "Exotic",
+      "file_data": "facedata\\灵族女\\预定义\\剑灵女标准10.ini",
+      "character_combo_id": 256,
+      "gender_id": 1
+    },
+    {
+      "id": 1178,
+      "name": "Elegant",
+      "file_data": "facedata\\灵族女\\预定义\\魅灵女标准06.ini",
+      "character_combo_id": 512,
+      "gender_id": 1
+    },
+    {
+      "id": 1179,
+      "name": "Youthful",
+      "file_data": "facedata\\灵族女\\预定义\\魅灵女标准07.ini",
+      "character_combo_id": 512,
+      "gender_id": 1
+    },
+    {
+      "id": 1180,
+      "name": "Youthful",
+      "file_data": "facedata\\灵族女\\预定义\\魅灵女标准08.ini",
+      "character_combo_id": 512,
+      "gender_id": 1
+    },
+    {
+      "id": 1181,
+      "name": "Exotic",
+      "file_data": "facedata\\灵族女\\预定义\\魅灵女标准09.ini",
+      "character_combo_id": 512,
+      "gender_id": 1
+    },
+    {
+      "id": 1182,
+      "name": "Exotic",
+      "file_data": "facedata\\灵族女\\预定义\\魅灵女标准10.ini",
+      "character_combo_id": 512,
+      "gender_id": 1
+    },
+    {
+      "id": 1183,
+      "name": "Valiant",
+      "file_data": "facedata\\灵族男\\预定义\\剑灵男标准06.ini",
+      "character_combo_id": 256
+    },
+    {
+      "id": 1184,
+      "name": "Untamed",
+      "file_data": "facedata\\灵族男\\预定义\\剑灵男标准07.ini",
+      "character_combo_id": 256
+    },
+    {
+      "id": 1185,
+      "name": "Roguish",
+      "file_data": "facedata\\灵族男\\预定义\\剑灵男标准08.ini",
+      "character_combo_id": 256
+    },
+    {
+      "id": 1186,
+      "name": "Wild",
+      "file_data": "facedata\\灵族男\\预定义\\剑灵男标准09.ini",
+      "character_combo_id": 256
+    },
+    {
+      "id": 1187,
+      "name": "Boyish",
+      "file_data": "facedata\\灵族男\\预定义\\剑灵男标准10.ini",
+      "character_combo_id": 256
+    },
+    {
+      "id": 1188,
+      "name": "Valiant",
+      "file_data": "facedata\\灵族男\\预定义\\魅灵男标准06.ini",
+      "character_combo_id": 512
+    },
+    {
+      "id": 1189,
+      "name": "Untamed",
+      "file_data": "facedata\\灵族男\\预定义\\魅灵男标准07.ini",
+      "character_combo_id": 512
+    },
+    {
+      "id": 1190,
+      "name": "Roguish",
+      "file_data": "facedata\\灵族男\\预定义\\魅灵男标准08.ini",
+      "character_combo_id": 512
+    },
+    {
+      "id": 1191,
+      "name": "Wild",
+      "file_data": "facedata\\灵族男\\预定义\\魅灵男标准09.ini",
+      "character_combo_id": 512
+    },
+    {
+      "id": 1192,
+      "name": "Boyish",
+      "file_data": "facedata\\灵族男\\预定义\\魅灵男标准10.ini",
+      "character_combo_id": 512
+    },
+    {
+      "id": 1394,
+      "name": "Blademaster Male Common",
+      "file_data": "facedata\\武侠男\\预定义\\武侠男预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通男身材.tga",
+      "character_combo_id": 1
+    },
+    {
+      "id": 1395,
+      "name": "Blademaster Male Delicate",
+      "file_data": "facedata\\武侠男\\预定义\\武侠男预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清秀男身材.tga",
+      "character_combo_id": 1
+    },
+    {
+      "id": 1396,
+      "name": "Blademaster Male Dark",
+      "file_data": "facedata\\武侠男\\预定义\\武侠男预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\深沉男身材.tga",
+      "character_combo_id": 1
+    },
+    {
+      "id": 1397,
+      "name": "Blademaster Male Mighty",
+      "file_data": "facedata\\武侠男\\预定义\\武侠男预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英武男身材.tga",
+      "character_combo_id": 1
+    },
+    {
+      "id": 1398,
+      "name": "Blademaster Male Energetic",
+      "file_data": "facedata\\武侠男\\预定义\\武侠男预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英俊男身材.tga",
+      "character_combo_id": 1
+    },
+    {
+      "id": 1399,
+      "name": "Blademaster Female Common",
+      "file_data": "facedata\\法师女\\预定义\\武侠女预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通女身材.tga",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 1400,
+      "name": "Blademaster Female Noble",
+      "file_data": "facedata\\法师女\\预定义\\武侠女预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\高贵女身材.tga",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 1401,
+      "name": "Blademaster Female Cute",
+      "file_data": "facedata\\法师女\\预定义\\武侠女预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\可爱女身材.tga",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 1402,
+      "name": "Blademaster Female Wild",
+      "file_data": "facedata\\法师女\\预定义\\武侠女预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\狂野女身材.tga",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 1403,
+      "name": "Blademaster Female Pure",
+      "file_data": "facedata\\法师女\\预定义\\武侠女预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清纯女身材.tga",
+      "character_combo_id": 1,
+      "gender_id": 1
+    },
+    {
+      "id": 1404,
+      "name": "Wizard Male Common",
+      "file_data": "facedata\\武侠男\\预定义\\法师男预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通男身材.tga",
+      "character_combo_id": 2
+    },
+    {
+      "id": 1405,
+      "name": "Wizard Male Delicate",
+      "file_data": "facedata\\武侠男\\预定义\\法师男预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清秀男身材.tga",
+      "character_combo_id": 2
+    },
+    {
+      "id": 1406,
+      "name": "Wizard Male Dark",
+      "file_data": "facedata\\武侠男\\预定义\\法师男预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\深沉男身材.tga",
+      "character_combo_id": 2
+    },
+    {
+      "id": 1407,
+      "name": "Wizard Male Mighty",
+      "file_data": "facedata\\武侠男\\预定义\\法师男预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英武男身材.tga",
+      "character_combo_id": 2
+    },
+    {
+      "id": 1408,
+      "name": "Wizard Male Energetic",
+      "file_data": "facedata\\武侠男\\预定义\\法师男预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英俊男身材.tga",
+      "character_combo_id": 2
+    },
+    {
+      "id": 1409,
+      "name": "Wizard Female Common",
+      "file_data": "facedata\\法师女\\预定义\\法师女预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通女身材.tga",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 1410,
+      "name": "Wizard Female Noble",
+      "file_data": "facedata\\法师女\\预定义\\法师女预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\高贵女身材.tga",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 1411,
+      "name": "Wizard Female Cute",
+      "file_data": "facedata\\法师女\\预定义\\法师女预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\可爱女身材.tga",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 1412,
+      "name": "Wizard Female Wild",
+      "file_data": "facedata\\法师女\\预定义\\法师女预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\狂野女身材.tga",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 1413,
+      "name": "Wizard Female Pure",
+      "file_data": "facedata\\法师女\\预定义\\法师女预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清纯女身材.tga",
+      "character_combo_id": 2,
+      "gender_id": 1
+    },
+    {
+      "id": 1414,
+      "name": "Assassin Male Common",
+      "file_data": "facedata\\影族男\\预定义\\刺客男预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通男身材.tga",
+      "character_combo_id": 32
+    },
+    {
+      "id": 1415,
+      "name": "Assassin Male Delicate",
+      "file_data": "facedata\\影族男\\预定义\\刺客男预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英俊男身材.tga",
+      "character_combo_id": 32
+    },
+    {
+      "id": 1416,
+      "name": "Assassin Male Dark",
+      "file_data": "facedata\\影族男\\预定义\\刺客男预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英武男身材.tga",
+      "character_combo_id": 32
+    },
+    {
+      "id": 1417,
+      "name": "Assassin Male Mighty",
+      "file_data": "facedata\\影族男\\预定义\\刺客男预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\深沉男身材.tga",
+      "character_combo_id": 32
+    },
+    {
+      "id": 1418,
+      "name": "Assassin Male Energetic",
+      "file_data": "facedata\\影族男\\预定义\\刺客男预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清秀男身材.tga",
+      "character_combo_id": 32
+    },
+    {
+      "id": 1419,
+      "name": "Assassin Female Common",
+      "file_data": "facedata\\影族女\\预定义\\刺客女预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通女身材.tga",
+      "character_combo_id": 32,
+      "gender_id": 1
+    },
+    {
+      "id": 1420,
+      "name": "Assassin Female Noble",
+      "file_data": "facedata\\影族女\\预定义\\刺客女预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\高贵女身材.tga",
+      "character_combo_id": 32,
+      "gender_id": 1
+    },
+    {
+      "id": 1421,
+      "name": "Assassin Female Cute",
+      "file_data": "facedata\\影族女\\预定义\\刺客女预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\可爱女身材.tga",
+      "character_combo_id": 32,
+      "gender_id": 1
+    },
+    {
+      "id": 1422,
+      "name": "Assassin Female Wild",
+      "file_data": "facedata\\影族女\\预定义\\刺客女预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\狂野女身材.tga",
+      "character_combo_id": 32,
+      "gender_id": 1
+    },
+    {
+      "id": 1423,
+      "name": "Assassin Female Pure",
+      "file_data": "facedata\\影族女\\预定义\\刺客女预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清纯女身材.tga",
+      "character_combo_id": 32,
+      "gender_id": 1
+    },
+    {
+      "id": 1424,
+      "name": "Seeker Male Common",
+      "file_data": "facedata\\灵族男\\预定义\\剑灵男自定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通男身材.tga",
+      "character_combo_id": 256
+    },
+    {
+      "id": 1425,
+      "name": "Seeker Male Delicate",
+      "file_data": "facedata\\灵族男\\预定义\\剑灵男自定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英俊男身材.tga",
+      "character_combo_id": 256
+    },
+    {
+      "id": 1426,
+      "name": "Seeker Male Dark",
+      "file_data": "facedata\\灵族男\\预定义\\剑灵男自定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英武男身材.tga",
+      "character_combo_id": 256
+    },
+    {
+      "id": 1427,
+      "name": "Seeker Male Mighty",
+      "file_data": "facedata\\灵族男\\预定义\\剑灵男自定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\深沉男身材.tga",
+      "character_combo_id": 256
+    },
+    {
+      "id": 1428,
+      "name": "Seeker Male Energetic",
+      "file_data": "facedata\\灵族男\\预定义\\剑灵男自定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清秀男身材.tga",
+      "character_combo_id": 256
+    },
+    {
+      "id": 1429,
+      "name": "Seeker Female Common",
+      "file_data": "facedata\\灵族女\\预定义\\剑灵女预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通女身材.tga",
+      "character_combo_id": 256,
+      "gender_id": 1
+    },
+    {
+      "id": 1430,
+      "name": "Seeker Female Noble",
+      "file_data": "facedata\\灵族女\\预定义\\剑灵女预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\高贵女身材.tga",
+      "character_combo_id": 256,
+      "gender_id": 1
+    },
+    {
+      "id": 1431,
+      "name": "Seeker Female Cute",
+      "file_data": "facedata\\灵族女\\预定义\\剑灵女预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\可爱女身材.tga",
+      "character_combo_id": 256,
+      "gender_id": 1
+    },
+    {
+      "id": 1432,
+      "name": "Seeker Female Wild",
+      "file_data": "facedata\\灵族女\\预定义\\剑灵女预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\狂野女身材.tga",
+      "character_combo_id": 256,
+      "gender_id": 1
+    },
+    {
+      "id": 1433,
+      "name": "Seeker Female Pure",
+      "file_data": "facedata\\灵族女\\预定义\\剑灵女预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清纯女身材.tga",
+      "character_combo_id": 256,
+      "gender_id": 1
+    },
+    {
+      "id": 1434,
+      "name": "Mystic Male Common",
+      "file_data": "facedata\\灵族男\\预定义\\魅灵男自定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通男身材.tga",
+      "character_combo_id": 512
+    },
+    {
+      "id": 1435,
+      "name": "Mystic Male Delicate",
+      "file_data": "facedata\\灵族男\\预定义\\魅灵男自定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英俊男身材.tga",
+      "character_combo_id": 512
+    },
+    {
+      "id": 1436,
+      "name": "Mystic Male Dark",
+      "file_data": "facedata\\灵族男\\预定义\\魅灵男自定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英武男身材.tga",
+      "character_combo_id": 512
+    },
+    {
+      "id": 1437,
+      "name": "Mystic Male Mighty",
+      "file_data": "facedata\\灵族男\\预定义\\魅灵男自定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\深沉男身材.tga",
+      "character_combo_id": 512
+    },
+    {
+      "id": 1438,
+      "name": "Mystic Male Energetic",
+      "file_data": "facedata\\灵族男\\预定义\\魅灵男自定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清秀男身材.tga",
+      "character_combo_id": 512
+    },
+    {
+      "id": 1439,
+      "name": "Mystic Female Common",
+      "file_data": "facedata\\灵族女\\预定义\\魅灵女预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通女身材.tga",
+      "character_combo_id": 512,
+      "gender_id": 1
+    },
+    {
+      "id": 1440,
+      "name": "Mystic Female Noble",
+      "file_data": "facedata\\灵族女\\预定义\\魅灵女预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\高贵女身材.tga",
+      "character_combo_id": 512,
+      "gender_id": 1
+    },
+    {
+      "id": 1441,
+      "name": "Mystic Female Cute",
+      "file_data": "facedata\\灵族女\\预定义\\魅灵女预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\可爱女身材.tga",
+      "character_combo_id": 512,
+      "gender_id": 1
+    },
+    {
+      "id": 1442,
+      "name": "Mystic Female Wild",
+      "file_data": "facedata\\灵族女\\预定义\\魅灵女预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\狂野女身材.tga",
+      "character_combo_id": 512,
+      "gender_id": 1
+    },
+    {
+      "id": 1443,
+      "name": "Mystic Female Pure",
+      "file_data": "facedata\\灵族女\\预定义\\魅灵女预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清纯女身材.tga",
+      "character_combo_id": 512,
+      "gender_id": 1
+    },
+    {
+      "id": 1444,
+      "name": "Veno.: Common",
+      "file_data": "facedata\\法师女\\预定义\\妖精预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通女身材.tga",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 1445,
+      "name": "Veno.: Noble",
+      "file_data": "facedata\\法师女\\预定义\\妖精预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\高贵女身材.tga",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 1446,
+      "name": "Veno.: Cute",
+      "file_data": "facedata\\法师女\\预定义\\妖精预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\可爱女身材.tga",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 1447,
+      "name": "Veno.: Wild",
+      "file_data": "facedata\\法师女\\预定义\\妖精预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\狂野女身材.tga",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 1448,
+      "name": "Veno.: Pure",
+      "file_data": "facedata\\法师女\\预定义\\妖精预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清纯女身材.tga",
+      "character_combo_id": 8,
+      "gender_id": 1
+    },
+    {
+      "id": 1449,
+      "name": "Psychic Male Common",
+      "file_data": "facedata\\影族男\\预定义\\巫师男预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通男身材.tga",
+      "character_combo_id": 4
+    },
+    {
+      "id": 1450,
+      "name": "Psychic Male Delicate",
+      "file_data": "facedata\\影族男\\预定义\\巫师男预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英俊男身材.tga",
+      "character_combo_id": 4
+    },
+    {
+      "id": 1451,
+      "name": "Psychic Male Dark",
+      "file_data": "facedata\\影族男\\预定义\\巫师男预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英武男身材.tga",
+      "character_combo_id": 4
+    },
+    {
+      "id": 1452,
+      "name": "Psychic Male Mighty",
+      "file_data": "facedata\\影族男\\预定义\\巫师男预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\深沉男身材.tga",
+      "character_combo_id": 4
+    },
+    {
+      "id": 1453,
+      "name": "Psychic Male Energetic",
+      "file_data": "facedata\\影族男\\预定义\\巫师男预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清秀男身材.tga",
+      "character_combo_id": 4
+    },
+    {
+      "id": 1454,
+      "name": "Psychic Female Common",
+      "file_data": "facedata\\影族女\\预定义\\巫师女预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通女身材.tga",
+      "character_combo_id": 4,
+      "gender_id": 1
+    },
+    {
+      "id": 1455,
+      "name": "Psychic Female Noble",
+      "file_data": "facedata\\影族女\\预定义\\巫师女预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\高贵女身材.tga",
+      "character_combo_id": 4,
+      "gender_id": 1
+    },
+    {
+      "id": 1456,
+      "name": "Psychic Female Cute",
+      "file_data": "facedata\\影族女\\预定义\\巫师女预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\可爱女身材.tga",
+      "character_combo_id": 4,
+      "gender_id": 1
+    },
+    {
+      "id": 1457,
+      "name": "Psychic Female Wild",
+      "file_data": "facedata\\影族女\\预定义\\巫师女预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\狂野女身材.tga",
+      "character_combo_id": 4,
+      "gender_id": 1
+    },
+    {
+      "id": 1458,
+      "name": "Psychic Female Pure",
+      "file_data": "facedata\\影族女\\预定义\\巫师女预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清纯女身材.tga",
+      "character_combo_id": 4,
+      "gender_id": 1
+    },
+    {
+      "id": 1459,
+      "name": "Cleric Male Common",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通男身材.tga",
+      "character_combo_id": 128
+    },
+    {
+      "id": 1460,
+      "name": "Cleric Male Delicate",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清秀男身材.tga",
+      "character_combo_id": 128
+    },
+    {
+      "id": 1461,
+      "name": "Cleric Male Dark",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\深沉男身材.tga",
+      "character_combo_id": 128
+    },
+    {
+      "id": 1462,
+      "name": "Cleric Male Mighty",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英武男身材.tga",
+      "character_combo_id": 128
+    },
+    {
+      "id": 1463,
+      "name": "Cleric Male Energetic",
+      "file_data": "facedata\\武侠男\\预定义\\羽灵男预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英俊男身材.tga",
+      "character_combo_id": 128
+    },
+    {
+      "id": 1464,
+      "name": "Cleric Female Common",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通女身材.tga",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 1465,
+      "name": "Cleric Female Noble",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\高贵女身材.tga",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 1466,
+      "name": "Cleric Female Cute",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\可爱女身材.tga",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 1467,
+      "name": "Cleric Female Wild",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\狂野女身材.tga",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 1468,
+      "name": "Cleric Female Pure",
+      "file_data": "facedata\\法师女\\预定义\\羽灵女预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清纯女身材.tga",
+      "character_combo_id": 128,
+      "gender_id": 1
+    },
+    {
+      "id": 1469,
+      "name": "Archer Male Common",
+      "file_data": "facedata\\武侠男\\预定义\\羽芒男预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通男身材.tga",
+      "character_combo_id": 64
+    },
+    {
+      "id": 1470,
+      "name": "Archer Male Delicate",
+      "file_data": "facedata\\武侠男\\预定义\\羽芒男预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清秀男身材.tga",
+      "character_combo_id": 64
+    },
+    {
+      "id": 1471,
+      "name": "Archer Male Dark",
+      "file_data": "facedata\\武侠男\\预定义\\羽芒男预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\深沉男身材.tga",
+      "character_combo_id": 64
+    },
+    {
+      "id": 1472,
+      "name": "Archer Male Mighty",
+      "file_data": "facedata\\武侠男\\预定义\\羽芒男预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英武男身材.tga",
+      "character_combo_id": 64
+    },
+    {
+      "id": 1473,
+      "name": "Archer Male Energetic",
+      "file_data": "facedata\\武侠男\\预定义\\羽芒男预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英俊男身材.tga",
+      "character_combo_id": 64
+    },
+    {
+      "id": 1474,
+      "name": "Archer Female Common",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通女身材.tga",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 1475,
+      "name": "Archer Female Noble",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\高贵女身材.tga",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 1476,
+      "name": "Archer Female Cute",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\可爱女身材.tga",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 1477,
+      "name": "Archer Female Wild",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\狂野女身材.tga",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 1478,
+      "name": "Archer Female Pure",
+      "file_data": "facedata\\法师女\\预定义\\羽芒女预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清纯女身材.tga",
+      "character_combo_id": 64,
+      "gender_id": 1
+    },
+    {
+      "id": 1543,
+      "name": "Duskblade Male Common",
+      "file_data": "facedata\\胧族男\\预定义\\夜影男预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通男身材.tga",
+      "character_combo_id": 1024
+    },
+    {
+      "id": 1544,
+      "name": "Duskblade Male Delicate",
+      "file_data": "facedata\\胧族男\\预定义\\夜影男预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清秀男身材.tga",
+      "character_combo_id": 1024
+    },
+    {
+      "id": 1545,
+      "name": "Duskblade Male Dark",
+      "file_data": "facedata\\胧族男\\预定义\\夜影男预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\深沉男身材.tga",
+      "character_combo_id": 1024
+    },
+    {
+      "id": 1546,
+      "name": "Duskblade Male Mighty",
+      "file_data": "facedata\\胧族男\\预定义\\夜影男预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英武男身材.tga",
+      "character_combo_id": 1024
+    },
+    {
+      "id": 1547,
+      "name": "Duskblade Male Energetic",
+      "file_data": "facedata\\胧族男\\预定义\\夜影男预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英俊男身材.tga",
+      "character_combo_id": 1024
+    },
+    {
+      "id": 1548,
+      "name": "Duskblade Female Common",
+      "file_data": "facedata\\胧族女\\预定义\\夜影女预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通女身材.tga",
+      "character_combo_id": 1024,
+      "gender_id": 1
+    },
+    {
+      "id": 1549,
+      "name": "Duskblade Female Noble",
+      "file_data": "facedata\\胧族女\\预定义\\夜影女预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\高贵女身材.tga",
+      "character_combo_id": 1024,
+      "gender_id": 1
+    },
+    {
+      "id": 1550,
+      "name": "Duskblade Female Cute",
+      "file_data": "facedata\\胧族女\\预定义\\夜影女预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\可爱女身材.tga",
+      "character_combo_id": 1024,
+      "gender_id": 1
+    },
+    {
+      "id": 1551,
+      "name": "Duskblade Female Wild",
+      "file_data": "facedata\\胧族女\\预定义\\夜影女预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\狂野女身材.tga",
+      "character_combo_id": 1024,
+      "gender_id": 1
+    },
+    {
+      "id": 1552,
+      "name": "Duskblade Female Pure",
+      "file_data": "facedata\\胧族女\\预定义\\夜影女预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清纯女身材.tga",
+      "character_combo_id": 1024,
+      "gender_id": 1
+    },
+    {
+      "id": 1553,
+      "name": "Stormbringer Male Common",
+      "file_data": "facedata\\胧族男\\预定义\\月仙男预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通男身材.tga",
+      "character_combo_id": 2048
+    },
+    {
+      "id": 1554,
+      "name": "Stormbringer Male Delicate",
+      "file_data": "facedata\\胧族男\\预定义\\月仙男预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清秀男身材.tga",
+      "character_combo_id": 2048
+    },
+    {
+      "id": 1555,
+      "name": "Stormbringer Male Dark",
+      "file_data": "facedata\\胧族男\\预定义\\月仙男预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\深沉男身材.tga",
+      "character_combo_id": 2048
+    },
+    {
+      "id": 1556,
+      "name": "Stormbringer Male Mighty",
+      "file_data": "facedata\\胧族男\\预定义\\月仙男预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英武男身材.tga",
+      "character_combo_id": 2048
+    },
+    {
+      "id": 1557,
+      "name": "Stormbringer Male Energetic",
+      "file_data": "facedata\\胧族男\\预定义\\月仙男预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英俊男身材.tga",
+      "character_combo_id": 2048
+    },
+    {
+      "id": 1558,
+      "name": "Stormbringer Female Common",
+      "file_data": "facedata\\胧族女\\预定义\\月仙女预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通女身材.tga",
+      "character_combo_id": 2048,
+      "gender_id": 1
+    },
+    {
+      "id": 1559,
+      "name": "Stormbringer Female Cute",
+      "file_data": "facedata\\胧族女\\预定义\\月仙女预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\可爱女身材.tga",
+      "character_combo_id": 2048,
+      "gender_id": 1
+    },
+    {
+      "id": 1560,
+      "name": "Stormbringer Female Noble",
+      "file_data": "facedata\\胧族女\\预定义\\月仙女预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\高贵女身材.tga",
+      "character_combo_id": 2048,
+      "gender_id": 1
+    },
+    {
+      "id": 1561,
+      "name": "Stormbringer Female Wild",
+      "file_data": "facedata\\胧族女\\预定义\\月仙女预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\狂野女身材.tga",
+      "character_combo_id": 2048,
+      "gender_id": 1
+    },
+    {
+      "id": 1562,
+      "name": "Stormbringer Female Pure",
+      "file_data": "facedata\\胧族女\\预定义\\月仙女预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清纯女身材.tga",
+      "character_combo_id": 2048,
+      "gender_id": 1
+    },
+    {
+      "id": 1646,
+      "name": "Duskblade Male Standard 01",
+      "file_data": "facedata\\胧族男\\预定义\\夜影男预定义6.ini",
+      "character_combo_id": 1024
+    },
+    {
+      "id": 1647,
+      "name": "Duskblade Male Standard 02",
+      "file_data": "facedata\\胧族男\\预定义\\夜影男预定义7.ini",
+      "character_combo_id": 1024
+    },
+    {
+      "id": 1648,
+      "name": "Duskblade Male Standard 03",
+      "file_data": "facedata\\胧族男\\预定义\\夜影男预定义8.ini",
+      "character_combo_id": 1024
+    },
+    {
+      "id": 1649,
+      "name": "Duskblade Male Standard 04",
+      "file_data": "facedata\\胧族男\\预定义\\夜影男预定义9.ini",
+      "character_combo_id": 1024
+    },
+    {
+      "id": 1650,
+      "name": "Duskblade Male Standard 05",
+      "file_data": "facedata\\胧族男\\预定义\\夜影男预定义10.ini",
+      "character_combo_id": 1024
+    },
+    {
+      "id": 1651,
+      "name": "Duskblade Female Standard 01",
+      "file_data": "facedata\\胧族女\\预定义\\夜影女预定义6.ini",
+      "character_combo_id": 1024,
+      "gender_id": 1
+    },
+    {
+      "id": 1652,
+      "name": "Duskblade Female Standard 02",
+      "file_data": "facedata\\胧族女\\预定义\\夜影女预定义7.ini",
+      "character_combo_id": 1024,
+      "gender_id": 1
+    },
+    {
+      "id": 1653,
+      "name": "Duskblade Female Standard 03",
+      "file_data": "facedata\\胧族女\\预定义\\夜影女预定义8.ini",
+      "character_combo_id": 1024,
+      "gender_id": 1
+    },
+    {
+      "id": 1654,
+      "name": "Duskblade Female Standard 04",
+      "file_data": "facedata\\胧族女\\预定义\\夜影女预定义9.ini",
+      "character_combo_id": 1024,
+      "gender_id": 1
+    },
+    {
+      "id": 1655,
+      "name": "Duskblade Female Standard 05",
+      "file_data": "facedata\\胧族女\\预定义\\夜影女预定义10.ini",
+      "character_combo_id": 1024,
+      "gender_id": 1
+    },
+    {
+      "id": 1656,
+      "name": "Stormbringer Male Standard 01",
+      "file_data": "facedata\\胧族男\\预定义\\月仙男预定义6.ini",
+      "character_combo_id": 2048
+    },
+    {
+      "id": 1657,
+      "name": "Stormbringer Male Standard 02",
+      "file_data": "facedata\\胧族男\\预定义\\月仙男预定义7.ini",
+      "character_combo_id": 2048
+    },
+    {
+      "id": 1658,
+      "name": "Stormbringer Male Standard 03",
+      "file_data": "facedata\\胧族男\\预定义\\月仙男预定义8.ini",
+      "character_combo_id": 2048
+    },
+    {
+      "id": 1659,
+      "name": "Stormbringer Male Standard 04",
+      "file_data": "facedata\\胧族男\\预定义\\月仙男预定义9.ini",
+      "character_combo_id": 2048
+    },
+    {
+      "id": 1660,
+      "name": "Stormbringer Male Standard 05",
+      "file_data": "facedata\\胧族男\\预定义\\月仙男预定义10.ini",
+      "character_combo_id": 2048
+    },
+    {
+      "id": 1661,
+      "name": "Stormbringer Female Standard 01",
+      "file_data": "facedata\\胧族女\\预定义\\月仙女预定义6.ini",
+      "character_combo_id": 2048,
+      "gender_id": 1
+    },
+    {
+      "id": 1662,
+      "name": "Stormbringer Female Standard 02",
+      "file_data": "facedata\\胧族女\\预定义\\月仙女预定义7.ini",
+      "character_combo_id": 2048,
+      "gender_id": 1
+    },
+    {
+      "id": 1663,
+      "name": "Stormbringer Female Standard 03",
+      "file_data": "facedata\\胧族女\\预定义\\月仙女预定义8.ini",
+      "character_combo_id": 2048,
+      "gender_id": 1
+    },
+    {
+      "id": 1664,
+      "name": "Stormbringer Female Standard 04",
+      "file_data": "facedata\\胧族女\\预定义\\月仙女预定义9.ini",
+      "character_combo_id": 2048,
+      "gender_id": 1
+    },
+    {
+      "id": 1665,
+      "name": "Stormbringer Female Standard 05",
+      "file_data": "facedata\\胧族女\\预定义\\月仙女预定义10.ini",
+      "character_combo_id": 2048,
+      "gender_id": 1
+    },
+    {
+      "id": 1925,
+      "name": "Technician Female Common",
+      "file_data": "facedata\\神机女\\预定义\\神机女预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通女身材.tga",
+      "character_combo_id": 4096,
+      "gender_id": 1
+    },
+    {
+      "id": 1926,
+      "name": "Technician Female Noble",
+      "file_data": "facedata\\神机女\\预定义\\神机女预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\高贵女身材.tga",
+      "character_combo_id": 4096,
+      "gender_id": 1
+    },
+    {
+      "id": 1927,
+      "name": "Technician Female Cute",
+      "file_data": "facedata\\神机女\\预定义\\神机女预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\可爱女身材.tga",
+      "character_combo_id": 4096,
+      "gender_id": 1
+    },
+    {
+      "id": 1928,
+      "name": "Technician Female Wild",
+      "file_data": "facedata\\神机女\\预定义\\神机女预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\狂野女身材.tga",
+      "character_combo_id": 4096,
+      "gender_id": 1
+    },
+    {
+      "id": 1929,
+      "name": "Technician Female Pure",
+      "file_data": "facedata\\神机女\\预定义\\神机女预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清纯女身材.tga",
+      "character_combo_id": 4096,
+      "gender_id": 1
+    },
+    {
+      "id": 1930,
+      "name": "Edgerunner Male Common",
+      "file_data": "facedata\\羽锋男\\预定义\\羽锋男自定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通男身材.tga",
+      "character_combo_id": 8192
+    },
+    {
+      "id": 1931,
+      "name": "Edgerunner Male Handsome",
+      "file_data": "facedata\\羽锋男\\预定义\\羽锋男自定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英俊男身材.tga",
+      "character_combo_id": 8192
+    },
+    {
+      "id": 1932,
+      "name": "Edgerunner Male Sturdy",
+      "file_data": "facedata\\羽锋男\\预定义\\羽锋男自定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英武男身材.tga",
+      "character_combo_id": 8192
+    },
+    {
+      "id": 1933,
+      "name": "Edgerunner Male Dark",
+      "file_data": "facedata\\羽锋男\\预定义\\羽锋男自定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\深沉男身材.tga",
+      "character_combo_id": 8192
+    },
+    {
+      "id": 1934,
+      "name": "Edgerunner Male Delicate",
+      "file_data": "facedata\\羽锋男\\预定义\\羽锋男自定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清秀男身材.tga",
+      "character_combo_id": 8192
+    },
+    {
+      "id": 2562,
+      "name": "Wildwalker Male Preset 01",
+      "file_data": "facedata\\妖猴男\\预定义\\妖猴男预定义1.ini",
+      "character_combo_id": 16384
+    },
+    {
+      "id": 2563,
+      "name": "Wildwalker Male Preset 02",
+      "file_data": "facedata\\妖猴男\\预定义\\妖猴男预定义2.ini",
+      "character_combo_id": 16384
+    },
+    {
+      "id": 2564,
+      "name": "Wildwalker Male Common",
+      "file_data": "facedata\\妖猴男\\预定义\\妖猴男预定义1.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\普通男身材.tga",
+      "character_combo_id": 16384
+    },
+    {
+      "id": 2565,
+      "name": "Wildwalker Male Delicate",
+      "file_data": "facedata\\妖猴男\\预定义\\妖猴男预定义2.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\清秀男身材.tga",
+      "character_combo_id": 16384
+    },
+    {
+      "id": 2568,
+      "name": "Wildwalker Male Preset 03",
+      "file_data": "facedata\\妖猴男\\预定义\\妖猴男预定义3.ini",
+      "character_combo_id": 16384
+    },
+    {
+      "id": 2569,
+      "name": "Wildwalker Male Dark",
+      "file_data": "facedata\\妖猴男\\预定义\\妖猴男预定义3.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\深沉男身材.tga",
+      "character_combo_id": 16384
+    },
+    {
+      "id": 2585,
+      "name": "Wildwalker Male Handsome",
+      "file_data": "facedata\\妖猴男\\预定义\\妖猴男预定义4.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英俊男身材.tga",
+      "character_combo_id": 16384
+    },
+    {
+      "id": 2586,
+      "name": "Wildwalker Male Sturdy",
+      "file_data": "facedata\\妖猴男\\预定义\\妖猴男预定义5.ini",
+      "file_icon": "Surfaces\\图标\\个性化\\英武男身材.tga",
+      "character_combo_id": 16384
+    }
+  ]
+}

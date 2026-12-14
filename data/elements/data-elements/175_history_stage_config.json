@@ -1,0 +1,255 @@
+{
+  "list_index": 175,
+  "list_name": "HISTORY_STAGE_CONFIG",
+  "list_type": 175,
+  "item_count": 33,
+  "item_size": 588,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "desc",
+    "progress_value_id",
+    "progress_value_goal"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "wstring:512",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 1426,
+      "name": "The Worldspire",
+      "desc": "Repair the Worldspire to reach the Primal World.",
+      "progress_value_id": 10001,
+      "progress_value_goal": 2400
+    },
+    {
+      "id": 1427,
+      "name": "Boundaries",
+      "desc": "Reach Arcane Sky Level 10.",
+      "progress_value_id": 10002,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 1428,
+      "name": "Siege Weapons",
+      "desc": "Construct siege weapons for Woo Gea.\r\n",
+      "progress_value_id": 10003,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 1429,
+      "name": "Gluttony",
+      "desc": "Gather food for Butterball.\r\n",
+      "progress_value_id": 10004,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 1430,
+      "name": "The Mercenaries",
+      "desc": "Defeat the mercenaries attacking Mirrorflower.\r\n",
+      "progress_value_id": 10005,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 1431,
+      "name": "The Final Seal",
+      "desc": "Unseal the Lord Tyrant's Fortress.\r\n",
+      "progress_value_id": 10006,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 1492,
+      "name": "Rise As One",
+      "desc": "Attack the Lord Tyrant's Fortress.",
+      "progress_value_id": 10007,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 1736,
+      "name": "The Deserters",
+      "desc": "Stop Rose Unit Elites from reaching Inkstone Village.",
+      "progress_value_id": 10008,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 1737,
+      "name": "Oren's Legacy",
+      "desc": "Charge up the Ancient Stone Shard in Inkstone Village.",
+      "progress_value_id": 10009,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 1738,
+      "name": "Under Siege",
+      "desc": "Prepare siege engines for the assault on Luneska.",
+      "progress_value_id": 10010,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 1739,
+      "name": "Surge of Might",
+      "desc": "Launch the invasion of Luneska City.",
+      "progress_value_id": 10011,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 2017,
+      "name": "Silent Sea Battle",
+      "desc": "Gather lumber to build more ships.",
+      "progress_value_id": 10014,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 2018,
+      "name": "Sea Sickness",
+      "desc": "Help the Allied Fleet Soldiers adjust to fighting underwater.",
+      "progress_value_id": 10015,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 2019,
+      "name": "Fight against the enemies!",
+      "desc": "Defeat the Shoka emerging from the Molten Chasm.",
+      "progress_value_id": 10016,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 2020,
+      "name": "Know Your Foe",
+      "desc": "Gather information from the Molten Chasm.",
+      "progress_value_id": 10017,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 2343,
+      "name": "Flame of Hope",
+      "desc": "Search for the map to Neverfall.",
+      "progress_value_id": 10018,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 2344,
+      "name": "Yin and Yang",
+      "desc": "Find the Key of Yin and Yang.",
+      "progress_value_id": 10019,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 2345,
+      "name": "Consequence",
+      "desc": "Find the Key of Consequence.",
+      "progress_value_id": 10020,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 2346,
+      "name": "Seasons",
+      "desc": "Find the Key of Seasons.",
+      "progress_value_id": 10021,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 2347,
+      "name": "Dimensional Rift",
+      "desc": "Open the Dimensional Rift.",
+      "progress_value_id": 10022,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 2578,
+      "name": "First Contact",
+      "desc": "Help the people of the Western Steppes.",
+      "progress_value_id": 10023,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 2579,
+      "name": "A Dark Dawn",
+      "desc": "Battle the forces of the FMI on Ishire Plain.\r\n",
+      "progress_value_id": 10024,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 2580,
+      "name": "Sacred Sepulcher",
+      "desc": "Cleanse Glory's Rest of the undead.\r\n",
+      "progress_value_id": 10025,
+      "progress_value_goal": 100000
+    },
+    {
+      "id": 5069,
+      "name": "Dream of Peach Country",
+      "desc": "When peach flowers bloom, the curse of the Temple of Death will be lifted.",
+      "progress_value_id": 10026,
+      "progress_value_goal": 1008000
+    },
+    {
+      "id": 5070,
+      "name": "Justice Bringer",
+      "desc": "When all monsters are expelled, the Fountain of Omen will be reinvigorated.",
+      "progress_value_id": 10027,
+      "progress_value_goal": 1008000
+    },
+    {
+      "id": 5071,
+      "name": "Permanent Ban Lifted",
+      "desc": "When the crystals are gathered together, the Gate of Cycles will open.",
+      "progress_value_id": 10028,
+      "progress_value_goal": 1008000
+    },
+    {
+      "id": 6076,
+      "name": "Unexpected Turbulence",
+      "desc": "The Changelings have brought unexpected turbulences to this forest.\r\n",
+      "progress_value_id": 10029,
+      "progress_value_goal": 8400
+    },
+    {
+      "id": 6077,
+      "name": "Power of Stars",
+      "desc": "As time elapses, the art of astrology started to decline.\r\n",
+      "progress_value_id": 10030,
+      "progress_value_goal": 8400
+    },
+    {
+      "id": 6078,
+      "name": "Hidden Crisis",
+      "desc": "It is extremely difficult to probe into the Storm Lake.\r\n",
+      "progress_value_id": 10031,
+      "progress_value_goal": 8400
+    },
+    {
+      "id": 6079,
+      "name": "Craftsman Union",
+      "desc": "The infiltrations by the Changelings into the Western Continent have inflicted much harm to the Craftsman Union.\r\n",
+      "progress_value_id": 10032,
+      "progress_value_goal": 8400
+    },
+    {
+      "id": 6269,
+      "name": "Legend of Treasures",
+      "desc": "Many secret treasures are hidden in or around the prosperous city of Nicada in the Western Continent.",
+      "progress_value_id": 10033,
+      "progress_value_goal": 37000
+    },
+    {
+      "id": 6270,
+      "name": "Fairy Operation",
+      "desc": "Those spiritual beings have been in existence since the Age of Myths. Capturing them and keeping them in custody is in fact to protect them.",
+      "progress_value_id": 10034,
+      "progress_value_goal": 37000
+    },
+    {
+      "id": 6271,
+      "name": "Temporarily Abandoned",
+      "desc": "The people of Nicada used to train themselves atop the ramparts. Go there and show them who you are.",
+      "progress_value_id": 10035,
+      "progress_value_goal": 300
+    }
+  ]
+}

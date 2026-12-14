@@ -1,0 +1,24 @@
+{
+  "list_index": 50,
+  "list_name": "NPC_HEAL_SERVICE",
+  "list_type": 50,
+  "item_count": 1,
+  "item_size": 72,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "id_dialog"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 2089,
+      "name": "Healing Service"
+    }
+  ]
+}

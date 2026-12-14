@@ -1,0 +1,53 @@
+{
+  "list_index": 299,
+  "list_name": "STORY_BOOK_MAJOR_TYPE",
+  "list_type": 299,
+  "item_count": 8,
+  "item_size": 196,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_icon"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128"
+  ],
+  "items": [
+    {
+      "id": 5099,
+      "name": "First Trial",
+      "file_icon": "Surfaces\\百宝阁\\1周年坐骑龙128.dds"
+    },
+    {
+      "id": 5101,
+      "name": "Spiritual Cultivation"
+    },
+    {
+      "id": 5120,
+      "name": "Classic"
+    },
+    {
+      "id": 5205,
+      "name": "Area"
+    },
+    {
+      "id": 5223,
+      "name": "Morai"
+    },
+    {
+      "id": 5225,
+      "name": "Boundary"
+    },
+    {
+      "id": 5644,
+      "name": "Western Continent"
+    },
+    {
+      "id": 6987,
+      "name": "Northern Realm"
+    }
+  ]
+}

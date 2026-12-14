@@ -1,0 +1,1369 @@
+{
+  "list_index": 61,
+  "list_name": "FACE_SHAPE_ESSENCE",
+  "list_type": 61,
+  "item_count": 157,
+  "item_size": 348,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_shape",
+    "file_icon",
+    "shape_part_id",
+    "character_combo_id",
+    "gender_id",
+    "visualize_id",
+    "user_data",
+    "facepill_only"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 15,
+      "name": "Female nose bridge 1",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\鼻型\\鼻型1鼻梁普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\4鼻型1鼻梁普通.tga",
+      "shape_part_id": 4,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 16,
+      "name": "Female Nose Tip 1",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\鼻型\\鼻型1鼻头普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\4鼻型1鼻头普通.tga",
+      "shape_part_id": 3,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 17,
+      "name": "Female nose bridge 2",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\鼻型\\鼻型2鼻梁塌.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\4鼻型2鼻梁塌.tga",
+      "shape_part_id": 4,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 18,
+      "name": "Female Nose Tip 2",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\鼻型\\鼻型2鼻头蒜头.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\4鼻型2鼻头蒜头.tga",
+      "shape_part_id": 3,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 19,
+      "name": "Female nose bridge 3",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\鼻型\\鼻型3鼻梁高.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\4鼻型3鼻梁高.tga",
+      "shape_part_id": 4,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 20,
+      "name": "Female Nose Tip 3",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\鼻型\\鼻型3鼻头鹰钩.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\4鼻型3鼻头鹰钩.tga",
+      "shape_part_id": 3,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 21,
+      "name": "Ear Shape 1",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\耳型\\耳型1普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\6耳型1普通耳.tga",
+      "shape_part_id": 8,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 22,
+      "name": "Ear Shape 2",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\耳型\\耳型2精灵.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\6耳型2精灵耳.tga",
+      "shape_part_id": 8,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 23,
+      "name": "Face Shape 1",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\脸型\\脸型1三角脸型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\1头三角形.tga",
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 24,
+      "name": "Face Shape 2",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\脸型\\脸型2倒三角脸型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\1头倒三角形.tga",
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 25,
+      "name": "Face Shape 3",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\脸型\\脸型3方脸型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\1头方形.tga",
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 26,
+      "name": "Face Shape 4",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\脸型\\脸型4圆脸型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\1头圆形.tga",
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 27,
+      "name": "Face Shape 5",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\脸型\\脸型5菱型脸.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\1头菱形.tga",
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 28,
+      "name": "Eyebrow 1",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眉型\\眉型1普通眉.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\3眉型1普通眉.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 29,
+      "name": "Eyebrow 2",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眉型\\眉型2剑眉.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\3眉型2剑眉.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 30,
+      "name": "Eyebrow 3",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眉型\\眉型3柳叶眉.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\3眉型3柳叶眉.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 31,
+      "name": "Eyebrow 4",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眉型\\眉型4直眉.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\3眉型4直眉.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 32,
+      "name": "Eye Shape 1",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眼型\\眼形外低1普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外低1普通.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 33,
+      "name": "Eye Shape 2",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眼型\\眼形外低2三角眼.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外低2三角眼.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 34,
+      "name": "Eye Shape 1",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眼型\\眼形外平1普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外平1普通.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 1007,
+      "gender_id": 1,
+      "user_data": 2
+    },
+    {
+      "id": 35,
+      "name": "Eye Shape 2",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眼型\\眼形外平2枣核眼.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外平2枣核眼.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 1007,
+      "gender_id": 1,
+      "user_data": 2
+    },
+    {
+      "id": 36,
+      "name": "Eye Shape 1",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眼型\\眼形外高1普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外高1普通.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 1007,
+      "gender_id": 1,
+      "user_data": 1
+    },
+    {
+      "id": 37,
+      "name": "Eye Shape 2",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眼型\\眼形外高2丹凤眼.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外高2丹凤眼.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 1007,
+      "gender_id": 1,
+      "user_data": 1
+    },
+    {
+      "id": 38,
+      "name": "Ear Shape 3",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\耳型\\耳型3佛耳.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\6耳型3佛耳.tga",
+      "shape_part_id": 8,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 53,
+      "name": "Bridge 3",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\鼻型\\鼻型3鼻梁高.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\4鼻型3鼻梁高.tga",
+      "shape_part_id": 4,
+      "character_combo_id": 999
+    },
+    {
+      "id": 54,
+      "name": "Nose Tip 3",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\鼻型\\鼻型3鼻头鹰钩.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\4鼻型3鼻头鹰钩.tga",
+      "shape_part_id": 3,
+      "character_combo_id": 999
+    },
+    {
+      "id": 55,
+      "name": "Bridge 2",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\鼻型\\鼻型2鼻梁塌.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\4鼻型2鼻梁塌.tga",
+      "shape_part_id": 4,
+      "character_combo_id": 999
+    },
+    {
+      "id": 56,
+      "name": "Nose Tip 2",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\鼻型\\鼻型2鼻头蒜头.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\4鼻型2鼻头蒜头.tga",
+      "shape_part_id": 3,
+      "character_combo_id": 999
+    },
+    {
+      "id": 57,
+      "name": "Bridge 1",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\鼻型\\鼻型1鼻梁普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\4鼻型1鼻梁普通.tga",
+      "shape_part_id": 4,
+      "character_combo_id": 999
+    },
+    {
+      "id": 58,
+      "name": "Nose Tip 1",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\鼻型\\鼻型1鼻头普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\4鼻型1鼻头普通.tga",
+      "shape_part_id": 3,
+      "character_combo_id": 999
+    },
+    {
+      "id": 59,
+      "name": "Ear Shape 1",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\耳型\\耳型1普通耳.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\6耳型1普通耳.tga",
+      "shape_part_id": 8,
+      "character_combo_id": 999
+    },
+    {
+      "id": 60,
+      "name": "Ear Shape 2",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\耳型\\耳型2精灵耳.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\6耳型2精灵耳.tga",
+      "shape_part_id": 8,
+      "character_combo_id": 999
+    },
+    {
+      "id": 61,
+      "name": "Ear Shape 3",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\耳型\\耳型3佛耳.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\6耳型3佛耳.tga",
+      "shape_part_id": 8,
+      "character_combo_id": 999
+    },
+    {
+      "id": 62,
+      "name": "Face Shape 01",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\脸型\\脸型1三角脸型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\1头三角形.tga",
+      "character_combo_id": 999
+    },
+    {
+      "id": 63,
+      "name": "Face Shape 02",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\脸型\\脸型2倒三角脸型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\1头倒三角形.tga",
+      "character_combo_id": 999
+    },
+    {
+      "id": 64,
+      "name": "Face Shape 03",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\脸型\\脸型3方脸型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\1头方形.tga",
+      "character_combo_id": 999
+    },
+    {
+      "id": 65,
+      "name": "Face Shape 04",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\脸型\\脸型4圆脸型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\1头圆形.tga",
+      "character_combo_id": 999
+    },
+    {
+      "id": 66,
+      "name": "Face Shape 05",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\脸型\\脸型5菱型脸.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\1头菱形.tga",
+      "character_combo_id": 999
+    },
+    {
+      "id": 67,
+      "name": "Eyebrow 01",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眉型\\眉型1普通眉.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\3眉型1普通眉.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 999
+    },
+    {
+      "id": 68,
+      "name": "Eyebrow 02",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眉型\\眉型2剑眉.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\3眉型2剑眉.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 999
+    },
+    {
+      "id": 69,
+      "name": "Eyebrow 03",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眉型\\眉型3柳叶眉.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\3眉型3柳叶眉.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 999
+    },
+    {
+      "id": 70,
+      "name": "Eyebrow 04",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眉型\\眉型4直眉.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\3眉型4直眉.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 999
+    },
+    {
+      "id": 71,
+      "name": "Eye Shape 1",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眼型\\眼形外低1普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外低1普通.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 999
+    },
+    {
+      "id": 72,
+      "name": "Eye Shape 2",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眼型\\眼形外低2三角眼.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外低2三角眼.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 999
+    },
+    {
+      "id": 73,
+      "name": "Eye Shape 1",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眼型\\眼形外高1普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外高1普通.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 999,
+      "user_data": 1
+    },
+    {
+      "id": 74,
+      "name": "Eye Shape 2",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眼型\\眼形外高2丹凤眼.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外高2丹凤眼.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 999,
+      "user_data": 1
+    },
+    {
+      "id": 75,
+      "name": "Eye Shape 1",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眼型\\眼形外平1普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外平1普通.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 999,
+      "user_data": 2
+    },
+    {
+      "id": 76,
+      "name": "Eye Shape 2",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眼型\\眼形外平2枣核眼.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外平2枣核眼.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 999,
+      "user_data": 2
+    },
+    {
+      "id": 77,
+      "name": "Mid Lipline 1",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\嘴型\\嘴型1唇沟普.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型1唇沟普.tga",
+      "shape_part_id": 6,
+      "character_combo_id": 999
+    },
+    {
+      "id": 78,
+      "name": "Mid Lipline 2",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\嘴型\\嘴型2唇沟直.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型2唇沟直.tga",
+      "shape_part_id": 6,
+      "character_combo_id": 999
+    },
+    {
+      "id": 79,
+      "name": "Mid Lipline 3",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\嘴型\\嘴型3唇沟弯.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型3唇沟弯.tga",
+      "shape_part_id": 6,
+      "character_combo_id": 999
+    },
+    {
+      "id": 80,
+      "name": "Upper Lipline 1",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\嘴型\\嘴型1上唇线普.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型1上唇线普.tga",
+      "shape_part_id": 5,
+      "character_combo_id": 999
+    },
+    {
+      "id": 81,
+      "name": "Upper Lipline 2",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\嘴型\\嘴型2上唇线圆.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型2上唇线圆.tga",
+      "shape_part_id": 5,
+      "character_combo_id": 999
+    },
+    {
+      "id": 82,
+      "name": "Upper Lipline 3",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\嘴型\\嘴型3上唇线硬.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型3上唇线硬.tga",
+      "shape_part_id": 5,
+      "character_combo_id": 999
+    },
+    {
+      "id": 83,
+      "name": "Lower Lipline 1",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\嘴型\\嘴型1下唇线普.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型1下唇线普.tga",
+      "shape_part_id": 7,
+      "character_combo_id": 999
+    },
+    {
+      "id": 84,
+      "name": "Lower Lipline 2",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\嘴型\\嘴型2下唇线圆.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型2下唇线圆.tga",
+      "shape_part_id": 7,
+      "character_combo_id": 999
+    },
+    {
+      "id": 85,
+      "name": "Lower Lipline 3",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\嘴型\\嘴型3下唇线硬.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型3下唇线硬.tga",
+      "shape_part_id": 7,
+      "character_combo_id": 999
+    },
+    {
+      "id": 86,
+      "name": "Mid Lipline 1",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\嘴型\\嘴型1唇沟普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型1唇沟普.tga",
+      "shape_part_id": 6,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 87,
+      "name": "Mid Lipline 2",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\嘴型\\嘴型2唇沟直.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型2唇沟直.tga",
+      "shape_part_id": 6,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 88,
+      "name": "Mid Lipline 3",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\嘴型\\嘴型3唇沟弯.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型3唇沟弯.tga",
+      "shape_part_id": 6,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 89,
+      "name": "Upper Lipline 1",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\嘴型\\嘴型1上唇线普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型1上唇线普.tga",
+      "shape_part_id": 5,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 90,
+      "name": "Upper Lipline 2",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\嘴型\\嘴型2上唇线圆.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型2上唇线圆.tga",
+      "shape_part_id": 5,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 91,
+      "name": "Upper Lipline 3",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\嘴型\\嘴型3上唇线硬.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型3上唇线硬.tga",
+      "shape_part_id": 5,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 92,
+      "name": "Lower Lipline 1",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\嘴型\\嘴型1下唇线普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型1下唇线普.tga",
+      "shape_part_id": 7,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 93,
+      "name": "Lower Lipline 2",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\嘴型\\嘴型2下唇线圆.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型2下唇线圆.tga",
+      "shape_part_id": 7,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 94,
+      "name": "Lower Lipline 3",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\嘴型\\嘴型3下唇线硬.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\5嘴型3下唇线硬.tga",
+      "shape_part_id": 7,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 351,
+      "name": "Eyebrow 5",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眉型\\眉型5折眉.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\3眉型5折眉.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 352,
+      "name": "Eyebrow 6",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眉型\\眉型6平眉.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\3眉型6平眉.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 353,
+      "name": "Eyebrow 7",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眉型\\眉型7刀眉.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\3眉型7刀眉.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 354,
+      "name": "Eyebrow 05",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眉型\\眉型5折眉.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\3眉型5折眉.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 999
+    },
+    {
+      "id": 355,
+      "name": "Eyebrow 06",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眉型\\眉型6平眉.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\3眉型6平眉.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 999
+    },
+    {
+      "id": 356,
+      "name": "Eyebrow 07",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眉型\\眉型7刀眉.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\3眉型7刀眉.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 999
+    },
+    {
+      "id": 360,
+      "name": "Eye Shape 3",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眼型\\眼形外平3鹰眼.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外平3鹰眼.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 1007,
+      "gender_id": 1,
+      "user_data": 2
+    },
+    {
+      "id": 361,
+      "name": "Eye Shape 3",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眼型\\眼形外高3杏核眼.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外高3杏核眼.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 1007,
+      "gender_id": 1,
+      "user_data": 1
+    },
+    {
+      "id": 362,
+      "name": "Eye Shape 3",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\眼型\\眼形外低3八字眼.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外低3八字眼.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 1007,
+      "gender_id": 1
+    },
+    {
+      "id": 363,
+      "name": "Eye Shape 3",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眼型\\眼形外平3鹰眼.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外平3鹰眼.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 999,
+      "user_data": 2
+    },
+    {
+      "id": 364,
+      "name": "Eye Shape 3",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眼型\\眼形外高3杏核眼.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外高3杏核眼.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 999,
+      "user_data": 1
+    },
+    {
+      "id": 365,
+      "name": "Eye Shape 3",
+      "file_shape": "facedata\\武侠男\\个性化\\五官形状库\\眼型\\眼形外低3八字眼.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\2眼形外低3八字眼.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 999
+    },
+    {
+      "id": 1565,
+      "name": "Nightshade Female Nose 1",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\鼻型\\鼻型1鼻头普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\4鼻型1鼻头普通.tga",
+      "shape_part_id": 3,
+      "gender_id": 1
+    },
+    {
+      "id": 1566,
+      "name": "Nightshade Female Nose 2",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\鼻型\\鼻型1鼻头普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\4鼻型1鼻头普通.tga",
+      "shape_part_id": 3,
+      "gender_id": 1
+    },
+    {
+      "id": 1567,
+      "name": "Nightshade Female Nose 3",
+      "file_shape": "facedata\\法师女\\个性化\\五官形状库\\鼻型\\鼻型1鼻头普通.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\4鼻型1鼻头普通.tga",
+      "shape_part_id": 3,
+      "gender_id": 1
+    },
+    {
+      "id": 1568,
+      "name": "Basic Nose Bridge",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\鼻型\\基本型鼻梁.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族基本型鼻梁.tga",
+      "shape_part_id": 4,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1569,
+      "name": "Short Nose Bridge",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\鼻型\\矮形鼻梁.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族矮形鼻梁.tga",
+      "shape_part_id": 4,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1570,
+      "name": "Long Nose Bridge",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\鼻型\\高形鼻梁.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族高形鼻梁.tga",
+      "shape_part_id": 4,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1571,
+      "name": "Basic Nose Tip",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\鼻型\\基本型鼻头.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女基本型鼻头.tga",
+      "shape_part_id": 3,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1572,
+      "name": "Cute Nose Tip",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\鼻型\\可爱型鼻头.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女可爱型鼻头.tga",
+      "shape_part_id": 3,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1573,
+      "name": "Tiny Nose Tip",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\鼻型\\小巧型鼻头.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女小巧型鼻头.tga",
+      "shape_part_id": 3,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1574,
+      "name": "Basic Ears",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\耳型\\基本耳型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\基本耳型.tga",
+      "shape_part_id": 8,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1575,
+      "name": "Refined Ears",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\耳型\\富贵耳型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\富贵耳型.tga",
+      "shape_part_id": 8,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1576,
+      "name": "Fairylike Ears",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\耳型\\精灵耳型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\精灵耳型.tga",
+      "shape_part_id": 8,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1577,
+      "name": "Basic Face",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\脸型\\基础脸.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\基础脸型.tga",
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1578,
+      "name": "Rectangular Face",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\脸型\\国字脸.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\国字脸型.tga",
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1579,
+      "name": "Oval Face",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\脸型\\鹅蛋脸.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\鹅蛋脸型.tga",
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1580,
+      "name": "Round Face",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\脸型\\圆形脸.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\圆形脸型.tga",
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1581,
+      "name": "Narrow Face",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\脸型\\锥子脸.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\锥子脸型.tga",
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1582,
+      "name": "Basic Eyebrows",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\眉型\\基本眉型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女基本眉型.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1583,
+      "name": "Bold Eyebrows",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\眉型\\英气眉型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女英气眉型.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1584,
+      "name": "Crescent Eyebrows",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\眉型\\新月眉型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女新月眉型.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1585,
+      "name": "Refined Eyebrows",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\眉型\\峨眉眉型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女峨眉眉型.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1586,
+      "name": "Slim Eyebrows",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\眉型\\细叶眉型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女细叶眉型.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1587,
+      "name": "Tapered Eyebrows",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\眉型\\柳叶眉型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女柳叶眉型.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1588,
+      "name": "Worried Eyebrows",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\眉型\\忧郁眉型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女忧郁眉型.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1589,
+      "name": "Basic Eyes",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\眼型\\基础眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女基础眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1590,
+      "name": "Crescent Eyes",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\眼型\\新月眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女新月眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1591,
+      "name": "Slender Eyes",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\眼型\\细眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女细眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 15360,
+      "gender_id": 1,
+      "user_data": 2
+    },
+    {
+      "id": 1592,
+      "name": "Droopy Eyes",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\眼型\\耷拉眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女耷拉眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 15360,
+      "gender_id": 1,
+      "user_data": 2
+    },
+    {
+      "id": 1593,
+      "name": "\"Phoenix\" Eyes",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\眼型\\丹凤眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女丹凤眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 15360,
+      "gender_id": 1,
+      "user_data": 2
+    },
+    {
+      "id": 1594,
+      "name": "Square Eyes",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\眼型\\方眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女方眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 15360,
+      "gender_id": 1,
+      "user_data": 2
+    },
+    {
+      "id": 1595,
+      "name": "\"Fox\" Eyes",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\眼型\\狐狸眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女狐狸眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 15360,
+      "gender_id": 1,
+      "user_data": 1
+    },
+    {
+      "id": 1596,
+      "name": "Round Eyes",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\眼型\\圆眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女圆眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1597,
+      "name": "Basic Cheek Furrow",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\嘴型\\基础唇沟.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女基础唇沟.tga",
+      "shape_part_id": 6,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1598,
+      "name": "Deep Cheek Furrow",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\嘴型\\波浪唇沟.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女波浪唇沟.tga",
+      "shape_part_id": 6,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1599,
+      "name": "Smooth Cheek Furrow",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\嘴型\\平滑唇沟.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女平滑唇沟.tga",
+      "shape_part_id": 6,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1600,
+      "name": "Basic Upper Lip",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\嘴型\\基础上唇线.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女基础上唇线.tga",
+      "shape_part_id": 5,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1601,
+      "name": "Wavy Upper Lip",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\嘴型\\翘皮上唇线.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女纤细上唇线.tga",
+      "shape_part_id": 5,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1602,
+      "name": "Full Upper Lip",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\嘴型\\圆润上唇线.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女圆润上唇线.tga",
+      "shape_part_id": 5,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1603,
+      "name": "Basic Lower Lip",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\嘴型\\基础下唇线.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女基础下唇线.tga",
+      "shape_part_id": 7,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1604,
+      "name": "Full Lower Lip",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\嘴型\\圆润下唇线.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女圆润下唇线.tga",
+      "shape_part_id": 7,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1605,
+      "name": "Fine Lower Lip",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\嘴型\\纤细下唇线.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女纤细下唇线.tga",
+      "shape_part_id": 7,
+      "character_combo_id": 15360,
+      "gender_id": 1
+    },
+    {
+      "id": 1606,
+      "name": "Basic Nose Bridge",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\鼻型\\基本型鼻梁.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族基本型鼻梁.tga",
+      "shape_part_id": 4,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1607,
+      "name": "Short Nose Bridge",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\鼻型\\矮形鼻梁.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族矮形鼻梁.tga",
+      "shape_part_id": 4,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1608,
+      "name": "Long Nose Bridge",
+      "file_shape": "facedata\\胧族女\\个性化\\五官形状库\\鼻型\\高形鼻梁.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族高形鼻梁.tga",
+      "shape_part_id": 4,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1609,
+      "name": "Basic Nose Tip",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\鼻型\\基本型鼻头.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女基本型鼻头.tga",
+      "shape_part_id": 3,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1610,
+      "name": "\"Garlic\" Nose",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\鼻型\\蒜头鼻头.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男蒜头鼻头.tga",
+      "shape_part_id": 3,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1611,
+      "name": "Hooked Nose",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\鼻型\\鹰勾鼻头.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男鹰钩鼻头.tga",
+      "shape_part_id": 3,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1612,
+      "name": "Basic Ears",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\耳型\\基本耳型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\基本耳型.tga",
+      "shape_part_id": 8,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1613,
+      "name": "Refined Ears",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\耳型\\富贵耳型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\富贵耳型.tga",
+      "shape_part_id": 8,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1614,
+      "name": "Fairylike Ears",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\耳型\\精灵耳型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\精灵耳型.tga",
+      "shape_part_id": 8,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1615,
+      "name": "Basic Face",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\脸型\\基础脸.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\基础脸型.tga",
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1616,
+      "name": "Rectangular Face",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\脸型\\国字脸.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\国字脸型.tga",
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1617,
+      "name": "Oval Face",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\脸型\\鹅蛋脸.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\鹅蛋脸型.tga",
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1618,
+      "name": "Round Face",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\脸型\\圆形脸.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\圆形脸型.tga",
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1619,
+      "name": "Narrow Face",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\脸型\\锥子脸.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\锥子脸型.tga",
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1620,
+      "name": "Basic Eyebrows",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\眉型\\基本眉型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男基本眉型.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1621,
+      "name": "Bold Eyebrows",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\眉型\\英气眉型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男英气眉型.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1622,
+      "name": "Crescent Eyebrows",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\眉型\\新月眉型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男新月眉型.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1623,
+      "name": "Flat Eyebrows",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\眉型\\一字眉型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男一字眉型.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1624,
+      "name": "Curved Eyebrows",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\眉型\\小刀眉型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男小刀眉型.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1625,
+      "name": "Tapered Eyebrows",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\眉型\\柳叶眉型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男柳叶眉型.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1626,
+      "name": "Worried Eyebrows",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\眉型\\忧郁眉型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男忧郁眉型.tga",
+      "shape_part_id": 2,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1627,
+      "name": "Basic Eyes",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\眼型\\基础眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男基础眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1628,
+      "name": "Crescent Eyes",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\眼型\\新月眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男新月眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1629,
+      "name": "Tapered Eyes",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\眼型\\窄尾眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男窄尾眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 31744,
+      "user_data": 2
+    },
+    {
+      "id": 1630,
+      "name": "Droopy Eyes",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\眼型\\耷拉眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男耷拉眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 31744,
+      "user_data": 2
+    },
+    {
+      "id": 1631,
+      "name": "\"Phoenix\" Eyes",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\眼型\\丹凤眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男丹凤眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 31744,
+      "user_data": 2
+    },
+    {
+      "id": 1632,
+      "name": "Large Eyes",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\眼型\\宽尾眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男宽尾眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 31744,
+      "user_data": 2
+    },
+    {
+      "id": 1633,
+      "name": "\"Fox\" Eyes",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\眼型\\狐狸眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男狐狸眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 31744,
+      "user_data": 1
+    },
+    {
+      "id": 1634,
+      "name": "Round Eyes",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\眼型\\圆眼型.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男圆眼型.tga",
+      "shape_part_id": 1,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1635,
+      "name": "Basic Cheek Furrow",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\嘴型\\基础唇沟.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男基础唇沟.tga",
+      "shape_part_id": 6,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1636,
+      "name": "Deep Cheek Furrow",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\嘴型\\波浪唇沟.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男波浪唇沟.tga",
+      "shape_part_id": 6,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1637,
+      "name": "Smooth Cheek Furrow",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\嘴型\\平滑唇沟.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男平滑唇沟.tga",
+      "shape_part_id": 6,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1638,
+      "name": "Basic Upper Lip",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\嘴型\\基础上唇线.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男基础上唇线.tga",
+      "shape_part_id": 5,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1639,
+      "name": "Thin Upper Lip",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\嘴型\\薄上唇线.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男薄上唇线.tga",
+      "shape_part_id": 5,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1640,
+      "name": "Thick Upper Lip",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\嘴型\\厚上唇线.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男厚上唇线.tga",
+      "shape_part_id": 5,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1641,
+      "name": "Basic Lower Lip",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\嘴型\\基础下唇线.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男基础下唇线.tga",
+      "shape_part_id": 7,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1642,
+      "name": "Thick Lower Lip",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\嘴型\\厚下唇线.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男厚下唇线.tga",
+      "shape_part_id": 7,
+      "character_combo_id": 31744
+    },
+    {
+      "id": 1643,
+      "name": "Thin Lower Lip",
+      "file_shape": "facedata\\胧族男\\个性化\\五官形状库\\嘴型\\薄下唇线.eFace",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男薄下唇线.tga",
+      "shape_part_id": 7,
+      "character_combo_id": 31744
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "list_index": 373,
+  "list_name": "NEW_HAND_EVENT_CHALLENGE",
+  "list_type": 373,
+  "item_count": 43,
+  "item_size": 728,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "condition",
+    "unk2",
+    "file_icon",
+    "reward_count",
+    "reward_id",
+    "task_id_space",
+    "task_id"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "wstring:512",
+    "int",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 7029,
+      "name": "Test Challenge Event",
+      "condition": "This is a test UI for taking quest",
+      "unk2": 701,
+      "file_icon": "version02\\系统\\故事簿及引导\\引导图\\宝箱.tga",
+      "reward_count": 5000,
+      "reward_id": 11208,
+      "task_id": 22222
+    },
+    {
+      "id": 7069,
+      "name": "Visit the Celestial Maiden",
+      "condition": "Complete the quest \"The Maiden's Summon\"",
+      "unk2": 101,
+      "reward_count": 1,
+      "reward_id": 15689,
+      "task_id": 43924
+    },
+    {
+      "id": 7070,
+      "name": "Spirit. Culti.: Spiritual Adept",
+      "condition": "Reaching Spiritual Adept",
+      "unk2": 102,
+      "reward_count": 1,
+      "reward_id": 15690,
+      "task_id": 43925
+    },
+    {
+      "id": 7071,
+      "name": "Spir. Cult.: Aware of Principle",
+      "condition": "Reaching Aware of Principle",
+      "unk2": 103,
+      "reward_count": 100,
+      "reward_id": 1800,
+      "task_id": 43926
+    },
+    {
+      "id": 7072,
+      "name": "Reaching LV20",
+      "condition": "Character Reaching LV20",
+      "unk2": 104,
+      "reward_count": 100,
+      "reward_id": 1808,
+      "task_id": 43927
+    },
+    {
+      "id": 7073,
+      "name": "First Time in Archosaur",
+      "condition": "Enter the Archosaur City",
+      "unk2": 105,
+      "reward_count": 20,
+      "reward_id": 33916,
+      "task_id": 43928
+    },
+    {
+      "id": 7074,
+      "name": "LV20 Common Treasure",
+      "unk2": 1,
+      "reward_count": 1,
+      "reward_id": 66173,
+      "task_id": 43954
+    },
+    {
+      "id": 7075,
+      "name": "LV20 Hero Treasure",
+      "unk2": 11,
+      "reward_count": 1,
+      "reward_id": 66857,
+      "task_id": 43960
+    },
+    {
+      "id": 7076,
+      "name": "Find Yansheng",
+      "condition": "Complete the Anecdote \"Yansheng's Missing\"",
+      "unk2": 201,
+      "reward_count": 5,
+      "reward_id": 65698,
+      "task_id": 43931
+    },
+    {
+      "id": 7077,
+      "name": "Help Ladywraith",
+      "condition": "Complete the Anecdote \"Ladywraith\"",
+      "unk2": 202,
+      "reward_count": 10,
+      "reward_id": 36309,
+      "task_id": 43929
+    },
+    {
+      "id": 7078,
+      "name": "First Time in Phoenix Valley",
+      "condition": "Enter the Phoenix Valley",
+      "unk2": 203,
+      "reward_count": 5,
+      "reward_id": 65697,
+      "task_id": 43930
+    },
+    {
+      "id": 7079,
+      "name": "Coming of Age",
+      "condition": "Complete the Anecdote \"Anecdote\"",
+      "unk2": 204,
+      "reward_count": 1,
+      "reward_id": 36680,
+      "task_id": 43932
+    },
+    {
+      "id": 7080,
+      "name": "Spi. Cult.: Aware of Transcend.",
+      "condition": "Reaching Aware of Transcend.",
+      "unk2": 205,
+      "reward_count": 100,
+      "reward_id": 38142,
+      "task_id": 43933
+    },
+    {
+      "id": 7081,
+      "name": "LV60 Common Treasure",
+      "unk2": 2,
+      "reward_count": 500,
+      "reward_id": 38142,
+      "task_id": 43955
+    },
+    {
+      "id": 7082,
+      "name": "LV60 Hero Treasure",
+      "unk2": 21,
+      "reward_count": 1000,
+      "reward_id": 38142,
+      "task_id": 43961
+    },
+    {
+      "id": 7083,
+      "name": "First Time in Homestead",
+      "condition": "Enable and enter the Homestead",
+      "unk2": 301,
+      "reward_count": 1,
+      "reward_id": 41000,
+      "task_id": 43934
+    },
+    {
+      "id": 7084,
+      "name": "Truth in Dreamweaver Port",
+      "condition": "Complete the Anecdote \"Dreamweaver Port Horror\"",
+      "unk2": 302,
+      "reward_count": 1,
+      "reward_id": 40088,
+      "task_id": 43935
+    },
+    {
+      "id": 7085,
+      "name": "Spir. Culti.: Aware of Vacuity",
+      "condition": "Reaching Aware of Vacuity",
+      "unk2": 303,
+      "reward_count": 10,
+      "reward_id": 26684,
+      "task_id": 43936
+    },
+    {
+      "id": 7086,
+      "name": "Rebirth of the Sword",
+      "condition": "Complete the Anecdote \"Kunwu Sword\"",
+      "unk2": 304,
+      "reward_count": 20,
+      "reward_id": 51252,
+      "task_id": 43937
+    },
+    {
+      "id": 7087,
+      "name": "Home Construction",
+      "condition": "Reaching Homestead LV2",
+      "unk2": 305,
+      "reward_count": 5,
+      "reward_id": 50458,
+      "task_id": 43938
+    },
+    {
+      "id": 7088,
+      "name": "LV80 Common Treasure",
+      "unk2": 3,
+      "reward_count": 1,
+      "reward_id": 69157,
+      "task_id": 43956
+    },
+    {
+      "id": 7089,
+      "name": "LV80 Hero Treasure",
+      "unk2": 31,
+      "reward_count": 800,
+      "reward_id": 56095,
+      "task_id": 43962
+    },
+    {
+      "id": 7090,
+      "name": "Challenge Heavenfall Temple",
+      "condition": "Use Illusion Stone to enter Heavenfall Temple",
+      "unk2": 401,
+      "reward_count": 100,
+      "reward_id": 38476,
+      "task_id": 43939
+    },
+    {
+      "id": 7091,
+      "name": "Exploring Momaganon",
+      "condition": "Complete Anecdote \"Demon Realm\"",
+      "unk2": 402,
+      "reward_count": 100,
+      "reward_id": 38475,
+      "task_id": 43940
+    },
+    {
+      "id": 7092,
+      "name": "Exploring Lothranis",
+      "condition": "Complete Anecdote \"Celestial Realm\"",
+      "unk2": 403,
+      "reward_count": 10,
+      "reward_id": 61190,
+      "task_id": 43941
+    },
+    {
+      "id": 7093,
+      "name": "Reaching LV100",
+      "condition": "Character Reaching LV100",
+      "unk2": 404,
+      "reward_count": 10,
+      "reward_id": 61191,
+      "task_id": 43942
+    },
+    {
+      "id": 7094,
+      "name": "Reawakening Completed",
+      "condition": "Complete Reawakening.",
+      "unk2": 405,
+      "reward_count": 5,
+      "reward_id": 27729,
+      "task_id": 43943
+    },
+    {
+      "id": 7095,
+      "name": "LV100 Common Treasure",
+      "unk2": 4,
+      "reward_count": 10,
+      "reward_id": 50245,
+      "task_id": 43957
+    },
+    {
+      "id": 7096,
+      "name": "LV100 Hero Treasure",
+      "unk2": 41,
+      "reward_count": 1,
+      "reward_id": 69161,
+      "task_id": 43963
+    },
+    {
+      "id": 7097,
+      "name": "Star Chart Acquired",
+      "condition": "Complete the quest \"Dark Emperor's Fate Star Chart\"",
+      "unk2": 501,
+      "reward_count": 50,
+      "reward_id": 42172,
+      "task_id": 43944
+    },
+    {
+      "id": 7098,
+      "name": "Firs Time in Primal World",
+      "condition": "Entering Primal World",
+      "unk2": 502,
+      "reward_count": 10,
+      "reward_id": 47493,
+      "task_id": 43945
+    },
+    {
+      "id": 7099,
+      "name": "Boundary Activated",
+      "condition": "Reaching Arcane Sky I",
+      "unk2": 503,
+      "reward_count": 10,
+      "reward_id": 47377,
+      "task_id": 43946
+    },
+    {
+      "id": 7100,
+      "name": "Challenge Flowsilver Palace",
+      "condition": "Enter Flowsilver Palace",
+      "unk2": 504,
+      "reward_count": 1,
+      "reward_id": 36681,
+      "task_id": 43947
+    },
+    {
+      "id": 7101,
+      "name": "Tale of Heroes",
+      "condition": "Completing Tale of Heroes",
+      "unk2": 505,
+      "reward_count": 20,
+      "reward_id": 42227,
+      "task_id": 43948
+    },
+    {
+      "id": 7102,
+      "name": "R1 LV100 Common Treasure",
+      "unk2": 5,
+      "reward_count": 100,
+      "reward_id": 69159,
+      "task_id": 43958
+    },
+    {
+      "id": 7103,
+      "name": "R1 LV100 Hero Treasure",
+      "unk2": 51,
+      "reward_count": 200,
+      "reward_id": 69159,
+      "task_id": 43964
+    },
+    {
+      "id": 7104,
+      "name": "Challenge Uncharted Paradise",
+      "condition": "Enter the Uncharted Paradise",
+      "unk2": 601,
+      "reward_count": 20,
+      "reward_id": 54329,
+      "task_id": 43949
+    },
+    {
+      "id": 7105,
+      "name": "Challenge Icebound Underworld",
+      "condition": "Enter Icebound Underworld",
+      "unk2": 602,
+      "reward_count": 5,
+      "reward_id": 41069,
+      "task_id": 43950
+    },
+    {
+      "id": 7106,
+      "name": "Boundary: Astral Sky I",
+      "condition": "Reaching Astral Sky I",
+      "unk2": 603,
+      "reward_count": 10,
+      "reward_id": 59359,
+      "task_id": 43951
+    },
+    {
+      "id": 7107,
+      "name": "Soul Flux",
+      "condition": "Completing Soul Flux",
+      "unk2": 604,
+      "reward_count": 10,
+      "reward_id": 54330,
+      "task_id": 43952
+    },
+    {
+      "id": 7108,
+      "name": "Spi. Cul.: Celestial Sage/Demon",
+      "condition": "Reaching Celes. Sage/Celes. Demon",
+      "unk2": 605,
+      "reward_count": 2,
+      "reward_id": 54331,
+      "task_id": 43953
+    },
+    {
+      "id": 7109,
+      "name": "R2 LV100 Common Treasure",
+      "unk2": 6,
+      "reward_count": 100,
+      "reward_id": 47378,
+      "task_id": 43959
+    },
+    {
+      "id": 7110,
+      "name": "R2 LV100 Hero Treasure",
+      "unk2": 61,
+      "reward_count": 150,
+      "reward_id": 47378,
+      "task_id": 43965
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "list_index": 364,
+  "list_name": "KID_DEBRIS_ESSENCE",
+  "list_type": 364,
+  "item_count": 30,
+  "item_size": 352,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_icon",
+    "file_matter",
+    "price",
+    "shop_price",
+    "type",
+    "swallow_exp",
+    "pile_num_max",
+    "proc_type",
+    "has_guid"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 66822,
+      "name": "Test General Child Fragment",
+      "file_icon": "Surfaces\\图标\\物品\\白雾之石.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "price": 1,
+      "shop_price": 1,
+      "type": 63,
+      "swallow_exp": 10,
+      "pile_num_max": 9999,
+      "proc_type": 1
+    },
+    {
+      "id": 66896,
+      "name": "Archer Child Fragment",
+      "file_icon": "Surfaces\\图标\\物品\\火红之石.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 4,
+      "swallow_exp": 10,
+      "pile_num_max": 9999,
+      "proc_type": 1
+    },
+    {
+      "id": 67571,
+      "name": "Zen: Jinten Extract ",
+      "file_icon": "坦克碎片01.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 1,
+      "swallow_exp": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67572,
+      "name": "Dragon: Jinten Extract",
+      "file_icon": "坦克碎片02.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 1,
+      "swallow_exp": 10,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67573,
+      "name": "Sacred: Jinten Extract",
+      "file_icon": "坦克碎片03.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 1,
+      "swallow_exp": 100,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67574,
+      "name": "Divine: Jinten Extract",
+      "file_icon": "坦克碎片04.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 1,
+      "swallow_exp": 1000,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67575,
+      "name": "Zen: Jemin Extract",
+      "file_icon": "战士碎片01.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 2,
+      "swallow_exp": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67576,
+      "name": "Dragon: Jemin Extract",
+      "file_icon": "战士碎片02.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 2,
+      "swallow_exp": 10,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67577,
+      "name": "Sacred: Jemin Extract",
+      "file_icon": "战士碎片03.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 2,
+      "swallow_exp": 100,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67578,
+      "name": "Divine: Jemin Extract",
+      "file_icon": "战士碎片04.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 2,
+      "swallow_exp": 1000,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67579,
+      "name": "Zen: Nanxin Extract",
+      "file_icon": "刺客碎片01.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 8,
+      "swallow_exp": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67580,
+      "name": "Dragon: Nanxin Extract",
+      "file_icon": "刺客碎片02.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 8,
+      "swallow_exp": 10,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67581,
+      "name": "Sacred: Nanxin Extract",
+      "file_icon": "刺客碎片03.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 8,
+      "swallow_exp": 100,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67582,
+      "name": "Divine: Nanxin Extract",
+      "file_icon": "刺客碎片04.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 8,
+      "swallow_exp": 1000,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67583,
+      "name": "Zen: Linsan Extract",
+      "file_icon": "射手碎片01.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 4,
+      "swallow_exp": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67584,
+      "name": "Dragon: Linsan Extract",
+      "file_icon": "射手碎片02.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 4,
+      "swallow_exp": 10,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67585,
+      "name": "Sacred: Linsan Extract",
+      "file_icon": "射手碎片03.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 4,
+      "swallow_exp": 100,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67586,
+      "name": "Divine: Linsan Extract",
+      "file_icon": "射手碎片04.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 4,
+      "swallow_exp": 1000,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67587,
+      "name": "Zen: Bansia Extract",
+      "file_icon": "法师碎片01.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 16,
+      "swallow_exp": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67588,
+      "name": "Dragon: Bansia Extract",
+      "file_icon": "法师碎片02.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 16,
+      "swallow_exp": 10,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67589,
+      "name": "Sacred: Bansia Extract",
+      "file_icon": "法师碎片03.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 16,
+      "swallow_exp": 100,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67590,
+      "name": "Divine: Bansia Extract",
+      "file_icon": "法师碎片04.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 16,
+      "swallow_exp": 1000,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67591,
+      "name": "Zen: Bychi Extract",
+      "file_icon": "辅助碎片01.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 32,
+      "swallow_exp": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67592,
+      "name": "Dragon: Bychi Extract",
+      "file_icon": "辅助碎片02.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 32,
+      "swallow_exp": 10,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67593,
+      "name": "Sacred: Bychi Extract",
+      "file_icon": "辅助碎片03.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 32,
+      "swallow_exp": 100,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67594,
+      "name": "Divine: Bychi Extract",
+      "file_icon": "辅助碎片04.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 32,
+      "swallow_exp": 1000,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 67595,
+      "name": "Zen: Chaos Essence",
+      "file_icon": "通用碎片01.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 63,
+      "swallow_exp": 1,
+      "pile_num_max": 9999,
+      "proc_type": 1
+    },
+    {
+      "id": 67596,
+      "name": "Dragon: Chaos Essence",
+      "file_icon": "通用碎片02.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 63,
+      "swallow_exp": 10,
+      "pile_num_max": 9999,
+      "proc_type": 1
+    },
+    {
+      "id": 67597,
+      "name": "Sacred: Chaos Essence",
+      "file_icon": "通用碎片03.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 63,
+      "swallow_exp": 100,
+      "pile_num_max": 9999,
+      "proc_type": 1
+    },
+    {
+      "id": 67598,
+      "name": "Divine: Chaos Essence",
+      "file_icon": "通用碎片04.dds",
+      "file_matter": "Models\\Matters\\物品\\宝石掉落\\宝石掉落.ecm",
+      "type": 63,
+      "swallow_exp": 1000,
+      "pile_num_max": 9999,
+      "proc_type": 1
+    }
+  ]
+}

@@ -1,0 +1,4606 @@
+{
+  "list_index": 64,
+  "list_name": "FACE_HAIR_ESSENCE",
+  "list_type": 64,
+  "item_count": 621,
+  "item_size": 600,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_hair_skin",
+    "file_hair_model",
+    "file_hair_high_poly_model",
+    "file_icon",
+    "character_combo_id",
+    "gender_id",
+    "visualize_id",
+    "facepill_only",
+    "fashion_head_only"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 185,
+      "name": "Haircut 01",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发01.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型01.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 187,
+      "name": "Haircut 02",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发02.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型02.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 188,
+      "name": "Haircut 03",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发03.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型03.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 189,
+      "name": "Haircut 04",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发04.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型04.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 190,
+      "name": "Haircut 05",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发05.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型05.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 191,
+      "name": "Haircut 06",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发06.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型06.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 192,
+      "name": "Haircut 01",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发01.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型01.tga"
+    },
+    {
+      "id": 193,
+      "name": "Haircut 02",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发02.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型02.tga"
+    },
+    {
+      "id": 194,
+      "name": "Haircut 03",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发03.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型03.tga"
+    },
+    {
+      "id": 195,
+      "name": "Haircut 04",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发04.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型04.tga"
+    },
+    {
+      "id": 196,
+      "name": "Haircut 05",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发05.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型05.tga"
+    },
+    {
+      "id": 197,
+      "name": "Haircut 06",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发06.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型06.tga"
+    },
+    {
+      "id": 264,
+      "name": "Haircut 07",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发07.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型07.tga"
+    },
+    {
+      "id": 265,
+      "name": "Haircut 08",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发08.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型08.tga"
+    },
+    {
+      "id": 266,
+      "name": "Haircut 09",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发09.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型09.tga"
+    },
+    {
+      "id": 267,
+      "name": "Haircut 10",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发10.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型10.tga"
+    },
+    {
+      "id": 268,
+      "name": "Haircut 11",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发11.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型11.tga"
+    },
+    {
+      "id": 269,
+      "name": "Haircut 12",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发12.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型12.tga"
+    },
+    {
+      "id": 270,
+      "name": "Haircut 13",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发13.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型13.tga"
+    },
+    {
+      "id": 271,
+      "name": "Haircut 07",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发07.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型07.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 272,
+      "name": "Haircut 08",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发08.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型08.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 273,
+      "name": "Haircut 09",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发09.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型09.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 274,
+      "name": "Haircut 10",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发10.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型10.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 275,
+      "name": "Haircut 11",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发11.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型11.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 276,
+      "name": "Haircut 12",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发12.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型12.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 277,
+      "name": "Haircut 13",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发13.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型13.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 278,
+      "name": "Haircut 14",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发14.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型14.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 279,
+      "name": "Haircut 15",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发15.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型15.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 280,
+      "name": "Haircut 16",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发16.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型16.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 281,
+      "name": "Haircut 17",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发17.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型17.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 282,
+      "name": "Haircut 18",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发18.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型18.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 283,
+      "name": "Haircut 19",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发19.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型19.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 284,
+      "name": "Haircut 20",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发20.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型20.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 299,
+      "name": "Haircut 21",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发21.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型21.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 300,
+      "name": "Haircut 22",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发22.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型22.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 301,
+      "name": "Haircut 23",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发23.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型23.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 302,
+      "name": "Haircut 24",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发24.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型24.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 303,
+      "name": "Haircut 25",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发25.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型25.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 304,
+      "name": "Haircut 26",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发26.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型26.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 369,
+      "name": "Haircut 27",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发27.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型27.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 370,
+      "name": "Haircut 28",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发28.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型28.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 371,
+      "name": "Haircut 29",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发29.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型29.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 372,
+      "name": "Haircut 30",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发30.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型30.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 373,
+      "name": "Haircut 31",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发31.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型31.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 374,
+      "name": "Haircut 32",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发32.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型32.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 375,
+      "name": "Haircut 33",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发33.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型33.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 376,
+      "name": "Haircut 34",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发34.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型34.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 377,
+      "name": "Haircut 35",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发35.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型35.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 378,
+      "name": "Haircut 36",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发36.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型36.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 408,
+      "name": "Haircut 14",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发14.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型14.tga"
+    },
+    {
+      "id": 409,
+      "name": "Haircut 15",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发15.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型15.tga"
+    },
+    {
+      "id": 410,
+      "name": "Haircut 16",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发16.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型16.tga"
+    },
+    {
+      "id": 411,
+      "name": "Haircut 17",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发17.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型17.tga"
+    },
+    {
+      "id": 412,
+      "name": "Haircut 18",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发18.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型18.tga"
+    },
+    {
+      "id": 413,
+      "name": "Haircut 19",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发19.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型19.tga"
+    },
+    {
+      "id": 414,
+      "name": "Haircut 20",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发20.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型20.tga"
+    },
+    {
+      "id": 415,
+      "name": "Haircut 37",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发37.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型37.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 416,
+      "name": "Haircut 38",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发38.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型38.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 417,
+      "name": "Haircut 39",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发39.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型39.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 418,
+      "name": "Haircut 40",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发40.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型40.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 497,
+      "name": "Haircut 41",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发41.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型41.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 498,
+      "name": "Haircut 42",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发42.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型42.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 499,
+      "name": "Haircut 43",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发43.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型43.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 500,
+      "name": "Haircut 44",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发44.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型44.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 501,
+      "name": "Haircut 45",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发45.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型45.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 502,
+      "name": "Haircut 46",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发46.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型46.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 503,
+      "name": "Haircut 47",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发47.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型47.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 504,
+      "name": "Haircut 48",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发48.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型48.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 505,
+      "name": "Haircut 49",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发49.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型49.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 506,
+      "name": "Haircut 50",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发50.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型50.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 507,
+      "name": "Haircut 51",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发51.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型51.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 508,
+      "name": "Haircut 52",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发52.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型52.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 509,
+      "name": "Haircut 53",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发53.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型53.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 510,
+      "name": "Haircut 54",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发54.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型54.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 511,
+      "name": "Haircut 55",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发55.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型55.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 527,
+      "name": "Haircut 21",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发21.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型21.tga"
+    },
+    {
+      "id": 528,
+      "name": "Haircut 22",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发22.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型22.tga"
+    },
+    {
+      "id": 529,
+      "name": "Haircut 23",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发23.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型23.tga"
+    },
+    {
+      "id": 530,
+      "name": "Haircut 24",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发24.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型24.tga"
+    },
+    {
+      "id": 531,
+      "name": "Haircut 25",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发25.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型25.tga"
+    },
+    {
+      "id": 532,
+      "name": "Haircut 26",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发26.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型26.tga"
+    },
+    {
+      "id": 533,
+      "name": "Haircut 27",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发27.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型27.tga"
+    },
+    {
+      "id": 534,
+      "name": "Haircut 28",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发28.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型28.tga"
+    },
+    {
+      "id": 535,
+      "name": "Haircut 29",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发29.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型29.tga"
+    },
+    {
+      "id": 536,
+      "name": "Haircut 30",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发30.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型30.tga"
+    },
+    {
+      "id": 537,
+      "name": "Haircut 21",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发31.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型31.tga"
+    },
+    {
+      "id": 538,
+      "name": "Haircut 32",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发32.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型32.tga"
+    },
+    {
+      "id": 539,
+      "name": "Haircut 33",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发33.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型33.tga"
+    },
+    {
+      "id": 540,
+      "name": "Haircut 34",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发34.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型34.tga"
+    },
+    {
+      "id": 541,
+      "name": "Haircut 35",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发35.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型35.tga"
+    },
+    {
+      "id": 542,
+      "name": "Haircut 36",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发36.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型36.tga"
+    },
+    {
+      "id": 543,
+      "name": "Haircut 37",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发37.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型37.tga"
+    },
+    {
+      "id": 544,
+      "name": "Haircut 38",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发38.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型38.tga"
+    },
+    {
+      "id": 545,
+      "name": "Haircut 39",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发39.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型39.tga"
+    },
+    {
+      "id": 546,
+      "name": "Haircut 40",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发40.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型40.tga"
+    },
+    {
+      "id": 547,
+      "name": "Haircut 41",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发41.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型41.tga"
+    },
+    {
+      "id": 548,
+      "name": "Haircut 42",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发42.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型42.tga"
+    },
+    {
+      "id": 549,
+      "name": "Haircut 43",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发43.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型43.tga"
+    },
+    {
+      "id": 550,
+      "name": "Haircut 44",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发44.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型44.tga"
+    },
+    {
+      "id": 551,
+      "name": "Haircut 45",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发45.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型45.tga"
+    },
+    {
+      "id": 552,
+      "name": "Male hair 46",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发46.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型46.tga"
+    },
+    {
+      "id": 553,
+      "name": "Male hair 47",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发47.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型47.tga"
+    },
+    {
+      "id": 554,
+      "name": "Male hair 48",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发48.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型48.tga"
+    },
+    {
+      "id": 555,
+      "name": "Male hair 49",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发49.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型49.tga"
+    },
+    {
+      "id": 556,
+      "name": "Male hair 50",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发50.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型50.tga"
+    },
+    {
+      "id": 597,
+      "name": "Male hair 51",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发51.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型51.tga"
+    },
+    {
+      "id": 598,
+      "name": "Male hair 52",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发52.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型52.tga"
+    },
+    {
+      "id": 599,
+      "name": "Female hair 56",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发56.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型56.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 601,
+      "name": "Male hair 53",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发53.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型53.tga"
+    },
+    {
+      "id": 656,
+      "name": "Male hair 54",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发54.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型54.tga"
+    },
+    {
+      "id": 657,
+      "name": "Female hair 57",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发57.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型57.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 658,
+      "name": "Female hair 58",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发58.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型58.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 659,
+      "name": "Female hair 59",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发59.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型59.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 660,
+      "name": "Female hair 60",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发60.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型60.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 661,
+      "name": "Female hair 61",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发61.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型61.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 662,
+      "name": "Female hair 62",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发62.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型62.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 663,
+      "name": "Female hair 63",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发63.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型63.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 664,
+      "name": "Female hair 64",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发64.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型64.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 665,
+      "name": "Female hair 65",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发65.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型65.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 666,
+      "name": "Female hair 66",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\法师女头发66.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型66.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 667,
+      "name": "Male hair 55",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发55.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型55.tga"
+    },
+    {
+      "id": 668,
+      "name": "Male hair 56",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发56.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型56.tga"
+    },
+    {
+      "id": 669,
+      "name": "Male hair 57",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发57.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型57.tga"
+    },
+    {
+      "id": 670,
+      "name": "Male hair 58",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发58.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型58.tga"
+    },
+    {
+      "id": 671,
+      "name": "Male hair 59",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发59.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型59.tga"
+    },
+    {
+      "id": 672,
+      "name": "Male hair 60",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发60.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型60.tga"
+    },
+    {
+      "id": 673,
+      "name": "Male hair 61",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发61.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型61.tga"
+    },
+    {
+      "id": 674,
+      "name": "Male hair 62",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发62.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型62.tga"
+    },
+    {
+      "id": 675,
+      "name": "Male hair 63",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发63.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型63.tga"
+    },
+    {
+      "id": 686,
+      "name": "Male hair 64",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\武侠男头发64.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型64.tga"
+    },
+    {
+      "id": 687,
+      "name": "Male pumpkin head",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\男南瓜头.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\南瓜头.tga",
+      "character_combo_id": 195,
+      "facepill_only": 1
+    },
+    {
+      "id": 688,
+      "name": "Female pumpkin head",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\女南瓜头.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\南瓜头.tga",
+      "character_combo_id": 203,
+      "gender_id": 1,
+      "facepill_only": 1
+    },
+    {
+      "id": 771,
+      "name": "Female pig head",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\女猪头.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\猪头.tga",
+      "character_combo_id": 203,
+      "gender_id": 1,
+      "facepill_only": 1
+    },
+    {
+      "id": 772,
+      "name": "Female moppet head",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\女娃娃头.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\娃娃头.tga",
+      "character_combo_id": 203,
+      "gender_id": 1,
+      "facepill_only": 1
+    },
+    {
+      "id": 773,
+      "name": "Female monkey head",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\女猴头.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\猴头.tga",
+      "character_combo_id": 203,
+      "gender_id": 1,
+      "facepill_only": 1
+    },
+    {
+      "id": 774,
+      "name": "Male monkey head",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\男猴头.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\猴头.tga",
+      "character_combo_id": 195,
+      "facepill_only": 1
+    },
+    {
+      "id": 775,
+      "name": "Male moppet head",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\男娃娃头.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\娃娃头.tga",
+      "character_combo_id": 195,
+      "facepill_only": 1
+    },
+    {
+      "id": 776,
+      "name": "Male pig head",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\男猪头.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\猪头.tga",
+      "character_combo_id": 195,
+      "facepill_only": 1
+    },
+    {
+      "id": 795,
+      "name": "Santa Head-Male",
+      "file_hair_skin": "facedata\\武侠男\\头发模型库\\男圣诞老人头.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\猴头.tga",
+      "character_combo_id": 195,
+      "facepill_only": 1
+    },
+    {
+      "id": 796,
+      "name": "Santa Head-Female",
+      "file_hair_skin": "facedata\\法师女\\头发模型库\\女圣诞老人头.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\猴头.tga",
+      "character_combo_id": 203,
+      "gender_id": 1,
+      "facepill_only": 1
+    },
+    {
+      "id": 829,
+      "name": "Tideborn Male Hair 01",
+      "file_hair_skin": "facedata\\影族男\\头发模型库\\影族男头发01.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9男性影族头型01.tga",
+      "character_combo_id": 36
+    },
+    {
+      "id": 830,
+      "name": "Tideborn Male Hair 02",
+      "file_hair_skin": "facedata\\影族男\\头发模型库\\影族男头发02.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9男性影族头型02.tga",
+      "character_combo_id": 36
+    },
+    {
+      "id": 831,
+      "name": "Tideborn Male Hair 03",
+      "file_hair_skin": "facedata\\影族男\\头发模型库\\影族男头发03.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9男性影族头型03.tga",
+      "character_combo_id": 36
+    },
+    {
+      "id": 832,
+      "name": "Tideborn Male Hair 04",
+      "file_hair_skin": "facedata\\影族男\\头发模型库\\影族男头发04.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9男性影族头型04.tga",
+      "character_combo_id": 36
+    },
+    {
+      "id": 833,
+      "name": "Tideborn Male Hair 05",
+      "file_hair_skin": "facedata\\影族男\\头发模型库\\影族男头发05.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9男性影族头型05.tga",
+      "character_combo_id": 36
+    },
+    {
+      "id": 834,
+      "name": "Haircut 01",
+      "file_hair_skin": "facedata\\影族女\\头发模型库\\影族女头发01.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9女性影族头型01.tga",
+      "character_combo_id": 3275,
+      "gender_id": 1
+    },
+    {
+      "id": 835,
+      "name": "Tideborn Female Hair 01",
+      "file_hair_skin": "facedata\\影族女\\头发模型库\\影族女头发02.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9女性影族头型02.tga",
+      "character_combo_id": 36,
+      "gender_id": 1
+    },
+    {
+      "id": 836,
+      "name": "Tideborn Female Hair 02",
+      "file_hair_skin": "facedata\\影族女\\头发模型库\\影族女头发03.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9女性影族头型03.tga",
+      "character_combo_id": 36,
+      "gender_id": 1
+    },
+    {
+      "id": 837,
+      "name": "Tideborn Female Hair 03",
+      "file_hair_skin": "facedata\\影族女\\头发模型库\\影族女头发04.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9女性影族头型04.tga",
+      "character_combo_id": 36,
+      "gender_id": 1
+    },
+    {
+      "id": 838,
+      "name": "Tideborn Female Hair 04",
+      "file_hair_skin": "facedata\\影族女\\头发模型库\\影族女头发05.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9女性影族头型05.tga",
+      "character_combo_id": 36,
+      "gender_id": 1
+    },
+    {
+      "id": 876,
+      "name": "Hairdress·00",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\可爱时尚女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga"
+    },
+    {
+      "id": 877,
+      "name": "Tideborn Male Hair 06",
+      "file_hair_skin": "facedata\\影族男\\头发模型库\\影族男头发06.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9男性影族头型06.tga",
+      "character_combo_id": 36
+    },
+    {
+      "id": 878,
+      "name": "Tideborn Male Hair 07",
+      "file_hair_skin": "facedata\\影族男\\头发模型库\\影族男头发07.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9男性影族头型07.tga",
+      "character_combo_id": 36
+    },
+    {
+      "id": 879,
+      "name": "Haircut 01",
+      "file_hair_skin": "facedata\\影族男\\头发模型库\\影族男头发08.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9男性影族头型08.tga",
+      "character_combo_id": 16579
+    },
+    {
+      "id": 880,
+      "name": "Tideborn Male Hair 08",
+      "file_hair_skin": "facedata\\影族男\\头发模型库\\影族男头发09.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9男性影族头型09.tga",
+      "character_combo_id": 36
+    },
+    {
+      "id": 881,
+      "name": "Haircut 02",
+      "file_hair_skin": "facedata\\影族男\\头发模型库\\影族男头发10.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9男性影族头型10.tga",
+      "character_combo_id": 16579
+    },
+    {
+      "id": 882,
+      "name": "Haircut 02",
+      "file_hair_skin": "facedata\\影族女\\头发模型库\\影族女头发06.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9女性影族头型06.tga",
+      "character_combo_id": 203,
+      "gender_id": 1
+    },
+    {
+      "id": 883,
+      "name": "Tideborn Female Hair 05",
+      "file_hair_skin": "facedata\\影族女\\头发模型库\\影族女头发07.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9女性影族头型07.tga",
+      "character_combo_id": 36,
+      "gender_id": 1
+    },
+    {
+      "id": 884,
+      "name": "Tideborn Female Hair 06",
+      "file_hair_skin": "facedata\\影族女\\头发模型库\\影族女头发08.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9女性影族头型08.tga",
+      "character_combo_id": 36,
+      "gender_id": 1
+    },
+    {
+      "id": 885,
+      "name": "Tideborn Female Hair 07",
+      "file_hair_skin": "facedata\\影族女\\头发模型库\\影族女头发09.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9女性影族头型09.tga",
+      "character_combo_id": 36,
+      "gender_id": 1
+    },
+    {
+      "id": 886,
+      "name": "Tideborn Female Hair 08",
+      "file_hair_skin": "facedata\\影族女\\头发模型库\\影族女头发10.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9女性影族头型10.tga",
+      "character_combo_id": 36,
+      "gender_id": 1
+    },
+    {
+      "id": 897,
+      "name": "Headpiece·Leopard Wave",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\豹纹吊带女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 898,
+      "name": "Headpiece·Lollipop Pigtails",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\可爱时尚女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 899,
+      "name": "Headpiece·Side Ponytail",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\俏丽蝴蝶女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 900,
+      "name": "Headpiece·Winter Cut",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\校服女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 901,
+      "name": "Headpiece·Tech-Tribal Stunners",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\酷客牛仔男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 902,
+      "name": "Headpiece·Charming Fur Hat",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\毛领黑魅男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 903,
+      "name": "Headpiece·Designer Cut",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\男街头流行密码男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 904,
+      "name": "Headpiece·Shaggy Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\校服男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 933,
+      "name": "Tideborn Male Hair 09",
+      "file_hair_skin": "facedata\\影族男\\头发模型库\\影族男头发11.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9男性影族头型11.tga",
+      "character_combo_id": 36
+    },
+    {
+      "id": 934,
+      "name": "Tideborn Male Hair 10",
+      "file_hair_skin": "facedata\\影族男\\头发模型库\\影族男头发12.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9男性影族头型12.tga",
+      "character_combo_id": 36
+    },
+    {
+      "id": 935,
+      "name": "Haircut 03",
+      "file_hair_skin": "facedata\\影族男\\头发模型库\\影族男头发13.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9男性影族头型13.tga",
+      "character_combo_id": 19651
+    },
+    {
+      "id": 936,
+      "name": "Haircut 04",
+      "file_hair_skin": "facedata\\影族男\\头发模型库\\影族男头发14.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9男性影族头型14.tga",
+      "character_combo_id": 19651
+    },
+    {
+      "id": 937,
+      "name": "Haircut 05",
+      "file_hair_skin": "facedata\\影族男\\头发模型库\\影族男头发15.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9男性影族头型15.tga",
+      "character_combo_id": 16579
+    },
+    {
+      "id": 938,
+      "name": "Tideborn Female Hair 09",
+      "file_hair_skin": "facedata\\影族女\\头发模型库\\影族女头发11.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9女性影族头型11.tga",
+      "character_combo_id": 36,
+      "gender_id": 1
+    },
+    {
+      "id": 939,
+      "name": "Haircut 03",
+      "file_hair_skin": "facedata\\影族女\\头发模型库\\影族女头发12.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9女性影族头型12.tga",
+      "character_combo_id": 3275,
+      "gender_id": 1
+    },
+    {
+      "id": 940,
+      "name": "Haircut 04",
+      "file_hair_skin": "facedata\\影族女\\头发模型库\\影族女头发13.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9女性影族头型13.tga",
+      "character_combo_id": 203,
+      "gender_id": 1
+    },
+    {
+      "id": 941,
+      "name": "Haircut 05",
+      "file_hair_skin": "facedata\\影族女\\头发模型库\\影族女头发14.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9女性影族头型14.tga",
+      "character_combo_id": 3275,
+      "gender_id": 1
+    },
+    {
+      "id": 942,
+      "name": "Tideborn Female Hair 10",
+      "file_hair_skin": "facedata\\影族女\\头发模型库\\影族女头发15.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\9女性影族头型15.tga",
+      "character_combo_id": 36,
+      "gender_id": 1
+    },
+    {
+      "id": 954,
+      "name": "Hair·Trendy Suit Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\时尚套装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 955,
+      "name": "Hair·09 X'mas Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\09圣诞礼服男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 956,
+      "name": "09 X'mas OC Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\可爱圣诞男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 957,
+      "name": "Hair·Lancer Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\枪手长风衣女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 958,
+      "name": "Hair·09 X'mas Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\09圣诞礼服女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 959,
+      "name": "09 X'mas OC Hair Female",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\可爱圣诞女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 970,
+      "name": "N/A男恶魔套装头发模型",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\男恶魔套装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 971,
+      "name": "N/A古装男头发模型",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\古装男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 972,
+      "name": "N/A大花旗袍头发模型",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\大花旗袍头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 973,
+      "name": "N/A女恶魔套装头发模型",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\女恶魔套装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 974,
+      "name": "N/A10年2月婚礼男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\婚礼男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 975,
+      "name": "N/A10年2月百花婚纱头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\百花婚纱头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 976,
+      "name": "N/A10年2月女新春古装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\女新春古装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 982,
+      "name": "N/A10年2月男皇冠头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\男皇冠.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 983,
+      "name": "N/A10年2月女皇冠头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\女皇冠.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 985,
+      "name": "N/A10年3月男忍者头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\忍者时装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 987,
+      "name": "N/A10年3月女忍者头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\女忍者时装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 989,
+      "name": "N/A10年3月女南瓜群头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\南瓜裙头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 991,
+      "name": "N/A10年3月男时尚豹装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\时装豹装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 993,
+      "name": "N/A10年4月纪念版男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\男纪念版仙时装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 995,
+      "name": "N/A10年4月纪念版女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\女纪念版仙时装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 996,
+      "name": "N/A10年4月Demon 衣Hat",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\男纪念版魔时装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 997,
+      "name": "N/A10年4月Demon 衣Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\女纪念版魔时装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 999,
+      "name": "N/A10年4月男希腊头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\男希腊时装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1001,
+      "name": "N/A10年4月女希腊头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\女希腊时装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1003,
+      "name": "N/A10年5月男西式婚礼服纪念头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\男西式婚礼服纪念头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1005,
+      "name": "N/A10年5月沙漠判官男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\沙漠判官男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1007,
+      "name": "N/A10年5月西式婚礼服纪念女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\女西式婚礼服纪念头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1009,
+      "name": "N/A10年5月兔女郎装女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\兔女狼装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1010,
+      "name": "N/A10年6月个性莫西干头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\个性莫西干头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1011,
+      "name": "N/A10年6月古力特头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\古力特头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1012,
+      "name": "N/A10年6月制霸装男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\制霸装男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1013,
+      "name": "N/A10年6月女金鱼头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\女金鱼头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1014,
+      "name": "N/A10年6月小贝莫西干头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\小贝莫西干头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1015,
+      "name": "N/A10年6月巴乔头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\巴乔头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1016,
+      "name": "N/A10年6月2010拉拉队服女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2010拉拉队服女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1024,
+      "name": "N/A2010年7月女黑五星礼服头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\女黑五星礼服头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1026,
+      "name": "N/A2010年7月黑色禁药男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\黑色禁药男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1028,
+      "name": "N/A2010年7月西部牛仔男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\西部牛仔男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1030,
+      "name": "N/A2010年7月2010拉拉队装2女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2010拉拉队服女头发2.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1032,
+      "name": "Special Sapphire Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\特效蓝宝石装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1034,
+      "name": "Special Sapphire Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\特效蓝宝石装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1036,
+      "name": "N/A2010年8月夏季沙漠男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\夏季沙漠男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1038,
+      "name": "N/A2010年8月女豹纹比基尼头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\女豹纹比基尼头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1062,
+      "name": "Haircut 06",
+      "file_hair_skin": "facedata\\灵族男\\头发模型库\\灵族男头发01.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型01.tga",
+      "character_combo_id": 19651
+    },
+    {
+      "id": 1063,
+      "name": "Hairstyle 01",
+      "file_hair_skin": "facedata\\灵族男\\头发模型库\\灵族男头发02.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型02.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1064,
+      "name": "Male hair 07",
+      "file_hair_skin": "facedata\\灵族男\\头发模型库\\灵族男头发03.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型03.tga",
+      "character_combo_id": 3267
+    },
+    {
+      "id": 1065,
+      "name": "Hairstyle 02",
+      "file_hair_skin": "facedata\\灵族男\\头发模型库\\灵族男头发04.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型04.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1066,
+      "name": "Hairstyle 03",
+      "file_hair_skin": "facedata\\灵族男\\头发模型库\\灵族男头发05.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型05.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1067,
+      "name": "Hairstyle 04",
+      "file_hair_skin": "facedata\\灵族男\\头发模型库\\灵族男头发06.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型06.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1068,
+      "name": "Hairstyle 05",
+      "file_hair_skin": "facedata\\灵族男\\头发模型库\\灵族男头发07.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型07.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1069,
+      "name": "Hairstyle 06",
+      "file_hair_skin": "facedata\\灵族男\\头发模型库\\灵族男头发08.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型08.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1070,
+      "name": "Hairstyle 07",
+      "file_hair_skin": "facedata\\灵族男\\头发模型库\\灵族男头发09.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型09.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1071,
+      "name": "Hairstyle 08",
+      "file_hair_skin": "facedata\\灵族男\\头发模型库\\灵族男头发10.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型10.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1072,
+      "name": "Haircut 08",
+      "file_hair_skin": "facedata\\灵族男\\头发模型库\\灵族男头发11.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型11.tga",
+      "character_combo_id": 195
+    },
+    {
+      "id": 1073,
+      "name": "Haircut 09",
+      "file_hair_skin": "facedata\\灵族男\\头发模型库\\灵族男头发12.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型12.tga",
+      "character_combo_id": 195
+    },
+    {
+      "id": 1074,
+      "name": "Haircut 10",
+      "file_hair_skin": "facedata\\灵族男\\头发模型库\\灵族男头发13.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型13.tga",
+      "character_combo_id": 3267
+    },
+    {
+      "id": 1075,
+      "name": "Hairstyle 09",
+      "file_hair_skin": "facedata\\灵族男\\头发模型库\\灵族男头发14.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型14.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1076,
+      "name": "Hairstyle 10",
+      "file_hair_skin": "facedata\\灵族男\\头发模型库\\灵族男头发15.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型15.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1102,
+      "name": "Earthguard Female Hair 01",
+      "file_hair_skin": "facedata\\灵族女\\头发模型库\\灵族女头发01.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型01.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1103,
+      "name": "Earthguard Female Hair 02",
+      "file_hair_skin": "facedata\\灵族女\\头发模型库\\灵族女头发02.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型02.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1104,
+      "name": "Earthguard Female Hair 03",
+      "file_hair_skin": "facedata\\灵族女\\头发模型库\\灵族女头发03.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型03.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1105,
+      "name": "Earthguard Female Hair 04",
+      "file_hair_skin": "facedata\\灵族女\\头发模型库\\灵族女头发04.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型04.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1106,
+      "name": "Haircut 06",
+      "file_hair_skin": "facedata\\灵族女\\头发模型库\\灵族女头发05.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型05.tga",
+      "character_combo_id": 203,
+      "gender_id": 1
+    },
+    {
+      "id": 1107,
+      "name": "Earthguard Female Hair 05",
+      "file_hair_skin": "facedata\\灵族女\\头发模型库\\灵族女头发06.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型06.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1108,
+      "name": "Earthguard Female Hair 06",
+      "file_hair_skin": "facedata\\灵族女\\头发模型库\\灵族女头发07.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型07.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1109,
+      "name": "Earthguard Female Hair 07",
+      "file_hair_skin": "facedata\\灵族女\\头发模型库\\灵族女头发08.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型08.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1110,
+      "name": "Haircut 07",
+      "file_hair_skin": "facedata\\灵族女\\头发模型库\\灵族女头发09.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型09.tga",
+      "character_combo_id": 3275,
+      "gender_id": 1
+    },
+    {
+      "id": 1111,
+      "name": "Haircut 08",
+      "file_hair_skin": "facedata\\灵族女\\头发模型库\\灵族女头发10.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型10.tga",
+      "character_combo_id": 3275,
+      "gender_id": 1
+    },
+    {
+      "id": 1112,
+      "name": "Haircut 09",
+      "file_hair_skin": "facedata\\灵族女\\头发模型库\\灵族女头发11.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型11.tga",
+      "character_combo_id": 203,
+      "gender_id": 1
+    },
+    {
+      "id": 1113,
+      "name": "Earthguard Female Hair 08",
+      "file_hair_skin": "facedata\\灵族女\\头发模型库\\灵族女头发12.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型12.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1114,
+      "name": "Earthguard Female Hair 09",
+      "file_hair_skin": "facedata\\灵族女\\头发模型库\\灵族女头发13.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型13.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1115,
+      "name": "Earthguard Female Hair 10",
+      "file_hair_skin": "facedata\\灵族女\\头发模型库\\灵族女头发14.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型14.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1116,
+      "name": "Haircut 10",
+      "file_hair_skin": "facedata\\灵族女\\头发模型库\\灵族女头发15.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型15.tga",
+      "character_combo_id": 203,
+      "gender_id": 1
+    },
+    {
+      "id": 1194,
+      "name": "N/A2010年9月完美夏装女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\完美夏装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1196,
+      "name": "N/A2010年9月惹火女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\惹火女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1197,
+      "name": "N/A2010年9月佐罗时装男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\佐罗时装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1199,
+      "name": "N/A2010年9月斯巴达男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\斯巴达男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1202,
+      "name": "N/A2010年10月花边刺客男时装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\花边刺客男时装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1204,
+      "name": "N/A2010年10月虎纹皮装男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\皮装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1206,
+      "name": "N/A2010年10月时尚短裙女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\女时尚短裙头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1208,
+      "name": "N/A2010年10月青花瓷女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\青花瓷女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1212,
+      "name": "N/A2010年11月非主流男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\非主流男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1214,
+      "name": "N/A2010年11月春天毛衣男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\男春天毛衣装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1216,
+      "name": "N/A2010年11月非主流女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\非主流女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1218,
+      "name": "N/A2010年11月轻纱女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\轻纱女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1219,
+      "name": "N/A2010年12月Halloween 南瓜头女发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\万圣节南瓜女头.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1222,
+      "name": "N/A2010年12月Halloween 南瓜头男发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\万圣节南瓜头男.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1224,
+      "name": "N/A2010年12月Halloween 男发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2010年万圣节男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1226,
+      "name": "N/A2010年12月Halloween 女发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2010年万圣节女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1228,
+      "name": "N/A2010年12月圣诞男发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2010年圣诞男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1230,
+      "name": "N/A2010年12月圣诞女发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2010年圣诞女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1232,
+      "name": "N/A2011年1月男中国风头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\中国风男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1234,
+      "name": "N/A2011年1月豹纹皮衣男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\豹纹皮衣男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1236,
+      "name": "N/A2011年1月豹纹皮衣女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\豹纹皮衣女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1238,
+      "name": "N/A2011年1月中国结女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\中国结女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1240,
+      "name": "N/A2011年2月机车男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\机车男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1242,
+      "name": "N/A2011年2月机车女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\机车女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1244,
+      "name": "N/A2011年2月情人英伦风男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\情人英伦风男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1246,
+      "name": "N/A2011年2月情人英伦风女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\情人英伦风女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1248,
+      "name": "N/A2011年3月中世纪贵妇女发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\中世纪女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1250,
+      "name": "N/A2011年3月纹身女发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\纹身头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1252,
+      "name": "N/A2011年3月银装男发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\银装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1254,
+      "name": "N/A2011年3月恶魔城男发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\恶魔域男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1256,
+      "name": "N/A2011年4月个性皮衣女头饰",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\个性皮衣长裙时装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1258,
+      "name": "N/A2011年4月威尼斯狂欢女头饰",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\威尼斯狂欢女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1260,
+      "name": "Masquerade Hat",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\威尼斯狂欢男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1262,
+      "name": "N/A2011年4月海盗男装男头饰",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\海盗男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1264,
+      "name": "N/A2011年5月婚礼服装男原色头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\婚礼服装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1266,
+      "name": "N/A2011年5月婚礼服装女原色头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\婚礼服装女原色头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1268,
+      "name": "May 2011 Pink Fashion ♀ Hair ",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\俏皮粉色女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1270,
+      "name": "May 2011 Wild-curlup Set♂ Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\爆炸头套装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1272,
+      "name": "Tender Nurse's Cap",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\天使护士女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1274,
+      "name": "Heavy Biker Cap",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\哈雷套装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1276,
+      "name": "Heavy Biker Hat",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\哈雷套装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1278,
+      "name": "Bad Plaid Cap",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\格子马甲男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1280,
+      "name": "Silver-Lined Ribbon",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\花知女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1282,
+      "name": "Bowknot Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\蝴蝶结套装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1284,
+      "name": "Bandage Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\绷带男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1286,
+      "name": "Baron's Style",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\闪钻礼服男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1288,
+      "name": "Hooligan Cut",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\红玫瑰牛仔男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1290,
+      "name": "Oomph Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\沙滩透明装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1292,
+      "name": "Aesthetic Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\唯美礼服裙头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1294,
+      "name": "Camouflage Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\动感迷彩裤男时装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1296,
+      "name": "N/A2011年11月巴黎时尚男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\巴黎时装男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1298,
+      "name": "N/A2011年11月无袖街舞男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\无袖街舞男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1300,
+      "name": "N/A2011年11月萝莉女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\萝莉女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1302,
+      "name": "N/A2011年11月白球绒女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\白球绒女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1304,
+      "name": "N/A2011年12月圣诞女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2011圣诞女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1306,
+      "name": "N/A2011年12月圣诞男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2011圣诞男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1308,
+      "name": "N/A2011年12月英伦街头男发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\英伦街头男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1310,
+      "name": "N/A2011年12月野性漆皮女发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\野性漆皮女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1312,
+      "name": "N/A黑夜宣传男装黑头发KTest005",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\黑夜宣传男装黑头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1313,
+      "name": "N/A2012年2月黑夜宣传男装白头饰KTest006",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\黑夜宣传男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1315,
+      "name": "N/A2012年2月皇帝套装头饰KTest007",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\皇帝套装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1317,
+      "name": "N/A2012年2月2012春天男装头饰KTest008",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2012春节男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1319,
+      "name": "N/A2012年2月黑夜宣传女装头饰KTest009",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\黑夜宣传女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1321,
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\皇后套装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1323,
+      "name": "N/A2012年2月2012春天女装头饰KTest011",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2012春节女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1325,
+      "name": "5/2012 Japanese Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\日本时装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1327,
+      "name": "5/2012 Shining Robe Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\闪耀礼服女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1329,
+      "name": "5/2012 Japanese Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\日本时装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1331,
+      "name": "5/2012 Dark Dazzler Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\黑炫小礼服男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1333,
+      "name": "5/2012 Dove Skirt Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\超短白沙小鸟装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1335,
+      "name": "6/2012 Pch Blossom Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\桃花皮女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1337,
+      "name": "6/2012 Caes. Fashion Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\风骚凯撒男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1339,
+      "name": "6/2012 End Era Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\末世男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1341,
+      "name": "N/A2012年9月12年婚礼礼服头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\12年婚礼礼服头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1343,
+      "name": "N/A2012年9月12年婚纱礼服女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\12年婚纱礼服头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1345,
+      "name": "N/A2012年9月艳丽女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\艳丽女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1347,
+      "name": "N/A2012年9月爆帅骑马男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\爆帅骑马男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1349,
+      "name": "N/A2012年10月蛇链腰带男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\蛇链腰带男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1351,
+      "name": "N/A2012年10月维多利亚秘密头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\维多利亚的秘密时装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1353,
+      "name": "N/A2012年12月樱花女裙装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\樱花女裙装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1355,
+      "name": "N/A2012年12月雕花马甲男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\雕花马甲男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1357,
+      "name": "N/A2012年12月2012圣诞女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2012圣诞装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1359,
+      "name": "N/A2012年12月2012圣诞男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2012圣诞男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1361,
+      "name": "N/A2013年1月新春个性旗袍头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\新春个性旗袍头饰.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1363,
+      "name": "N/A2013年1月春节黑肩男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\春节黑肩男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1365,
+      "name": "N/A2013年1月春节舞狮男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\春节舞狮头饰.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1367,
+      "name": "N/A2013年1月春节鲤鱼女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\春节鲤鱼头饰.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1369,
+      "name": "Charming Princess Hairpiece",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\魅力公主装头饰.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1371,
+      "name": "Handsome Prince Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\情人王子装头饰.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1372,
+      "name": "Overseas 2013 Heavy Biker Hair"
+    },
+    {
+      "id": 1373,
+      "name": "Overseas 2013 Heavy Biker Hair"
+    },
+    {
+      "id": 1375,
+      "name": "2013 April Gothic Lolita Veil",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\哥特风萝莉装头饰.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1377,
+      "name": "2013 April Magician's Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\板正男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1379,
+      "name": "2013 April Strpd Bttfly Hdwr",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\条纹蝴蝶蕾丝女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1381,
+      "name": "2013 April Striped Gem Hdwr",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\条纹宝石白紫男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1383,
+      "name": "N/A2013年5月俄罗斯抹胸裙头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\俄罗斯抹胸裙头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1385,
+      "name": "N/A2013年5月十字白男军装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\十字白男军装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1387,
+      "name": "n/a2013年10月亮片梦幻头饰",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\亮片梦幻头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1389,
+      "name": "n/a2013年10月男草裙头饰",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\男草裙头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1391,
+      "name": "n/a2013年10月贵夫人头饰",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\贵夫人头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1393,
+      "name": "n/a2013年10月夏威夷时装头饰",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\夏威夷时装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1480,
+      "name": "N/A2013年11月羽毛印度男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\羽毛印度男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1482,
+      "name": "N/A2013年11月印度舞娘时装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\印度舞娘时装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1484,
+      "name": "N/A2013年12月13年圣诞装女帽",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\13圣诞女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1486,
+      "name": "N/A2013年12月13年圣诞装男帽",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\13年圣诞装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1487,
+      "name": "N/A13年12月东方不败女帽子",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\东方不败女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1488,
+      "name": "N/A13年12月东方不败男帽子",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\东方不败男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\男性灵族头型12.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1491,
+      "name": "N/A2014年2月春节男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\14春节男头发.SKI",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1492,
+      "name": "N/A2014年2月春节女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\14春节女头发.SKI",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1495,
+      "name": "Mar 2014 Duke Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\男公爵装头发.ski",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1496,
+      "name": "Mar 2014 Duchess Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\女公爵装头发.ski",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1499,
+      "name": "4-7-14 Tiger's Might Hood",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\招财猫男头发.ski",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1500,
+      "name": "4-7-14 Feline Grace Hood",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\招财猫女头发.ski",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1511,
+      "name": "N/AGM2014搞怪男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\搞怪男装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1512,
+      "name": "N/AGM2014蜘蛛网纹女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\蜘蛛网纹女装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1513,
+      "name": "N/AGM2014星星男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\星星男装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1514,
+      "name": "N/AGM2014绚烂花朵黑纱裙女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\绚烂花朵黑纱裙女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1515,
+      "name": "N/AGM2014白纱纱女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\白纱纱女装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1516,
+      "name": "N/AGM2014伯爵男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\伯爵男装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1517,
+      "name": "N/AGM2014荷叶边男装头饰",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\荷叶边男装头饰.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1518,
+      "name": "N/AGM2014蝴蝶结淑女时装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\蝴蝶结淑女时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1519,
+      "name": "Haircut 05",
+      "file_hair_skin": "facedata\\胧族男\\头发模型库\\胧族男头发01.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男头发05.tga",
+      "character_combo_id": 3072
+    },
+    {
+      "id": 1520,
+      "name": "Haircut 04",
+      "file_hair_skin": "facedata\\胧族男\\头发模型库\\胧族男头发02.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男头发04.tga",
+      "character_combo_id": 3072
+    },
+    {
+      "id": 1521,
+      "name": "Nightshade Female Hair 05",
+      "file_hair_skin": "facedata\\胧族女\\头发模型库\\胧族女头发01.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女头发05.tga",
+      "character_combo_id": 3072,
+      "gender_id": 1
+    },
+    {
+      "id": 1522,
+      "name": "Nightshade Female Hair 04",
+      "file_hair_skin": "facedata\\胧族女\\头发模型库\\胧族女头发02.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女头发04.tga",
+      "character_combo_id": 3072,
+      "gender_id": 1
+    },
+    {
+      "id": 1533,
+      "name": "Haircut 03",
+      "file_hair_skin": "facedata\\胧族男\\头发模型库\\胧族男头发03.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男头发03.tga",
+      "character_combo_id": 3072
+    },
+    {
+      "id": 1534,
+      "name": "Haircut 02",
+      "file_hair_skin": "facedata\\胧族男\\头发模型库\\胧族男头发04.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男头发02.tga",
+      "character_combo_id": 3072
+    },
+    {
+      "id": 1535,
+      "name": "Haircut 01",
+      "file_hair_skin": "facedata\\胧族男\\头发模型库\\胧族男头发05.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族男头发01.tga",
+      "character_combo_id": 3072
+    },
+    {
+      "id": 1536,
+      "name": "Nightshade Female Hair 03",
+      "file_hair_skin": "facedata\\胧族女\\头发模型库\\胧族女头发03.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女头发03.tga",
+      "character_combo_id": 3072,
+      "gender_id": 1
+    },
+    {
+      "id": 1537,
+      "name": "Nightshade Female Hair 02",
+      "file_hair_skin": "facedata\\胧族女\\头发模型库\\胧族女头发04.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女头发02.tga",
+      "character_combo_id": 3072,
+      "gender_id": 1
+    },
+    {
+      "id": 1538,
+      "name": "Nightshade Female Hair 01",
+      "file_hair_skin": "facedata\\胧族女\\头发模型库\\胧族女头发05.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\胧族女头发01.tga",
+      "character_combo_id": 3072,
+      "gender_id": 1
+    },
+    {
+      "id": 1666,
+      "name": "Softfeather Lace Haircut",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\轻羽蕾丝女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1667,
+      "name": "Butterfly Wing Female Haircut",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\蝴蝶翅膀女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1674,
+      "name": "King's Crown",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\侍应男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1675,
+      "name": "King's Crown",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\玩偶时装男头饰.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1676,
+      "name": "Elven Princess Tiara",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\日服侍女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1677,
+      "name": "Elven Princess Tiara",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\玩偶时装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1679,
+      "name": "Jaunty Red Hat",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\100块帽子男.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1681,
+      "name": "Jaunty Red Hat",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\100块帽子女.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1683,
+      "name": "2014 Dec Glowing Fashion Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\星光闪闪小礼服头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1685,
+      "name": "Dec2014 Cutesy Girl Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\萌妹装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1688,
+      "name": "Dec2014Xmas Fshn OrigColr Hair♂",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\14圣诞男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1689,
+      "name": "Dec2014Xmas Fshn OrigColr Hair♀",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\14圣诞女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1692,
+      "name": "GM2014 Final Reward Egg Hat ♂",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\蛋糕帽子男.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1693,
+      "name": "GM2014 Final Reward Egg Hat ♀",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\蛋糕帽子女.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1695,
+      "name": "GM15 New Year's Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\新年装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1697,
+      "name": "GM15 New Year's Female Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\新年装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1699,
+      "name": "GM2015 Diamond Girl Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\钻石女萌装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1701,
+      "name": "GM2015 Diamond Queen Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\钻石女王装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1703,
+      "name": "GM2015 Mar Lottery PolicewmnCap",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\时尚女警头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1705,
+      "name": "GM2015 Mar Lottery Prisnr MHair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\囚服男装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1707,
+      "name": "GM2015 Mar Lottery Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\炫酷绅士男装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1710,
+      "name": "GM2015 Invisib. Dragonmaid Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\透明龙女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1711,
+      "name": "GM2015 Butterfly Maiden Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\印花蝴蝶少女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1713,
+      "name": "The Cinderella Prince Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\灰姑娘王子头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1715,
+      "name": "The Cinderella Princess Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\灰姑娘头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1716,
+      "name": "2015 June Valiant Braves Hair"
+    },
+    {
+      "id": 1718,
+      "name": "n/aGM2015年7月妩媚娘时装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\妩媚娘时装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1720,
+      "name": "n/aGM2015年7月日系萝莉时装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\日系萝莉装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1722,
+      "name": "n/aGM2015年7月新梦幻王子装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\新梦幻王子装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1724,
+      "name": "n/aGM2015年7月梦幻少女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\梦幻少女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1726,
+      "name": "n/aGM2015年8月单肩宝石女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\单肩宝石女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1728,
+      "name": "n/aGM2015年8月蝴蝶女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\蝴蝶时装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1730,
+      "name": "n/aGM2015年10月小清新男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\小清新沙滩男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1732,
+      "name": "n/aGM2015年10月小清新女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\小清新连体装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1734,
+      "name": "n/aGM2015年10月份扑克少女时装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\扑克少女头饰.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1736,
+      "name": "n/aGM2015年10月份月光女神时装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\月光女神头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1740,
+      "name": "n/aGM2015北美疯狂男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\疯狂时装男头饰.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8武侠男发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1741,
+      "name": "n/aGM2015北美星战男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\星球大战男装头饰.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族男发型03.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1742,
+      "name": "n/aGM2015北美疯狂女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\机械女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型30.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1744,
+      "name": "n/aGM2015年圣诞男时装头发（原色）",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\15圣诞装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1746,
+      "name": "n/aGM2015年圣诞女时装头发（原色）",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\15圣诞女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1748,
+      "name": "n/aGM2015年12月份彩票男时装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\小猪风格男装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1750,
+      "name": "n/aGM2015年12月份彩票女时装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\青蛙下雨女装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1752,
+      "name": "GM 2016 Spring Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2016春节男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1754,
+      "name": "GM 2016 Spring Female Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2016春节女头饰.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1756,
+      "name": "n/aGM2016年1月份玩家见面会音符女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\音符女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1758,
+      "name": "Hidden Butterfly Hair (F)",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\蝴蝶秘密女.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8法师女发型30.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1760,
+      "name": "Cowgirl Worker Hair (F)",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\牛仔工装裤女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1762,
+      "name": "Wizard Fashion Hair (M)",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\性感巫师男时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1764,
+      "name": "Ice Lady Fashion Hair (F)",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\冰雪女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1766,
+      "name": "Secret Fragrance Hair (F)",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\暗香女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1768,
+      "name": "n/aGM2016年4月份蝴蝶花苞女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\蝴蝶花苞裙头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1770,
+      "name": "Mischievous Monkey Hairdo",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\16猴装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1772,
+      "name": "n/aGM2016年6月份彩票埃及军装男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\埃及军装男装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1774,
+      "name": "n/aGM2016年6月份彩票埃及军装女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\埃及军装女装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1776,
+      "name": "Punk Rock Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\西装女装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1778,
+      "name": "Eastern Lotus Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\蕾丝袜女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1780,
+      "name": "n/aGM2016年9月份彩票男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\披风礼服男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1782,
+      "name": "n/aGM2016年9月份彩票女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\叶子女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1784,
+      "name": "n/aGM2016年9月份休闲高腰裙女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\休闲高腰裙装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1786,
+      "name": "n/aGM2016年9月份天使蝴蝶女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\天使蝴蝶女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1788,
+      "name": "n/aGM2016年10月份军装男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2016军装男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1790,
+      "name": "n/aGM2016年10月份军装女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2016军装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1792,
+      "name": "n/aGM2016年11月份格子裤女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\格子裤女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1794,
+      "name": "n/aGM2016年11月份欧美提花复古女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\欧美贴花复古女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1796,
+      "name": "n/aGM2016年12月份红桃男装头饰",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\红桃男装头饰.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1798,
+      "name": "n/aGM2016年12月份红桃兔女装头饰",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\红桃兔女装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1800,
+      "name": "n/aGM2016年12月份圣诞男装头饰",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\16圣诞男装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1802,
+      "name": "n/aGM2016年12月份圣诞女装头饰",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\16圣诞女装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1804,
+      "name": "n/aGM2016年12月份10周年男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\10周年男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1806,
+      "name": "n/aGM2016年12月份10周年女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\10周年女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1808,
+      "name": "2017 Jan Cock Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\公鸡装男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1810,
+      "name": "2017 Jan Chick Female Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\小鸡装女头饰.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1812,
+      "name": "2017 Feb Archosaur Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\祖龙社男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1814,
+      "name": "2017 Feb Archosaur Female Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\祖龙社女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1816,
+      "name": "GM 2017-2 Royal Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2017落地赛男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1818,
+      "name": "GM 2017-2 Royal Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2017落地赛女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1820,
+      "name": "2017 Feb Brit Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\17英伦男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1822,
+      "name": "2017 Feb Brit Female Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\英伦女头饰.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1824,
+      "name": "n/aGM2017年3月份萌兔淑女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\萌兔淑女头饰.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1826,
+      "name": "n/aGM2017年3月份芭蕾女裙装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\芭蕾舞女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1828,
+      "name": "Battlefield Event Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\战场时装男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1830,
+      "name": "n/aGM2017年3月份战场活动女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\战场时装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1832,
+      "name": "2017 Fantasy Female Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\梦幻亮片女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1834,
+      "name": "2017 May Claw Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\爪男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1836,
+      "name": "2017 May Peacock Female Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\孔雀女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1838,
+      "name": "2017 May Cowboy Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\牛仔时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1840,
+      "name": "2017 May Blue Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\蓝色时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1846,
+      "name": "n/aGM2017日本智乃女发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\日本智乃女发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1847,
+      "name": "n/aGM2017日本心爱女发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\日本心爱女发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1848,
+      "name": "n/aGM2017日本理世女发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\日本理世女发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1849,
+      "name": "n/aGM2017日本千夜女发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\日本千夜女发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1850,
+      "name": "n/aGM2017日本纱路女发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\日本纱路女发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1852,
+      "name": "Decisive Sweater Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\决胜毛衣头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1854,
+      "name": "Ballet Fashion Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2017芭蕾时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1856,
+      "name": "Archaic Cat Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\古风猫男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1858,
+      "name": "Archaic Cat Lady Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\古风猫女头饰.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1860,
+      "name": "General Summer Male hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\夏风执事头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1862,
+      "name": "Empress Maid Lady Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\赤帝女仆头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1864,
+      "name": "n/aGM2017年10月份国服女时装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\国服时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1866,
+      "name": "n/aGM2017年10月份萌萌女时装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\萌萌女装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1868,
+      "name": "n/aGM2017年11月份蓝色亮片女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\蓝色亮片女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1870,
+      "name": "n/aGM2017年11月份软剑男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\软剑男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1872,
+      "name": "n/aGM2017年12月份圣诞节男时装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\17圣诞男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1874,
+      "name": "n/aGM2017年12月份圣诞节女时装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\17圣诞女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1876,
+      "name": "n/aGM2018年4月份战场活动男时装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\战场时装男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1878,
+      "name": "n/aGM2018年4月份战场活动女时装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\战场时装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1880,
+      "name": "n/aGM2018年1月份休闲女装1头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\休闲女装1头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1882,
+      "name": "n/aGM2018年1月份休闲女装2头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\休闲女装2头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1884,
+      "name": "n/aGM2018年1月份繁花时装女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\繁花时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1886,
+      "name": "n/aGM2018年1月份印第安时装女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\印第安时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1888,
+      "name": "n/aGM2018年1月份长袍男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\长袍男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1890,
+      "name": "n/aGM2018年2月份春节男装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\春节时装男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1892,
+      "name": "n/aGM2018年2月份春节女装头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\春节时装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1894,
+      "name": "n/aGM2018年2月份橙色时装男头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\橙色时装男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1896,
+      "name": "n/aGM2018年2月份橙色时装女头发",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\橙色时装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1898,
+      "name": "Grey Wolf Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\大灰狼男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1900,
+      "name": "Cat Cap Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\顶猫女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1902,
+      "name": "Half Transparent Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\半透时装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1904,
+      "name": "Petal Magic Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\花瓣时装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1906,
+      "name": "Magic Fashion Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\魔法师时装男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1908,
+      "name": "Magic Fashion Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\魔法师时装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1910,
+      "name": "2018 May Yellow Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\黄色时装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1912,
+      "name": "2018 May Blue Dress Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\蓝长裙时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1914,
+      "name": "GM 2018 AUG Spy Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\小军统装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1916,
+      "name": "GM 2018 AUG Steampunk Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\蒸汽朋克女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1918,
+      "name": "GM 2018 AUG Pattern Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\印花制服头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1920,
+      "name": "GM 2018 AUG Plant Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\植物系时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1922,
+      "name": "2018 SEP Hoodie Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\潮牌帽衫头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1924,
+      "name": "2018 SEP Fairy Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\精灵少女时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1938,
+      "name": "Bamboo Hat 00",
+      "file_hair_skin": "facedata\\神机女\\头发模型库\\神机女头发00.ski",
+      "file_hair_high_poly_model": "models\\players\\形象\\新神机女\\头发\\神机女初始帽子\\神机女初始帽子.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\神机初始帽子.tga",
+      "character_combo_id": 4096,
+      "gender_id": 1
+    },
+    {
+      "id": 1940,
+      "name": "Bamboo Hat 01",
+      "file_hair_skin": "facedata\\神机女\\头发模型库\\神机女头发01.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 1942,
+      "name": "Bamboo Hat 02",
+      "file_hair_skin": "facedata\\神机女\\头发模型库\\神机女头发02.ski",
+      "file_hair_high_poly_model": "models\\players\\形象\\新神机女\\头发\\神机女2品帽子\\神机女2品帽子.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\神机帽子2品.tga",
+      "character_combo_id": 4096,
+      "gender_id": 1
+    },
+    {
+      "id": 1944,
+      "name": "Bamboo Hat 03",
+      "file_hair_skin": "facedata\\神机女\\头发模型库\\神机女头发03.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 1946,
+      "name": "Hair",
+      "file_hair_skin": "facedata\\羽锋男\\头发模型库\\羽锋男头发00.ski",
+      "file_hair_high_poly_model": "models\\players\\形象\\新羽锋男\\头发\\羽锋男初级头发\\羽锋男初级头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\羽锋初始头发.tga",
+      "character_combo_id": 8192
+    },
+    {
+      "id": 1952,
+      "name": "Hair",
+      "file_hair_skin": "facedata\\神机女\\头发模型库\\神机女头发04.ski",
+      "file_hair_high_poly_model": "models\\players\\形象\\新神机女\\头发\\神机女1品头发\\神机女1品头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\神机初始头发.tga",
+      "character_combo_id": 4096,
+      "gender_id": 1
+    },
+    {
+      "id": 1953,
+      "name": "Fashion Hair",
+      "file_hair_high_poly_model": "Models\\Players\\形象\\新神机女\\头发\\时装头发\\时装头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型15.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 1954,
+      "name": "Upcoming",
+      "file_hair_high_poly_model": "models\\players\\形象\\新神机女\\头发\\神机女2品帽子\\神机女2品帽子.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型15.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 1955,
+      "name": "Upcoming",
+      "file_hair_high_poly_model": "models\\players\\形象\\新神机女\\头发\\神机女初始帽子\\神机女初始帽子.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型15.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 1956,
+      "name": "Archaic Style Female Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\古风时装女头发.SKI",
+      "file_hair_high_poly_model": "models\\customface\\发型女\\古风时装女头发\\古风时装女头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型15.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1957,
+      "name": "Edgerunner Male HD Hair 1",
+      "file_hair_high_poly_model": "models\\players\\形象\\新羽锋男\\头发\\羽锋男初级头发\\羽锋男初级头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型15.tga"
+    },
+    {
+      "id": 1958,
+      "name": "Archaic Style Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\古风时装头发.SKI",
+      "file_hair_high_poly_model": "models\\customface\\发型男\\古风时装男头发\\古风时装男头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型15.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1960,
+      "name": "GM 2018-9 Pig Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\猪八戒时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1962,
+      "name": "2018-9 Rabbit Female Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\中秋小兔头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1964,
+      "name": "2018 Dec Xmas Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\18年圣诞男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1966,
+      "name": "2018 Dec Xmas Female Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\18年圣诞女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1968,
+      "name": "2018 Dec M/A Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\师傅时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1970,
+      "name": "2018 Dec M/A Female Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\徒弟头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1972,
+      "name": "2018 Dec Couple Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\西装礼服头发.ski",
+      "file_hair_high_poly_model": "models/customface/发型男/西式礼服男头发/西式礼服男头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 1974,
+      "name": "2018 Dec Couple Female Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\西式婚纱头发.ski",
+      "file_hair_high_poly_model": "models/customface/发型女/西式婚纱女头发/西式婚纱女头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2048,
+      "name": "2019 Spring Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\19春节时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2050,
+      "name": "2019 Spring Female Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\19春节时装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2053,
+      "name": "Just Chevalier",
+      "file_hair_high_poly_model": "models\\customface\\发型女\\女初始头发01\\女初始头发01.ecm",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\女初始头发01.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 2054,
+      "name": "Fair Lady",
+      "file_hair_high_poly_model": "models\\customface\\发型女\\女初始头发02\\女初始头发02.ecm",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\女初始头发02.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 2059,
+      "name": "Casual Day",
+      "file_hair_high_poly_model": "models\\customface\\发型女\\女初始头发03\\女初始头发03.ecm",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\女初始头发03.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 2175,
+      "name": "GM 2019 S1 Silk Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\仙纱女时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2177,
+      "name": "GM 2019 S1 Green Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\青衣女时装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2179,
+      "name": "GM 2019 S1 Lover Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\情人节时装男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2185,
+      "name": "Juvenile Vigor",
+      "file_hair_high_poly_model": "models\\customface\\发型女\\女初始头发04\\女初始头发04.ecm",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\女初始头发04.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 2216,
+      "name": "Archaic Grace",
+      "file_hair_high_poly_model": "models\\customface\\发型女\\女初始头发05\\女初始头发05.ecm",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\女初始头发05.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 2217,
+      "name": "GM 2018 HD Custom Test Hair 06",
+      "file_hair_high_poly_model": "models\\players\\形象\\捏脸女\\落花女帽子\\落花女帽子.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\女性灵族头型15.tga",
+      "gender_id": 1
+    },
+    {
+      "id": 2221,
+      "name": "GM 2019 S1 VD Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\情人节时装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2263,
+      "name": "Isolate Hermit",
+      "file_hair_high_poly_model": "models\\customface\\发型男\\男初始头发01\\男初始头发01.ecm",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男初始男头发01.tga"
+    },
+    {
+      "id": 2264,
+      "name": "Charming Socialite",
+      "file_hair_high_poly_model": "models\\customface\\发型男\\男初始头发02\\男初始头发02.ecm",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男初始男头发02.tga"
+    },
+    {
+      "id": 2265,
+      "name": "Fate Binder",
+      "file_hair_high_poly_model": "models\\customface\\发型男\\男初始头发03\\男初始头发03.ecm",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男初始男头发03.tga"
+    },
+    {
+      "id": 2266,
+      "name": "Teenage Traveler",
+      "file_hair_high_poly_model": "models\\customface\\发型男\\男初始头发04\\男初始头发04.ecm",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男初始男头发04.tga"
+    },
+    {
+      "id": 2267,
+      "name": "Heroic Adventurer",
+      "file_hair_high_poly_model": "models\\customface\\发型男\\男初始头发05\\男初始头发05.ecm",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男初始男头发05.tga"
+    },
+    {
+      "id": 2268,
+      "name": "Gorgeous Jade",
+      "file_hair_high_poly_model": "models\\customface\\发型男\\男初始头发06\\男初始头发06.ecm",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男发型07.tga"
+    },
+    {
+      "id": 2419,
+      "name": "2019 June Lottery Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\端午节时装男头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2421,
+      "name": "2019 June Lottery Female Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\端午节时装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2423,
+      "name": "2019 Battlefield Male Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2019战场装男粉头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2425,
+      "name": "2019 BF Female Hairdress",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2019战场装女粉头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2426,
+      "name": "GM 2019 RI Star Arrow Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2019铃兰星矢男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2427,
+      "name": "GM 2019 RI Snow Queen Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2019雪之女王装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2428,
+      "name": "GM 2019 RI Mascot Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2019玩偶男装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2429,
+      "name": "GM 2019 RI Woodlands Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2019玩偶时装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2430,
+      "name": "GM 2019 RI Rabbit Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2019萌兔奇缘女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2432,
+      "name": "GM 2019 RI Exclusive Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\红英男头发.SKI",
+      "file_hair_high_poly_model": "Models\\customface\\发型男\\红英男头发\\红英男头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2434,
+      "name": "GM 2019 RI Exclusive Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\末雨女头发.SKI",
+      "file_hair_high_poly_model": "Models\\customface\\发型女\\末雨女头发\\末雨女头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2437,
+      "name": "GM 2019 Archosaur Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\祖龙社会时装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2438,
+      "name": "GM 2019 Archosaur Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\祖龙社会男时装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2440,
+      "name": "GM 2019 Sep Lottery Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\青竹时装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2442,
+      "name": "GM 2019 Sep Lottery Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\青竹时装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2444,
+      "name": "GM2019 Nov Inky Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\玄衣时装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2446,
+      "name": "GM2019 Nov Inky Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\玄衣时装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2448,
+      "name": "2019 Dec Xmas Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\19款圣诞时装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2450,
+      "name": "2019 Dec Xmas Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\19款圣诞时装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2451,
+      "name": "2019 3v3 Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\神羽时装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2452,
+      "name": "2019 10V10 Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\中山装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2453,
+      "name": "2019 3v3 Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\紫莹时装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2454,
+      "name": "2019 10V10 Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\短裙女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2460,
+      "name": "2020 Jan SF Koi Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\锦鲤时装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2462,
+      "name": "2020 Jan SF Koi Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\锦鲤时装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2464,
+      "name": "2019 Jun Yummy Anc Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\可爱古装女头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2466,
+      "name": "2019 Jun Furry Rabbit Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\宠物兔女装头发.ski",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2468,
+      "name": "2020 Jan SF Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2019春节时装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2470,
+      "name": "2020 Jan SF Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2019春节时装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2472,
+      "name": "2020 Feather Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\条条羽毛装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2474,
+      "name": "2020 Flower Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\花朵时装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2476,
+      "name": "2020 Modern Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\现代男古装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2478,
+      "name": "2020 Modern Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\现代女古装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2480,
+      "name": "2020 School Youth Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\日系校服女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2482,
+      "name": "2020 Leopard Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\豹纹皮衣男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2484,
+      "name": "2020 Student Days Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\日服头发黑长直.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2486,
+      "name": "2020 Feudal Knight Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\中世纪骑士男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2488,
+      "name": "2020 Feb Mask ♂",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\男口罩01.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2490,
+      "name": "2020 Feb Mask ♀",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\女口罩01.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2492,
+      "name": "2020 Feb Mask 2 Male",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\男口罩02.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2494,
+      "name": "2020 Feb Mask 2 Female",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\女口罩02.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2496,
+      "name": "2020 Feb Mouse Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\萌鼠时装男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2498,
+      "name": "2020 Feb Mouse Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\萌鼠时装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2500,
+      "name": "2020 Apr CM Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\御仙集男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2502,
+      "name": "2020 Apr CM Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\御仙集时装女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2504,
+      "name": "2020 May Snake Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\白蛇男头饰.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2506,
+      "name": "2020 May Snake Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\白蛇女装头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2510,
+      "name": "GM 2020 Nov Ocean Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\海洋男装头发.SKI",
+      "file_hair_high_poly_model": "Models\\customface\\发型男\\海洋男装头发\\海洋男装头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2512,
+      "name": "GM 2020 Nov Ocean Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\海洋女装头发.SKI",
+      "file_hair_high_poly_model": "Models\\customface\\发型女\\海洋女装头发\\海洋女装头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2526,
+      "name": "GM 2020 Nov Journalist Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\记者团男头发.SKI",
+      "file_hair_high_poly_model": "Models\\customface\\发型男\\海洋男装头发\\海洋男装头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2528,
+      "name": "2020 Nov Journalist Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\记者团女头发.SKI",
+      "file_hair_high_poly_model": "Models\\customface\\发型女\\海洋女装头发\\海洋女装头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2530,
+      "name": "2020 Dec Xmas Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\完美国际圣诞男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2532,
+      "name": "2020 Dec Xmas Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\完美国际圣诞女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2535,
+      "name": "2021 Jan SF Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2020春节男装头发.SKI",
+      "file_hair_high_poly_model": "Models\\customface\\发型男\\2020春节男装头发\\2020春节男装头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2536,
+      "name": "2021 Jan SF Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2020春节女装头发.SKI",
+      "file_hair_high_poly_model": "Models\\customface\\发型女\\2020春节女头发\\2020春节女头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2538,
+      "name": "GM 2021-3 Bright Night Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\曜夜男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2540,
+      "name": "GM 2021-3 B.Night Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\曜夜女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2542,
+      "name": "GM 2021 Clsm Hair (Black)",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2021格斗场男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2544,
+      "name": "GM 2021 Clsm Hairstyle (Black)",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2021格斗场女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2546,
+      "name": "GM 2021 Clsm Hair (White)",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2021格斗场男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2548,
+      "name": "GM 2021 Clsm Hairstyle (White)",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2021格斗场女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2550,
+      "name": "GM2021 Colosseum Hair (Red)",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2021格斗场男头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2552,
+      "name": "2021 Colosseum Hairstyle (Red)",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\2021格斗场女头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2555,
+      "name": "Scarlet Feather",
+      "file_hair_skin": "facedata\\妖猴男\\头发模型库\\妖猴初始头发01.SKI",
+      "file_hair_high_poly_model": "models\\customface\\发型男\\妖猴初始头发01\\妖猴初始头发01.ecm",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\独有发型_妖猴_男02.tga"
+    },
+    {
+      "id": 2557,
+      "name": "Thunder Dawn",
+      "file_hair_skin": "facedata\\妖猴男\\头发模型库\\猴男九军头发.SKI",
+      "file_hair_high_poly_model": "models\\customface\\发型男\\妖猴男九军头发\\妖猴男九军头发.ecm",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\独有发型_妖猴_男01.tga"
+    },
+    {
+      "id": 2559,
+      "name": "GM 2021-6 Silver Hair",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\白银套装男头发.SKI",
+      "file_hair_high_poly_model": "Models\\customface\\发型男\\白银套装男头发\\白银套装男头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2561,
+      "name": "GM 2021-6 Silver Hairstyle",
+      "file_hair_skin": "facedata\\时装头饰\\头发模型库\\白银套装女头发.SKI",
+      "file_hair_high_poly_model": "Models\\customface\\发型女\\白银套装女头发\\白银套装女头发.ecm",
+      "file_icon": "Surfaces\\图标\\个性化\\8影族女发型01.tga",
+      "gender_id": 1,
+      "fashion_head_only": 1
+    },
+    {
+      "id": 2566,
+      "name": "Male hair 07",
+      "file_hair_skin": "facedata\\妖猴男\\头发模型库\\猴男九军头发.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\妖猴头发1.tga",
+      "character_combo_id": 16384
+    },
+    {
+      "id": 2567,
+      "name": "Haircut 08",
+      "file_hair_skin": "facedata\\妖猴男\\头发模型库\\妖猴初始头发01.SKI",
+      "file_icon": "Surfaces\\图标\\个性化\\妖猴头发2.tga",
+      "character_combo_id": 16384
+    }
+  ]
+}

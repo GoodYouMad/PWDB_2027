@@ -1,0 +1,331 @@
+{
+  "list_index": 123,
+  "list_name": "GOBLIN_EXPPILL_ESSENCE",
+  "list_type": 123,
+  "item_count": 28,
+  "item_size": 352,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "exp",
+    "level",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 22182,
+      "name": "N/A测试小精灵经验丸",
+      "pile_num_max": 1
+    },
+    {
+      "id": 23368,
+      "name": "Empty EXP Orb",
+      "file_icon": "Surfaces\\男物品\\秘银胸甲.dds",
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 1
+    },
+    {
+      "id": 23544,
+      "name": "Genie EXP Cube",
+      "file_icon": "Surfaces\\图标\\男物品\\聚元神石.dds",
+      "exp": 999999999,
+      "level": 100,
+      "price": 100,
+      "shop_price": 200,
+      "pile_num_max": 1
+    },
+    {
+      "id": 23545,
+      "name": "Gem of Concretion",
+      "exp": 99999999,
+      "level": 20,
+      "price": 100,
+      "shop_price": 200,
+      "pile_num_max": 1
+    },
+    {
+      "id": 23973,
+      "name": "Cube of Enlightenment",
+      "file_icon": "Surfaces\\图标\\男物品\\金睛珠.dds",
+      "exp": 1000,
+      "level": 19,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1,
+      "proc_type": 19
+    },
+    {
+      "id": 23974,
+      "name": "Refined Cube of Enlightenment",
+      "file_icon": "Surfaces\\图标\\男物品\\金睛珠.dds",
+      "exp": 10000,
+      "level": 49,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1,
+      "proc_type": 19
+    },
+    {
+      "id": 23975,
+      "name": "Elite Cube of Enlightenment",
+      "file_icon": "Surfaces\\图标\\男物品\\金睛珠.dds",
+      "exp": 100000,
+      "level": 79,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1,
+      "proc_type": 19
+    },
+    {
+      "id": 24341,
+      "name": "Genie|精灵二转经验丹",
+      "file_icon": "Surfaces\\男物品\\冰雪护符.dds",
+      "exp": 10000,
+      "level": 20,
+      "price": 100,
+      "shop_price": 23809,
+      "pile_num_max": 1
+    },
+    {
+      "id": 24342,
+      "name": "Genie|精灵一转经验丹",
+      "file_icon": "Surfaces\\男物品\\冰雪护符.dds",
+      "exp": 2500,
+      "level": 10,
+      "price": 100,
+      "shop_price": 11904,
+      "pile_num_max": 1
+    },
+    {
+      "id": 24343,
+      "name": "Genie|精灵三转经验丹",
+      "file_icon": "Surfaces\\男物品\\冰雪护符.dds",
+      "exp": 25000,
+      "level": 30,
+      "price": 100,
+      "shop_price": 47619,
+      "pile_num_max": 1
+    },
+    {
+      "id": 24344,
+      "name": "Genie|精灵五转经验丹",
+      "file_icon": "Surfaces\\男物品\\冰雪护符.dds",
+      "exp": 90000,
+      "level": 50,
+      "price": 100,
+      "shop_price": 95238,
+      "pile_num_max": 1
+    },
+    {
+      "id": 24345,
+      "name": "Genie|精灵七转经验丹",
+      "file_icon": "Surfaces\\男物品\\冰雪护符.dds",
+      "exp": 350000,
+      "level": 70,
+      "price": 100,
+      "shop_price": 261904,
+      "pile_num_max": 1
+    },
+    {
+      "id": 24346,
+      "name": "Genie|精灵九转经验丹",
+      "file_icon": "Surfaces\\男物品\\冰雪护符.dds",
+      "exp": 3000000,
+      "level": 90,
+      "price": 100,
+      "shop_price": 1750000,
+      "pile_num_max": 1
+    },
+    {
+      "id": 24347,
+      "name": "Genie|精灵百转经验丹",
+      "file_icon": "Surfaces\\男物品\\冰雪护符.dds",
+      "exp": 13000000,
+      "level": 100,
+      "price": 100,
+      "shop_price": 6809523,
+      "pile_num_max": 1
+    },
+    {
+      "id": 24369,
+      "name": "White Cube of Enlightenment",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\男物品\\聚元神石.dds",
+      "exp": 300,
+      "level": 1,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1,
+      "proc_type": 19
+    },
+    {
+      "id": 24370,
+      "name": "Scarlet Cube of Enlightenment",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\男物品\\聚元神石.dds",
+      "exp": 2700,
+      "level": 1,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1,
+      "proc_type": 19
+    },
+    {
+      "id": 24371,
+      "name": "Violet Cube of Enlightenment",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\男物品\\聚元神石.dds",
+      "exp": 10000,
+      "level": 1,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1,
+      "proc_type": 19
+    },
+    {
+      "id": 24372,
+      "name": "Cyan Cube of Enlightenment",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\男物品\\聚元神石.dds",
+      "exp": 25000,
+      "level": 1,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1,
+      "proc_type": 19
+    },
+    {
+      "id": 24373,
+      "name": "Blue Cube of Enlightenment",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\男物品\\聚元神石.dds",
+      "exp": 47500,
+      "level": 1,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1,
+      "proc_type": 19
+    },
+    {
+      "id": 24374,
+      "name": "Orange Cube of Enlightenment",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\男物品\\聚元神石.dds",
+      "exp": 90000,
+      "level": 1,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1,
+      "proc_type": 19
+    },
+    {
+      "id": 24375,
+      "name": "Green Cube of Enlightenment",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\男物品\\聚元神石.dds",
+      "exp": 147000,
+      "level": 1,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1,
+      "proc_type": 19
+    },
+    {
+      "id": 24376,
+      "name": "Verdant Cube of Enlightenment",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\男物品\\聚元神石.dds",
+      "exp": 248500,
+      "level": 1,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1,
+      "proc_type": 19
+    },
+    {
+      "id": 24377,
+      "name": "Yellow Cube of Enlightenment",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\男物品\\聚元神石.dds",
+      "exp": 405000,
+      "level": 1,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1,
+      "proc_type": 19
+    },
+    {
+      "id": 24378,
+      "name": "Black Cube of Enlightenment",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\男物品\\聚元神石.dds",
+      "exp": 500000,
+      "level": 1,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1,
+      "proc_type": 19
+    },
+    {
+      "id": 24636,
+      "name": "Warsong Essence LV8",
+      "file_icon": "Surfaces\\图标\\男物品\\聚元神石.dds",
+      "exp": 50000,
+      "level": 80,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1
+    },
+    {
+      "id": 24637,
+      "name": "Warsong Essence LV9",
+      "file_icon": "Surfaces\\图标\\男物品\\聚元神石.dds",
+      "exp": 1000000,
+      "level": 90,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1
+    },
+    {
+      "id": 24638,
+      "name": "Warsong Ether Essence",
+      "file_icon": "Surfaces\\图标\\男物品\\聚元神石.dds",
+      "exp": 500000,
+      "level": 1,
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1
+    },
+    {
+      "id": 24645,
+      "name": "Debation Reward-EXP Cube",
+      "file_icon": "Surfaces\\男物品\\冰雪护符.dds",
+      "exp": 15000000,
+      "level": 40,
+      "price": 100,
+      "shop_price": 190476190,
+      "pile_num_max": 1
+    }
+  ]
+}

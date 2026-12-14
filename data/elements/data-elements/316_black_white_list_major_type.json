@@ -1,0 +1,26 @@
+{
+  "list_index": 316,
+  "list_name": "BLACK_WHITE_LIST_MAJOR_TYPE",
+  "list_type": 316,
+  "item_count": 2,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 6067,
+      "name": "黑名单"
+    },
+    {
+      "id": 6068,
+      "name": "白名单"
+    }
+  ]
+}

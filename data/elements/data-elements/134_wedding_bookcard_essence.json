@@ -1,0 +1,390 @@
+{
+  "list_index": 134,
+  "list_name": "WEDDING_BOOKCARD_ESSENCE",
+  "list_type": 134,
+  "item_count": 35,
+  "item_size": 356,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "year",
+    "month",
+    "day",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 28446,
+      "name": "Jan 1st Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2011,
+      "month": 1,
+      "day": 1,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 28447,
+      "name": "May 1st Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2011,
+      "month": 5,
+      "day": 1,
+      "pile_num_max": 1,
+      "proc_type": 19
+    },
+    {
+      "id": 28448,
+      "name": "Feb 14th Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2011,
+      "month": 2,
+      "day": 14,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 28449,
+      "name": "Jul 7th Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2010,
+      "month": 8,
+      "day": 16,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 28450,
+      "name": "Oct 1st Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2010,
+      "month": 10,
+      "day": 1,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 28451,
+      "name": "Dec 24th Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2010,
+      "month": 12,
+      "day": 24,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 30869,
+      "name": "N/A测试用排期凭证",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2009,
+      "month": 12,
+      "day": 24,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 32399,
+      "name": "N/A2011年七夕排期凭证",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2011,
+      "month": 8,
+      "day": 6,
+      "price": 100,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 34660,
+      "name": "Mid January Queuing Proof ",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2013,
+      "month": 2,
+      "day": 24,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 34661,
+      "name": "Valentine's Day Queuing Proof ",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2013,
+      "month": 2,
+      "day": 14,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 34662,
+      "name": "May 1st Queuing Proof ",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2012,
+      "month": 5,
+      "day": 1,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 34663,
+      "name": "Dragonboat Queuing Proof ",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2012,
+      "month": 6,
+      "day": 23,
+      "price": 100,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 34664,
+      "name": "Lunar 7th Queuing Proof ",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2012,
+      "month": 8,
+      "day": 23,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 34665,
+      "name": "Mid-Autumn Queuing Proof ",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2012,
+      "month": 9,
+      "day": 30,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 34666,
+      "name": "October 1st Queuing Proof ",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2012,
+      "month": 10,
+      "day": 1,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 34667,
+      "name": "Double Ninth Queuing Proof ",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2012,
+      "month": 10,
+      "day": 23,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 34668,
+      "name": "X'mas Queuing Proof ",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2012,
+      "month": 12,
+      "day": 24,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 37964,
+      "name": "May 1st Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2013,
+      "month": 5,
+      "day": 1,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 37965,
+      "name": "Dragonboat Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2013,
+      "month": 6,
+      "day": 12,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 37966,
+      "name": "Lunar 7th Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2013,
+      "month": 8,
+      "day": 13,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 37967,
+      "name": "Mid-Autumn Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2013,
+      "month": 9,
+      "day": 19,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 37968,
+      "name": "Oct 1st Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2013,
+      "month": 10,
+      "day": 1,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 37969,
+      "name": "Double Ninth Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2013,
+      "month": 10,
+      "day": 13,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 37970,
+      "name": "Noel Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2013,
+      "month": 12,
+      "day": 24,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 37971,
+      "name": "Jan. 1st Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2014,
+      "month": 1,
+      "day": 1,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 37972,
+      "name": "Valentine's Day Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2014,
+      "month": 2,
+      "day": 14,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 43304,
+      "name": "May 1st Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2014,
+      "month": 5,
+      "day": 1,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 43305,
+      "name": "Dragonboat Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2014,
+      "month": 6,
+      "day": 2,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 43306,
+      "name": "Lunar 7th Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2014,
+      "month": 8,
+      "day": 2,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 43307,
+      "name": "Mid-Autumn Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2014,
+      "month": 9,
+      "day": 8,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 43308,
+      "name": "October 1st Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2014,
+      "month": 10,
+      "day": 1,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 43309,
+      "name": "Double Ninth Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2014,
+      "month": 10,
+      "day": 2,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 43310,
+      "name": "Xmas Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2014,
+      "month": 12,
+      "day": 25,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 43311,
+      "name": "Mid January Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2015,
+      "month": 1,
+      "day": 1,
+      "pile_num_max": 1,
+      "proc_type": 3
+    },
+    {
+      "id": 43312,
+      "name": "Valentine's Day Queuing Proof",
+      "file_icon": "Surfaces\\图标\\婚庆蛋糕.dds",
+      "year": 2015,
+      "month": 2,
+      "day": 14,
+      "pile_num_max": 1,
+      "proc_type": 3
+    }
+  ]
+}

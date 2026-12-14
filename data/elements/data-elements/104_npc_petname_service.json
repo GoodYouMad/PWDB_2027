@@ -1,0 +1,27 @@
+{
+  "list_index": 104,
+  "list_name": "NPC_PETNAME_SERVICE",
+  "list_type": 104,
+  "item_count": 1,
+  "item_size": 76,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "id_object_need",
+    "price"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 12283,
+      "name": "Rename Pet",
+      "id_object_need": 12403
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "list_index": 34,
+  "list_name": "QUIVER_ESSENCE",
+  "list_type": 34,
+  "item_count": 27,
+  "item_size": 340,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "id_sub_type",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "id_projectile",
+    "num_min",
+    "num_max"
+  ],
+  "types": [
+    "int",
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 1955,
+      "id_sub_type": 1952,
+      "name": "Woven Fang Arrow Quiver I",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弓用箭\\弓用箭掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 410,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1963,
+      "id_sub_type": 1952,
+      "name": "Woven Fang Arrow Quiver II",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弓用箭\\弓用箭掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 411,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1964,
+      "id_sub_type": 1952,
+      "name": "Woven Fang Arrow Quiver III",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弓用箭\\弓用箭掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 1947,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1966,
+      "id_sub_type": 1952,
+      "name": "Falcon Feather Arrow Quiver I",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弓用箭\\弓用箭掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 8056,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1967,
+      "id_sub_type": 1952,
+      "name": "Falcon Feather Arrow Quiver II",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弓用箭\\弓用箭掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 8057,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1968,
+      "id_sub_type": 1952,
+      "name": "Falcon Feather Arrow Quiver III",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弓用箭\\弓用箭掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 8551,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1969,
+      "id_sub_type": 1952,
+      "name": "Phoenix Tail Arrow Quiver I",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弓用箭\\弓用箭掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 8552,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1970,
+      "id_sub_type": 1952,
+      "name": "Phoenix Tail Arrow Quiver II",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弓用箭\\弓用箭掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 8559,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1971,
+      "id_sub_type": 1952,
+      "name": "Phoenix Tail Arrow Quiver III",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弓用箭\\弓用箭掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 8560,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1972,
+      "id_sub_type": 1953,
+      "name": "Bone Bolt Quiver I",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弩用矢\\弩用矢掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 1038,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1973,
+      "id_sub_type": 1953,
+      "name": "Bone Bolt Quiver III",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弩用矢\\弩用矢掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 1039,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1974,
+      "id_sub_type": 1953,
+      "name": "Bone Bolt Quiver I",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弩用矢\\弩用矢掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 1944,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1975,
+      "id_sub_type": 1953,
+      "name": "Iron Bolt Quiver I",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弩用矢\\弩用矢掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 8058,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1976,
+      "id_sub_type": 1953,
+      "name": "Iron Bolt Quiver II",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弩用矢\\弩用矢掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 8059,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1977,
+      "id_sub_type": 1953,
+      "name": "Iron Bolt Quiver III",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弩用矢\\弩用矢掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 8553,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1978,
+      "id_sub_type": 1953,
+      "name": "Triple Bladed Bolt Quiver I",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弩用矢\\弩用矢掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 8554,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1979,
+      "id_sub_type": 1953,
+      "name": "Triple Bladed Bolt Quiver II",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弩用矢\\弩用矢掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 8557,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1980,
+      "id_sub_type": 1953,
+      "name": "Triple Bladed Bolt Quiver III",
+      "file_matter": "Models\\Matters\\物品\\弹药\\弩用矢\\弩用矢掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\箭袋.dds",
+      "id_projectile": 8562,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1981,
+      "id_sub_type": 1954,
+      "name": "Iron Ore Shot Clip I",
+      "file_matter": "Models\\Matters\\物品\\弹药\\火枪子弹\\火枪子弹掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\子弹袋.dds",
+      "id_projectile": 1041,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1982,
+      "id_sub_type": 1954,
+      "name": "Iron Ore Shot Clip II",
+      "file_matter": "Models\\Matters\\物品\\弹药\\火枪子弹\\火枪子弹掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\子弹袋.dds",
+      "id_projectile": 1042,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1983,
+      "id_sub_type": 1954,
+      "name": "Iron Ore Shot Clip III",
+      "file_matter": "Models\\Matters\\物品\\弹药\\火枪子弹\\火枪子弹掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\子弹袋.dds",
+      "id_projectile": 1946,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1985,
+      "id_sub_type": 1954,
+      "name": "Lead Shot Clip I",
+      "file_matter": "Models\\Matters\\物品\\弹药\\火枪子弹\\火枪子弹掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\子弹袋.dds",
+      "id_projectile": 8060,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1986,
+      "id_sub_type": 1954,
+      "name": "Lead Shot Clip II",
+      "file_matter": "Models\\Matters\\物品\\弹药\\火枪子弹\\火枪子弹掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\子弹袋.dds",
+      "id_projectile": 8061,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1987,
+      "id_sub_type": 1954,
+      "name": "Lead Shot Clip III",
+      "file_matter": "Models\\Matters\\物品\\弹药\\火枪子弹\\火枪子弹掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\子弹袋.dds",
+      "id_projectile": 8555,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1988,
+      "id_sub_type": 1954,
+      "name": "Explosive Shot Clip I",
+      "file_matter": "Models\\Matters\\物品\\弹药\\火枪子弹\\火枪子弹掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\子弹袋.dds",
+      "id_projectile": 8556,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1989,
+      "id_sub_type": 1954,
+      "name": "Explosive Shot Clip II",
+      "file_matter": "Models\\Matters\\物品\\弹药\\火枪子弹\\火枪子弹掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\子弹袋.dds",
+      "id_projectile": 8558,
+      "num_min": 50,
+      "num_max": 150
+    },
+    {
+      "id": 1990,
+      "id_sub_type": 1954,
+      "name": "Explosive Shot Clip III",
+      "file_matter": "Models\\Matters\\物品\\弹药\\火枪子弹\\火枪子弹掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\子弹袋.dds",
+      "id_projectile": 8564,
+      "num_min": 50,
+      "num_max": 150
+    }
+  ]
+}

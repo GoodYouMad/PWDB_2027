@@ -1,0 +1,42 @@
+{
+  "list_index": 109,
+  "list_name": "DESTROYING_ESSENCE",
+  "list_type": 109,
+  "item_count": 1,
+  "item_size": 344,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 12332,
+      "name": "Destroying bound equipment",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\红灵片.dds",
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 1,
+      "proc_type": 16447
+    }
+  ]
+}

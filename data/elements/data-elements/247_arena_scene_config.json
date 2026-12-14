@@ -1,0 +1,96 @@
+{
+  "list_index": 247,
+  "list_name": "ARENA_SCENE_CONFIG",
+  "list_type": 247,
+  "item_count": 5,
+  "item_size": 108,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "area_id",
+    "trans_pos_1_1",
+    "trans_pos_1_2",
+    "trans_pos_1_3",
+    "trans_pos_2_1",
+    "trans_pos_2_2",
+    "trans_pos_2_3",
+    "teammate_max_count",
+    "require_level",
+    "unk1"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "float",
+    "float",
+    "float",
+    "float",
+    "float",
+    "float",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 2359,
+      "name": "竞技场场景测试配置表"
+    },
+    {
+      "id": 2388,
+      "name": "场景2",
+      "area_id": 179,
+      "trans_pos_1_1": -306.4519958496094,
+      "trans_pos_1_2": 47.0,
+      "trans_pos_1_3": 271.3659973144531,
+      "trans_pos_2_1": -306.3550109863281,
+      "trans_pos_2_2": 47.0,
+      "trans_pos_2_3": 352.4179992675781,
+      "teammate_max_count": 5,
+      "require_level": 100
+    },
+    {
+      "id": 2574,
+      "name": "场景3",
+      "area_id": 187,
+      "trans_pos_1_1": 162.8000030517578,
+      "trans_pos_1_2": 33.0,
+      "trans_pos_1_3": -13.0,
+      "trans_pos_2_1": 23.5,
+      "trans_pos_2_2": 34.0,
+      "trans_pos_2_3": -12.399999618530273,
+      "teammate_max_count": 5,
+      "require_level": 100
+    },
+    {
+      "id": 2575,
+      "name": "场景4",
+      "area_id": 188,
+      "trans_pos_1_1": -67.9000015258789,
+      "trans_pos_1_2": 68.0,
+      "trans_pos_1_3": 41.0,
+      "trans_pos_2_1": 58.900001525878906,
+      "trans_pos_2_2": 68.0,
+      "trans_pos_2_3": 35.79999923706055,
+      "teammate_max_count": 5,
+      "require_level": 100,
+      "unk1": 1
+    },
+    {
+      "id": 2576,
+      "name": "场景5",
+      "area_id": 189,
+      "trans_pos_1_1": 89.4000015258789,
+      "trans_pos_1_2": 35.20000076293945,
+      "trans_pos_1_3": 108.69999694824219,
+      "trans_pos_2_1": -53.29999923706055,
+      "trans_pos_2_2": 35.20000076293945,
+      "trans_pos_2_3": 108.5999984741211,
+      "teammate_max_count": 5,
+      "require_level": 100,
+      "unk1": 1
+    }
+  ]
+}

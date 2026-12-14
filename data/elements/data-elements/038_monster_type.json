@@ -1,0 +1,2699 @@
+{
+  "list_index": 38,
+  "list_name": "MONSTER_TYPE",
+  "list_type": 38,
+  "item_count": 283,
+  "item_size": 196,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "addons_1_id_addon",
+    "addons_1_probability_addon",
+    "addons_2_id_addon",
+    "addons_2_probability_addon",
+    "addons_3_id_addon",
+    "addons_3_probability_addon",
+    "addons_4_id_addon",
+    "addons_4_probability_addon",
+    "addons_5_id_addon",
+    "addons_5_probability_addon",
+    "addons_6_id_addon",
+    "addons_6_probability_addon",
+    "addons_7_id_addon",
+    "addons_7_probability_addon",
+    "addons_8_id_addon",
+    "addons_8_probability_addon",
+    "addons_9_id_addon",
+    "addons_9_probability_addon",
+    "addons_10_id_addon",
+    "addons_10_probability_addon",
+    "addons_11_id_addon",
+    "addons_11_probability_addon",
+    "addons_12_id_addon",
+    "addons_12_probability_addon",
+    "addons_13_id_addon",
+    "addons_13_probability_addon",
+    "addons_14_id_addon",
+    "addons_14_probability_addon",
+    "addons_15_id_addon",
+    "addons_15_probability_addon",
+    "addons_16_id_addon",
+    "addons_16_probability_addon"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float"
+  ],
+  "items": [
+    {
+      "id": 14,
+      "name": "Taurox Marauder",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 15,
+      "name": "N/A节肢其它",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 863,
+      "name": "N/A鼠妖",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 864,
+      "name": "N/A狼妖",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 865,
+      "name": "N/A狮妖",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 866,
+      "name": "N/A虎妖",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 867,
+      "name": "N/A漂浮灵",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 868,
+      "name": "N/A地行灵",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 869,
+      "name": "N/A骷髅",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 870,
+      "name": "N/A僵尸",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 871,
+      "name": "Metal",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 872,
+      "name": "N/A木元素",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 873,
+      "name": "N/A水元素",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 874,
+      "name": "N/A火元素",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 875,
+      "name": "N/A土元素",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 876,
+      "name": "N/A蛮族战士",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 877,
+      "name": "N/A蛮巫",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 878,
+      "name": "N/A地洞怪",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 879,
+      "name": "Wolf",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 880,
+      "name": "N/A虎",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 881,
+      "name": "N/A土隐怪",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 882,
+      "name": "N/A豪猪",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 883,
+      "name": "N/A古生物",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 884,
+      "name": "Spider",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 885,
+      "name": "Sand Scorpion",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 886,
+      "name": "N/A蚂蚁",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 887,
+      "name": "N/A蜜蜂",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 888,
+      "name": "N/A蠕虫",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 889,
+      "name": "Snake",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 890,
+      "name": "N/A鱼类",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 891,
+      "name": "N/A水生其它",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 892,
+      "name": "N/A物品妖",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 893,
+      "name": "N/A仙兽",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2044,
+      "name": "N/A地洞怪物理弓箭类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2046,
+      "name": "N/A地洞怪肉搏远程类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2047,
+      "name": "N/A地行灵肉搏远程类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2048,
+      "name": "N/A古生物肉搏远程类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2049,
+      "name": "N/A豪猪物理弓箭类",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2050,
+      "name": "N/A虎妖物理弓箭类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2051,
+      "name": "N/A虎妖肉搏远程类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2053,
+      "name": "N/A火元素肉搏远程类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2054,
+      "name": "N/A僵尸肉搏远程类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2055,
+      "name": "N/A节肢其它肉搏远程类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2056,
+      "name": "N/A金元素肉搏远程类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2057,
+      "name": "N/A狼肉搏远程类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2058,
+      "name": "N/A狼妖物理弓箭类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2059,
+      "name": "N/A狼妖肉搏远程类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2060,
+      "name": "N/A蚂蚁肉搏远程类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2061,
+      "name": "N/A蛮巫魔法类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2062,
+      "name": "N/A蛮族战士物理弓箭类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2063,
+      "name": "N/A蜜蜂肉搏远程类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2064,
+      "name": "N/A木元素物理弓箭类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2065,
+      "name": "N/A木元素肉搏远程类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2066,
+      "name": "N/A牛妖物理弓箭类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2067,
+      "name": "N/A牛妖肉搏远程类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2068,
+      "name": "N/A漂浮灵肉搏远程类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2069,
+      "name": "N/A蠕虫肉搏远程类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2070,
+      "name": "N/A蛇肉搏远程类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2071,
+      "name": "N/A狮妖物理弓箭类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2072,
+      "name": "N/A狮妖肉搏远程类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2073,
+      "name": "N/A鼠妖肉搏远程类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2074,
+      "name": "N/A鼠妖物理弓箭类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2075,
+      "name": "N/A水生其它肉搏远程类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2076,
+      "name": "N/A水元素肉搏远程类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2077,
+      "name": "N/A土元素肉搏远程类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2078,
+      "name": "N/A物品妖肉搏远程类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2079,
+      "name": "N/A仙兽肉搏远程类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2080,
+      "name": "N/A鱼类肉搏远程类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2081,
+      "name": "N/A蜘蛛肉搏远程类",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2083,
+      "name": "N/A骷髅魔法类",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2084,
+      "name": "N/A骷髅物理弓箭类",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2085,
+      "name": "N/A骷髅肉搏远程类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 2110,
+      "name": "N/ANPC属性本体怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 2868,
+      "name": "N/A测试怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 4078,
+      "name": "N/A场景活物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 4214,
+      "name": "N/A堡垒怪",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.05000000074505806,
+      "addons_3_id_addon": 509,
+      "addons_3_probability_addon": 0.05000000074505806,
+      "addons_4_id_addon": 505,
+      "addons_4_probability_addon": 0.05000000074505806,
+      "addons_5_id_addon": 511,
+      "addons_5_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 6904,
+      "name": "N/ABoss市场活动所需",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 8196,
+      "name": "N/A200511boss",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 8248,
+      "name": "N/A精英怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 8657,
+      "name": "N/A200511副本",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 8758,
+      "name": "N/A仙魔怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 8759,
+      "name": "N/A仙魔怪肉搏远程类",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 9110,
+      "name": "N/A仙魔怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 10016,
+      "name": "Territory War Info",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 10291,
+      "name": "N/A乐趣boss",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 10303,
+      "name": "N/A守城怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 13207,
+      "name": "N/A国际版本副本控制新加",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 13372,
+      "name": "N/A攻城怪物普通",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 13534,
+      "name": "N/A攻城怪物BOSS",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 13773,
+      "name": "The Lunar Glade",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 13774,
+      "name": "Frostcovered City",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 13775,
+      "name": "Newly Added Meat level 60-70",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.03999999910593033,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 14531,
+      "name": "N/A黄昏圣殿小怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 14702,
+      "name": "N/A黄昏圣殿BOSS",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 15807,
+      "name": "N/A神月谷小怪",
+      "addons_1_id_addon": 505,
+      "addons_1_probability_addon": 0.05000000074505806,
+      "addons_2_id_addon": 506,
+      "addons_2_probability_addon": 0.05000000074505806,
+      "addons_3_id_addon": 507,
+      "addons_3_probability_addon": 0.10000000149011612,
+      "addons_4_id_addon": 508,
+      "addons_4_probability_addon": 0.10000000149011612,
+      "addons_5_id_addon": 509,
+      "addons_5_probability_addon": 0.10000000149011612,
+      "addons_6_id_addon": 510,
+      "addons_6_probability_addon": 0.10000000149011612,
+      "addons_7_id_addon": 511,
+      "addons_7_probability_addon": 0.05000000074505806,
+      "addons_8_probability_addon": 0.44999998807907104
+    },
+    {
+      "id": 15808,
+      "name": "Boss of The Lunar Glade",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 15809,
+      "name": "N/A神月谷特殊怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 15893,
+      "name": "N/A覆霜城小怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 15894,
+      "name": "N/A覆霜城boss",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 16913,
+      "name": "N/A动物农场1波",
+      "addons_1_id_addon": 510,
+      "addons_1_probability_addon": 0.25,
+      "addons_2_id_addon": 511,
+      "addons_2_probability_addon": 0.05000000074505806,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.15000000596046448,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.05000000074505806,
+      "addons_5_probability_addon": 0.5
+    },
+    {
+      "id": 16914,
+      "name": "N/A动物农场2波",
+      "addons_1_probability_addon": 0.380952388048172,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.2857142984867096,
+      "addons_3_id_addon": 503,
+      "addons_3_probability_addon": 0.0476190485060215,
+      "addons_4_id_addon": 511,
+      "addons_4_probability_addon": 0.0476190485060215,
+      "addons_5_id_addon": 505,
+      "addons_5_probability_addon": 0.190476194024086,
+      "addons_6_id_addon": 506,
+      "addons_6_probability_addon": 0.0476190485060215
+    },
+    {
+      "id": 16915,
+      "name": "N/A动物农场3波",
+      "addons_1_probability_addon": 0.30000001192092896,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.4000000059604645,
+      "addons_3_id_addon": 503,
+      "addons_3_probability_addon": 0.05000000074505806,
+      "addons_4_id_addon": 511,
+      "addons_4_probability_addon": 0.05000000074505806,
+      "addons_5_id_addon": 505,
+      "addons_5_probability_addon": 0.15000000596046448,
+      "addons_6_id_addon": 506,
+      "addons_6_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16916,
+      "name": "N/A动物农场4波",
+      "addons_1_probability_addon": 0.20000000298023224,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.5,
+      "addons_3_id_addon": 503,
+      "addons_3_probability_addon": 0.10000000149011612,
+      "addons_4_id_addon": 508,
+      "addons_4_probability_addon": 0.05000000074505806,
+      "addons_5_id_addon": 511,
+      "addons_5_probability_addon": 0.05000000074505806,
+      "addons_6_id_addon": 505,
+      "addons_6_probability_addon": 0.05000000074505806,
+      "addons_7_id_addon": 506,
+      "addons_7_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16917,
+      "name": "N/A动物农场5波",
+      "addons_1_probability_addon": 0.10000000149011612,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.5,
+      "addons_3_id_addon": 503,
+      "addons_3_probability_addon": 0.15000000596046448,
+      "addons_4_id_addon": 507,
+      "addons_4_probability_addon": 0.10000000149011612,
+      "addons_5_id_addon": 511,
+      "addons_5_probability_addon": 0.05000000074505806,
+      "addons_6_id_addon": 505,
+      "addons_6_probability_addon": 0.05000000074505806,
+      "addons_7_id_addon": 506,
+      "addons_7_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16918,
+      "name": "N/A副本1波",
+      "addons_1_probability_addon": 0.5,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.25,
+      "addons_3_id_addon": 511,
+      "addons_3_probability_addon": 0.05000000074505806,
+      "addons_4_id_addon": 505,
+      "addons_4_probability_addon": 0.15000000596046448,
+      "addons_5_id_addon": 506,
+      "addons_5_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16919,
+      "name": "N/A副本2波",
+      "addons_1_probability_addon": 0.4000000059604645,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.30000001192092896,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.20000000298023224,
+      "addons_4_id_addon": 511,
+      "addons_4_probability_addon": 0.05000000074505806,
+      "addons_5_id_addon": 506,
+      "addons_5_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16920,
+      "name": "N/A副本3波",
+      "addons_1_probability_addon": 0.30000001192092896,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.4000000059604645,
+      "addons_3_id_addon": 503,
+      "addons_3_probability_addon": 0.05000000074505806,
+      "addons_4_id_addon": 511,
+      "addons_4_probability_addon": 0.05000000074505806,
+      "addons_5_id_addon": 505,
+      "addons_5_probability_addon": 0.15000000596046448,
+      "addons_6_id_addon": 506,
+      "addons_6_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16921,
+      "name": "N/A副本4波",
+      "addons_1_probability_addon": 0.20000000298023224,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.5,
+      "addons_3_id_addon": 503,
+      "addons_3_probability_addon": 0.10000000149011612,
+      "addons_4_id_addon": 508,
+      "addons_4_probability_addon": 0.05000000074505806,
+      "addons_5_id_addon": 511,
+      "addons_5_probability_addon": 0.05000000074505806,
+      "addons_6_id_addon": 505,
+      "addons_6_probability_addon": 0.05000000074505806,
+      "addons_7_id_addon": 506,
+      "addons_7_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16922,
+      "name": "N/A副本5波",
+      "addons_1_probability_addon": 0.10000000149011612,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.5,
+      "addons_3_id_addon": 503,
+      "addons_3_probability_addon": 0.15000000596046448,
+      "addons_4_id_addon": 507,
+      "addons_4_probability_addon": 0.10000000149011612,
+      "addons_5_id_addon": 511,
+      "addons_5_probability_addon": 0.05000000074505806,
+      "addons_6_id_addon": 505,
+      "addons_6_probability_addon": 0.05000000074505806,
+      "addons_7_id_addon": 506,
+      "addons_7_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16923,
+      "name": "N/A元素1波",
+      "addons_1_probability_addon": 0.5,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.25,
+      "addons_3_id_addon": 511,
+      "addons_3_probability_addon": 0.05000000074505806,
+      "addons_4_id_addon": 505,
+      "addons_4_probability_addon": 0.15000000596046448,
+      "addons_5_id_addon": 506,
+      "addons_5_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16924,
+      "name": "N/A元素2波",
+      "addons_1_probability_addon": 0.4000000059604645,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.30000001192092896,
+      "addons_3_id_addon": 511,
+      "addons_3_probability_addon": 0.05000000074505806,
+      "addons_4_id_addon": 505,
+      "addons_4_probability_addon": 0.20000000298023224,
+      "addons_5_id_addon": 506,
+      "addons_5_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16925,
+      "name": "N/A元素3波",
+      "addons_1_probability_addon": 0.30000001192092896,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.4000000059604645,
+      "addons_3_id_addon": 503,
+      "addons_3_probability_addon": 0.05000000074505806,
+      "addons_4_id_addon": 511,
+      "addons_4_probability_addon": 0.05000000074505806,
+      "addons_5_id_addon": 505,
+      "addons_5_probability_addon": 0.15000000596046448,
+      "addons_6_id_addon": 506,
+      "addons_6_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16926,
+      "name": "N/A元素4波",
+      "addons_1_probability_addon": 0.20000000298023224,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.5,
+      "addons_3_id_addon": 503,
+      "addons_3_probability_addon": 0.10000000149011612,
+      "addons_4_id_addon": 508,
+      "addons_4_probability_addon": 0.05000000074505806,
+      "addons_5_id_addon": 511,
+      "addons_5_probability_addon": 0.05000000074505806,
+      "addons_6_id_addon": 505,
+      "addons_6_probability_addon": 0.05000000074505806,
+      "addons_7_id_addon": 506,
+      "addons_7_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16927,
+      "name": "N/A元素5波",
+      "addons_1_probability_addon": 0.10000000149011612,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.5,
+      "addons_3_id_addon": 503,
+      "addons_3_probability_addon": 0.15000000596046448,
+      "addons_4_id_addon": 507,
+      "addons_4_probability_addon": 0.10000000149011612,
+      "addons_5_id_addon": 511,
+      "addons_5_probability_addon": 0.05000000074505806,
+      "addons_6_id_addon": 505,
+      "addons_6_probability_addon": 0.05000000074505806,
+      "addons_7_id_addon": 506,
+      "addons_7_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16928,
+      "name": "N/A军团1波",
+      "addons_1_probability_addon": 0.5,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.25,
+      "addons_3_id_addon": 511,
+      "addons_3_probability_addon": 0.05000000074505806,
+      "addons_4_id_addon": 505,
+      "addons_4_probability_addon": 0.15000000596046448,
+      "addons_5_id_addon": 506,
+      "addons_5_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16929,
+      "name": "N/A军团2波",
+      "addons_1_probability_addon": 0.4000000059604645,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.30000001192092896,
+      "addons_3_id_addon": 511,
+      "addons_3_probability_addon": 0.05000000074505806,
+      "addons_4_id_addon": 505,
+      "addons_4_probability_addon": 0.20000000298023224,
+      "addons_5_id_addon": 506,
+      "addons_5_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16930,
+      "name": "N/A军团3波",
+      "addons_1_probability_addon": 0.30000001192092896,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.4000000059604645,
+      "addons_3_id_addon": 503,
+      "addons_3_probability_addon": 0.05000000074505806,
+      "addons_4_id_addon": 511,
+      "addons_4_probability_addon": 0.05000000074505806,
+      "addons_5_id_addon": 505,
+      "addons_5_probability_addon": 0.15000000596046448,
+      "addons_6_id_addon": 506,
+      "addons_6_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16931,
+      "name": "N/A军团4波",
+      "addons_1_probability_addon": 0.20000000298023224,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.5,
+      "addons_3_id_addon": 503,
+      "addons_3_probability_addon": 0.10000000149011612,
+      "addons_4_id_addon": 508,
+      "addons_4_probability_addon": 0.05000000074505806,
+      "addons_5_id_addon": 511,
+      "addons_5_probability_addon": 0.05000000074505806,
+      "addons_6_id_addon": 505,
+      "addons_6_probability_addon": 0.05000000074505806,
+      "addons_7_id_addon": 506,
+      "addons_7_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 16932,
+      "name": "N/A军团5波",
+      "addons_1_probability_addon": 0.10000000149011612,
+      "addons_2_id_addon": 510,
+      "addons_2_probability_addon": 0.5,
+      "addons_3_id_addon": 503,
+      "addons_3_probability_addon": 0.15000000596046448,
+      "addons_4_id_addon": 507,
+      "addons_4_probability_addon": 0.10000000149011612,
+      "addons_5_id_addon": 511,
+      "addons_5_probability_addon": 0.05000000074505806,
+      "addons_6_id_addon": 505,
+      "addons_6_probability_addon": 0.05000000074505806,
+      "addons_7_id_addon": 506,
+      "addons_7_probability_addon": 0.05000000074505806
+    },
+    {
+      "id": 17056,
+      "name": "N/A动物农场特定怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 17081,
+      "name": "N/A元素特定怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 17324,
+      "name": "N/A07生存关卡boss",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 17573,
+      "name": "N/A07生存挂控制器透明怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 17734,
+      "name": "N/A07生存增益型援军",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 17779,
+      "name": "N/A07生存攻击型援军",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 18005,
+      "name": "N/A07生存挂掉落怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 18320,
+      "name": "N/A07年度赛马",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 18701,
+      "name": "N/A07蜂巢密室常规怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 18803,
+      "name": "N/A07蜂巢密室特殊怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 19038,
+      "name": "N/A08新年活动相关怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 19324,
+      "name": "N/A例行活动_比武大会",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 19442,
+      "name": "N/A资料版新加世界队伍BOSS",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 19443,
+      "name": "N/A资料版新加副本卡片BOSS",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 19654,
+      "name": "N/A资料版新加世界普通怪",
+      "addons_1_probability_addon": 0.7200000286102295,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 509,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 510,
+      "addons_7_probability_addon": 0.03999999910593033,
+      "addons_8_id_addon": 511,
+      "addons_8_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 20801,
+      "name": "N/A资料版新加任务怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 21102,
+      "name": "N/A08例行活动_大逃杀",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 21208,
+      "name": "N/A计分副本新加怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 21244,
+      "name": "About Arena... ",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 21513,
+      "name": "N/A08中秋活动怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 21521,
+      "name": "N/A08例行活动_新冥兽城",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 22205,
+      "name": "N/A08例行活动_心之花",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 22376,
+      "name": "N/A男女对对碰活动怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 22527,
+      "name": "Arena Room",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 22987,
+      "name": "N/A例行活动_每日竞选",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 23600,
+      "name": "N/A完美国际时间策略怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 23623,
+      "name": "09 Valentine's Day Event",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 24538,
+      "name": "WarsongCity|战歌之城副本普通怪",
+      "addons_1_id_addon": 505,
+      "addons_1_probability_addon": 0.05000000074505806,
+      "addons_2_id_addon": 506,
+      "addons_2_probability_addon": 0.05000000074505806,
+      "addons_3_id_addon": 507,
+      "addons_3_probability_addon": 0.10000000149011612,
+      "addons_4_id_addon": 508,
+      "addons_4_probability_addon": 0.10000000149011612,
+      "addons_5_id_addon": 509,
+      "addons_5_probability_addon": 0.10000000149011612,
+      "addons_6_id_addon": 510,
+      "addons_6_probability_addon": 0.10000000149011612,
+      "addons_7_id_addon": 511,
+      "addons_7_probability_addon": 0.05000000074505806,
+      "addons_8_probability_addon": 0.44999998807907104
+    },
+    {
+      "id": 24539,
+      "name": "WarsongCity|战歌之城副本BOSS怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 24783,
+      "name": "2009 Frostcovered City",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 25049,
+      "name": "Tideborn|09新职业资料片怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 25078,
+      "name": "Tideborn|09新职业资料片普通怪物",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 506,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 507,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 508,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 509,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 511,
+      "addons_7_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 25110,
+      "name": "N/A09新职业资料片特殊透明怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 25275,
+      "name": "09国庆|2009国庆活动",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 25585,
+      "name": "N/A2009神威狱",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 25735,
+      "name": "N/A09人鱼传说怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 25867,
+      "name": "N/AN/A09新职业资料片残云岛怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 26714,
+      "name": "N/AN/A09夫妻任务怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 26829,
+      "name": "N/AN/A09海底寻宝",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 27357,
+      "name": "Festival Monster",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 27596,
+      "name": "N/A新神月谷透明怪1（开冥月谷相关）",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 27715,
+      "name": "N/A2010新年怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 28013,
+      "name": "N/A2010Sage Demon PQ",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 28076,
+      "name": "Forest Ruins New Template",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 28357,
+      "name": "Wedding Scene Monster",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 28757,
+      "name": "N/A2010灵族怪物",
+      "addons_1_probability_addon": 0.7599999904632568,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 506,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 507,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 508,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 509,
+      "addons_6_probability_addon": 0.03999999910593033,
+      "addons_7_id_addon": 511,
+      "addons_7_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 29721,
+      "name": "N/A基地设施相关怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 30510,
+      "name": "N/A2010灵族boss",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 30633,
+      "name": "N/A2010灵族任务精英怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 30787,
+      "name": "N/A2010灵族线上活动",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 31211,
+      "name": "N/A11年2月海外活动_突袭",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 31228,
+      "name": "N/A11年2月海外活动_突袭BOSS",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 31311,
+      "name": "N/A刷经验副本怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 31431,
+      "name": "N/A11年透明怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 31442,
+      "name": "Theater of Blood Monsters",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 31634,
+      "name": "N/A2011年帮派副本",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 31716,
+      "name": "N/A帮派副本怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 31717,
+      "name": "N/A帮派副本boss",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 31880,
+      "name": "Chinese Traditional Wedding",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 31936,
+      "name": "Nirvana Palace Boss",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 32163,
+      "name": "N/A测试专用怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 32176,
+      "name": "N/A帮派副本透明怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 33162,
+      "name": "Normal monster",
+      "addons_1_probability_addon": 0.7307692170143127,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03846153989434242,
+      "addons_3_id_addon": 506,
+      "addons_3_probability_addon": 0.03846153989434242,
+      "addons_4_id_addon": 507,
+      "addons_4_probability_addon": 0.03846153989434242,
+      "addons_5_id_addon": 508,
+      "addons_5_probability_addon": 0.03846153989434242,
+      "addons_6_id_addon": 509,
+      "addons_6_probability_addon": 0.03846153989434242,
+      "addons_7_id_addon": 510,
+      "addons_7_probability_addon": 0.03846153989434242,
+      "addons_8_id_addon": 511,
+      "addons_8_probability_addon": 0.03846153989434242
+    },
+    {
+      "id": 33163,
+      "name": "BOSS for Expansion 2011",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 33543,
+      "name": "Treasure Map Mob",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 35014,
+      "name": "Endless Universe 2012 EX Mode",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 35336,
+      "name": "N/A2012.6月版本怪物 JulyJTest011",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 35892,
+      "name": "N/A2012 任务用普通怪物Mo18",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 36430,
+      "name": "2012 New Anti-plugin WarS Mons.",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 36982,
+      "name": "2012 Realm War",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 37445,
+      "name": "N/A2012圣诞元旦春节活动",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 37616,
+      "name": "N/A2012年10人仙魔99副本普通怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 37617,
+      "name": "N/A2012年10人仙魔99副本boss",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 37910,
+      "name": "N/A2013妖精单人副本",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 37935,
+      "name": "2013 Valentine Event",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 38011,
+      "name": "2013 Spring Festival Events",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 38329,
+      "name": "2013 King Requirement Quest",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 38368,
+      "name": "2013 Holiday Event Monster",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 39029,
+      "name": "80-90 New Monsters",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 39391,
+      "name": "N/A2013年资料片前置任务",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 39439,
+      "name": "Related to Title Quest",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 39757,
+      "name": "2013 Hidden Dragon Den",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 40023,
+      "name": "N/A2013年89副本反外挂",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 40162,
+      "name": "2013 Reawakenng and Boundary",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 40244,
+      "name": "2013 Newbie Village",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 40763,
+      "name": "n/a穹世界怪物2013",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 40825,
+      "name": "n/a历史推进各场景透明怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 41258,
+      "name": "n/a2013年各类活动用怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 41260,
+      "name": "n/a2013转生境界卡牌功能怪物屋",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 41286,
+      "name": "n/a2013流银宫副本",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 41615,
+      "name": "n/a2013年资料片副本伏波堂",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 43124,
+      "name": "2014 Festival and Other Events",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 43328,
+      "name": "2014 Random Instance Boss",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 43329,
+      "name": "2014 Random Instance Elite Mob",
+      "addons_1_probability_addon": 0.20000000298023224,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.10000000149011612,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.10000000149011612,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.10000000149011612,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.10000000149011612,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.10000000149011612,
+      "addons_7_id_addon": 509,
+      "addons_7_probability_addon": 0.10000000149011612,
+      "addons_8_id_addon": 510,
+      "addons_8_probability_addon": 0.10000000149011612,
+      "addons_9_id_addon": 511,
+      "addons_9_probability_addon": 0.10000000149011612
+    },
+    {
+      "id": 43430,
+      "name": "2014 Faction PVP",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 43576,
+      "name": "2014 Random Instance Spprt Mob",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 44577,
+      "name": "N/A 全新手任务怪",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 45447,
+      "name": "Nightshade Mob",
+      "addons_1_probability_addon": 0.800000011920929,
+      "addons_2_id_addon": 503,
+      "addons_2_probability_addon": 0.03999999910593033,
+      "addons_3_id_addon": 505,
+      "addons_3_probability_addon": 0.03999999910593033,
+      "addons_4_id_addon": 506,
+      "addons_4_probability_addon": 0.03999999910593033,
+      "addons_5_id_addon": 507,
+      "addons_5_probability_addon": 0.03999999910593033,
+      "addons_6_id_addon": 508,
+      "addons_6_probability_addon": 0.03999999910593033
+    },
+    {
+      "id": 45817,
+      "name": "2014 Aug. Cultivation Inst. Mob",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 47083,
+      "name": "2015 Festival and Other Events",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 47578,
+      "name": "2015 Solo Tower Monster",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 47866,
+      "name": "Dragons' Conquest Monsters",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 48122,
+      "name": "n/a2015北美完美币怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 48267,
+      "name": "n/a2015幻海奇谭副本",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 48841,
+      "name": "n/a2015新比武怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 49324,
+      "name": "n/a2015家园相关怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 50305,
+      "name": "n/a2015北美节日及其他活动",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 50878,
+      "name": "2016 Festival and Other Events",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 51195,
+      "name": "2016 Oversea Festival and Event",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 53275,
+      "name": "n/a2016年白帝城怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 53457,
+      "name": "n/a2016曙光殿副本",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 54296,
+      "name": "2016 Vehicle",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 55485,
+      "name": "2017 Festival and Other Events",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 55686,
+      "name": "2017 Treasure Map Mob",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 55692,
+      "name": "2017 New Mob Siege",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 55972,
+      "name": "2017 Boat Racing Event",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 55975,
+      "name": "2017 Vehicle",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 56500,
+      "name": "2017 Wonderland Vehicle",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 56526,
+      "name": "2017 WL Mob",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 56539,
+      "name": "2017 Faction Base Reset",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 57218,
+      "name": "n/a2017帮派基地及宠物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 58130,
+      "name": "n/a2017圣诞节活动用怪",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 58221,
+      "name": "n/a2018冰妄地狱怪物",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 58225,
+      "name": "2018 Festival and Other Events",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 58835,
+      "name": "2018 Vehicle",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 58837,
+      "name": "2018 Royal Sky Monster",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 59718,
+      "name": "2018 New Twilight Part 1",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 60235,
+      "name": "2018 Master Student Instance",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 60319,
+      "name": "2018 New Twilight Part 2",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 61036,
+      "name": "2018 Spiritual Cultivation Mob",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 61268,
+      "name": "2018 Couple Instance",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 61372,
+      "name": "2018 Wedding",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 61859,
+      "name": "2019 Boundary 7 Mob",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 61971,
+      "name": "2019 Warmup XS Mob",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 61989,
+      "name": "2019 WC Battle Royale",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 62222,
+      "name": "2019 Oversea Event",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 62250,
+      "name": "2018 Festival and Other Events",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 62826,
+      "name": "2019 Northern Realm Monster",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 62863,
+      "name": "2019 NR Siege Monster",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 63309,
+      "name": "2019 WC Instance Monster",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 63315,
+      "name": "2019 Boundary 8 Mob",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 64612,
+      "name": "2020 Holiday Event Monster",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 65473,
+      "name": "Offline Process Control",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 65715,
+      "name": "2020 Random Instance",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 65756,
+      "name": "2020 New Battle Royal Monster",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 66683,
+      "name": "2020GC_MS_Mns",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 67531,
+      "name": "2020 CI Lib Quest",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 67694,
+      "name": "2020 Spiritual Cultivation",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 67886,
+      "name": "2020 Red Instance Monster",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 68163,
+      "name": "2020 Balanced Instance",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 68166,
+      "name": "2020 Anniversary",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 68296,
+      "name": "2020 Boundary 9 Monster",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 68894,
+      "name": "2020 WC Main Quest Instance",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 69524,
+      "name": "2021 Event Related",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 69570,
+      "name": "2021 Spring Festival Event",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 69723,
+      "name": "Boat Racing Event",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 69732,
+      "name": "Flower of Romance Festival",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 69924,
+      "name": "2021 New Territory War",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 70159,
+      "name": "2021 New Mob Siege",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 70228,
+      "name": "2021Wkr_MQ_Mob",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 70317,
+      "name": "2021Bbr_MQ_Mob",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 70581,
+      "name": "2021 Blm Main Mob",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 70794,
+      "name": "2021 Wizard Main Mob",
+      "addons_1_probability_addon": 1.0
+    },
+    {
+      "id": 70863,
+      "name": "2021 Tch Main Mob",
+      "addons_1_probability_addon": 1.0
+    }
+  ]
+}

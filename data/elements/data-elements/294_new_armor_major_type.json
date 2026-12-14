@@ -1,0 +1,42 @@
+{
+  "list_index": 294,
+  "list_name": "NEW_ARMOR_MAJOR_TYPE",
+  "list_type": 294,
+  "item_count": 6,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 59714,
+      "name": "New Armor Test"
+    },
+    {
+      "id": 59899,
+      "name": "01 Helm"
+    },
+    {
+      "id": 59900,
+      "name": "02 Jacket"
+    },
+    {
+      "id": 59901,
+      "name": "03 Pants"
+    },
+    {
+      "id": 59902,
+      "name": "04 Pants"
+    },
+    {
+      "id": 59903,
+      "name": "05 Bracers"
+    }
+  ]
+}

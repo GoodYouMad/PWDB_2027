@@ -1,0 +1,50 @@
+{
+  "list_index": 83,
+  "list_name": "FASHION_SUB_TYPE",
+  "list_type": 83,
+  "item_count": 6,
+  "item_size": 72,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "equip_fashion_mask"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 3937,
+      "name": "Body Fashion",
+      "equip_fashion_mask": 8192
+    },
+    {
+      "id": 3954,
+      "name": "Special Footwear",
+      "equip_fashion_mask": 32768
+    },
+    {
+      "id": 4188,
+      "name": "Arm Fashion",
+      "equip_fashion_mask": 65536
+    },
+    {
+      "id": 4270,
+      "name": "Legwear Fashion",
+      "equip_fashion_mask": 16384
+    },
+    {
+      "id": 26173,
+      "name": "Head",
+      "equip_fashion_mask": 33554432
+    },
+    {
+      "id": 37410,
+      "name": "Arms",
+      "equip_fashion_mask": 536870912
+    }
+  ]
+}

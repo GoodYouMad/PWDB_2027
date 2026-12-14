@@ -1,0 +1,61 @@
+{
+  "list_index": 361,
+  "list_name": "KID_UPGRADE_STAR_CONFIG",
+  "list_type": 361,
+  "item_count": 1,
+  "item_size": 120,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "unk1",
+    "unk2_1_unk3",
+    "unk2_1_unk4",
+    "unk2_2_unk3",
+    "unk2_2_unk4",
+    "unk2_3_unk3",
+    "unk2_3_unk4",
+    "unk2_4_unk3",
+    "unk2_4_unk4",
+    "unk2_5_unk3",
+    "unk2_5_unk4",
+    "unk2_6_unk3",
+    "unk2_6_unk4"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float",
+    "int",
+    "float"
+  ],
+  "items": [
+    {
+      "id": 6872,
+      "name": "测试升星配置表",
+      "unk1": 1.0,
+      "unk2_1_unk3": 1000,
+      "unk2_1_unk4": 1.2000000476837158,
+      "unk2_2_unk3": 2000,
+      "unk2_2_unk4": 1.440000057220459,
+      "unk2_3_unk3": 4000,
+      "unk2_3_unk4": 1.7300000190734863,
+      "unk2_4_unk3": 8000,
+      "unk2_4_unk4": 2.069999933242798,
+      "unk2_5_unk3": 16000,
+      "unk2_5_unk4": 2.490000009536743,
+      "unk2_6_unk3": 32000,
+      "unk2_6_unk4": 2.990000009536743
+    }
+  ]
+}

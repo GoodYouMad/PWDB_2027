@@ -1,0 +1,115 @@
+{
+  "list_index": 263,
+  "list_name": "NPC_LIB_PRODUCE_SERVICE",
+  "list_type": 263,
+  "item_count": 9,
+  "item_size": 132,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "id_goods_1",
+    "id_goods_2",
+    "id_goods_3",
+    "id_goods_4",
+    "id_goods_5",
+    "id_goods_6",
+    "id_goods_7",
+    "id_goods_8",
+    "id_goods_9",
+    "id_goods_10",
+    "id_goods_11",
+    "id_goods_12",
+    "id_goods_13",
+    "id_goods_14",
+    "id_goods_15",
+    "id_goods_16"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 55981,
+      "name": "Base to base crafting test",
+      "id_goods_1": 9781,
+      "id_goods_2": 9782,
+      "id_goods_3": 9781,
+      "id_goods_4": 9798,
+      "id_goods_5": 9799,
+      "id_goods_6": 11376,
+      "id_goods_7": 11377,
+      "id_goods_8": 11523,
+      "id_goods_9": 11524,
+      "id_goods_10": 11525,
+      "id_goods_11": 11526,
+      "id_goods_12": 11527,
+      "id_goods_13": 11528,
+      "id_goods_14": 11529
+    },
+    {
+      "id": 56232,
+      "name": "Low/high level benifit",
+      "id_goods_1": 9798,
+      "id_goods_2": 9799
+    },
+    {
+      "id": 60111,
+      "name": "n/a2018神秘商人库对库",
+      "id_goods_1": 10617
+    },
+    {
+      "id": 62670,
+      "name": "2019 CelMem Lib Gen",
+      "id_goods_1": 11183
+    },
+    {
+      "id": 66185,
+      "name": "2020 Fashion Crf Lib2Lib",
+      "id_goods_1": 11376,
+      "id_goods_2": 11377
+    },
+    {
+      "id": 67005,
+      "name": "2020 Flyer Lib2Lib",
+      "id_goods_1": 11524,
+      "id_goods_2": 11525,
+      "id_goods_3": 11526,
+      "id_goods_4": 11527,
+      "id_goods_5": 11528,
+      "id_goods_6": 11529
+    },
+    {
+      "id": 67006,
+      "name": "2020 Mount Lib2Lib",
+      "id_goods_1": 11523
+    },
+    {
+      "id": 67788,
+      "name": "Transmutation: CI Extract",
+      "id_goods_1": 11685
+    },
+    {
+      "id": 69190,
+      "name": "DRC Transmutation",
+      "id_goods_1": 11915
+    }
+  ]
+}

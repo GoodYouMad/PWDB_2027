@@ -1,0 +1,54 @@
+{
+  "list_index": 227,
+  "list_name": "HOME_FORMULAS_ITEM_MAJOR_TYPE",
+  "list_type": 227,
+  "item_count": 9,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 48872,
+      "name": "Residence"
+    },
+    {
+      "id": 48875,
+      "name": "Acquisition"
+    },
+    {
+      "id": 48877,
+      "name": "Basic"
+    },
+    {
+      "id": 48880,
+      "name": "Decoration"
+    },
+    {
+      "id": 48882,
+      "name": "Construction"
+    },
+    {
+      "id": 48884,
+      "name": "Handcraft"
+    },
+    {
+      "id": 48886,
+      "name": "Furnishing"
+    },
+    {
+      "id": 50277,
+      "name": "n/a配方物品用于测试"
+    },
+    {
+      "id": 50664,
+      "name": "Event Recipe Item"
+    }
+  ]
+}

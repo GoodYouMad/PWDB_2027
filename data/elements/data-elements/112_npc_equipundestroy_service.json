@@ -1,0 +1,26 @@
+{
+  "list_index": 112,
+  "list_name": "NPC_EQUIPUNDESTROY_SERVICE",
+  "list_type": 112,
+  "item_count": 1,
+  "item_size": 76,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "id_object_need",
+    "price"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 12334,
+      "name": "Cancel Item Destruction"
+    }
+  ]
+}

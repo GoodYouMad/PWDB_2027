@@ -1,0 +1,57 @@
+{
+  "list_index": 233,
+  "list_name": "LOTTORY_TICKET_COST_CONFIG",
+  "list_type": 233,
+  "item_count": 1,
+  "item_size": 116,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "require_item_id",
+    "require_item_count",
+    "cost_1",
+    "cost_2",
+    "cost_3",
+    "cost_4",
+    "cost_5",
+    "cost_6",
+    "cost_7",
+    "cost_8",
+    "cost_9",
+    "cost_10"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 2313,
+      "name": "彩票消耗配置表",
+      "require_item_id": 56274,
+      "require_item_count": 2,
+      "cost_2": 5,
+      "cost_3": 12,
+      "cost_4": 30,
+      "cost_5": 75,
+      "cost_6": 188,
+      "cost_7": 466,
+      "cost_8": 1166,
+      "cost_9": 2998,
+      "cost_10": 4198
+    }
+  ]
+}

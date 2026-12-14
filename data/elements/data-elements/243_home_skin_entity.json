@@ -1,0 +1,74 @@
+{
+  "list_index": 243,
+  "list_name": "HOME_SKIN_ENTITY",
+  "list_type": 243,
+  "item_count": 4,
+  "item_size": 736,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "desc",
+    "file_img",
+    "skin_id",
+    "area_id",
+    "is_display",
+    "data_start_1",
+    "data_start_2",
+    "data_start_3",
+    "show_priority"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "wstring:512",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 603,
+      "name": "Woodland Chateau",
+      "desc": "Vines and bamboo leaves hang from the walls of pale rocky cliffs. The trees and flowers glitter in the sunshine and are reflected in the river coming from the hills.",
+      "file_img": "surfaces\\version02\\系统\\家园\\家园皮肤\\1.dds",
+      "area_id": 180,
+      "is_display": 1
+    },
+    {
+      "id": 604,
+      "name": "Desert Pearl",
+      "desc": "In a boundless sea of sand and stone, the homestead is like a pearl--an oasis ripe with life and relief. The golden dunes in the distance roll on and on to the end of the horizon.",
+      "file_img": "surfaces\\version02\\系统\\家园\\家园皮肤\\3.tga",
+      "skin_id": 1,
+      "area_id": 181,
+      "is_display": 1,
+      "show_priority": 1
+    },
+    {
+      "id": 605,
+      "name": "The Lunar Glade",
+      "desc": "It seems that the homestead is built on a rainbow. Ethereal, yet very cozy.",
+      "file_img": "surfaces\\version02\\系统\\家园\\家园皮肤\\4.tga",
+      "skin_id": 2,
+      "area_id": 182,
+      "is_display": 1,
+      "show_priority": 2
+    },
+    {
+      "id": 606,
+      "name": "Paradise Island",
+      "desc": "The mountains in the background are eminent and green, the ocean blue and vast, and the clouds snuggle close to each other in the azure sky.",
+      "file_img": "surfaces\\version02\\系统\\家园\\家园皮肤\\2.tga",
+      "skin_id": 3,
+      "area_id": 183,
+      "is_display": 1,
+      "show_priority": 3
+    }
+  ]
+}

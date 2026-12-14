@@ -1,0 +1,30 @@
+{
+  "list_index": 318,
+  "list_name": "LOANS_PRODUCE_MAJOR_TYPE",
+  "list_type": 318,
+  "item_count": 3,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 11052,
+      "name": "Armor"
+    },
+    {
+      "id": 11053,
+      "name": "Weapon"
+    },
+    {
+      "id": 11537,
+      "name": "Armor"
+    }
+  ]
+}

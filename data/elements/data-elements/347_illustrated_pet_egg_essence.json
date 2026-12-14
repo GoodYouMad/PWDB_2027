@@ -1,0 +1,38 @@
+{
+  "list_index": 347,
+  "list_name": "ILLUSTRATED_PET_EGG_ESSENCE",
+  "list_type": 347,
+  "item_count": 1,
+  "item_size": 348,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "id_pet_egg",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 66153,
+      "name": "图鉴宠物测试蛋"
+    }
+  ]
+}

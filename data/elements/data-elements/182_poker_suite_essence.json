@@ -1,0 +1,428 @@
+{
+  "list_index": 182,
+  "list_name": "POKER_SUITE_ESSENCE",
+  "list_type": 182,
+  "item_count": 49,
+  "item_size": 96,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "promote_ratio",
+    "list_1",
+    "list_2",
+    "list_3",
+    "list_4",
+    "list_5",
+    "list_6"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "float",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 41067,
+      "name": "Five",
+      "promote_ratio": 1.0,
+      "list_1": 41084,
+      "list_2": 41085,
+      "list_3": 41772,
+      "list_4": 41773,
+      "list_5": 41774,
+      "list_6": 41775
+    },
+    {
+      "id": 42339,
+      "name": "Nuema Portal",
+      "promote_ratio": 1.0,
+      "list_1": 41784,
+      "list_2": 41785,
+      "list_3": 41786,
+      "list_4": 41787,
+      "list_5": 41831,
+      "list_6": 41832
+    },
+    {
+      "id": 42340,
+      "name": "Four Human Generals",
+      "promote_ratio": 0.6000000238418579,
+      "list_1": 41788,
+      "list_2": 41789,
+      "list_3": 41790,
+      "list_4": 41791
+    },
+    {
+      "id": 42341,
+      "name": "Dream of Three Generations",
+      "promote_ratio": 0.4000000059604645,
+      "list_1": 41792,
+      "list_2": 41793,
+      "list_3": 41794
+    },
+    {
+      "id": 42342,
+      "name": "Balance of Three Races",
+      "promote_ratio": 0.4000000059604645,
+      "list_1": 41795,
+      "list_2": 41796,
+      "list_3": 41797
+    },
+    {
+      "id": 42343,
+      "name": "World Watcher",
+      "promote_ratio": 0.20000000298023224,
+      "list_1": 41798,
+      "list_2": 41799
+    },
+    {
+      "id": 42344,
+      "name": "Twin Stars",
+      "promote_ratio": 0.20000000298023224,
+      "list_1": 41800,
+      "list_2": 41801
+    },
+    {
+      "id": 42345,
+      "name": "Four Winged Elf Lords",
+      "promote_ratio": 0.6000000238418579,
+      "list_1": 41802,
+      "list_2": 41803,
+      "list_3": 41804,
+      "list_4": 41805
+    },
+    {
+      "id": 42346,
+      "name": "Sin of the Fallen God",
+      "promote_ratio": 0.20000000298023224,
+      "list_1": 41806,
+      "list_2": 41807
+    },
+    {
+      "id": 42347,
+      "name": "Autumn Omen",
+      "promote_ratio": 0.20000000298023224,
+      "list_1": 41808,
+      "list_2": 41858
+    },
+    {
+      "id": 42348,
+      "name": "Inner Devil",
+      "promote_ratio": 0.6000000238418579,
+      "list_1": 41809,
+      "list_2": 41810,
+      "list_3": 41824,
+      "list_4": 41827
+    },
+    {
+      "id": 42349,
+      "name": "Lunaweaver",
+      "promote_ratio": 0.15000000596046448,
+      "list_1": 41960,
+      "list_2": 41962
+    },
+    {
+      "id": 42350,
+      "name": "Powerful Army",
+      "promote_ratio": 0.20000000298023224,
+      "list_1": 41813,
+      "list_2": 41877
+    },
+    {
+      "id": 42351,
+      "name": "Aria of Dawn",
+      "promote_ratio": 0.4000000059604645,
+      "list_1": 41814,
+      "list_2": 41817,
+      "list_3": 41818
+    },
+    {
+      "id": 42352,
+      "name": "Symphony of Fate",
+      "promote_ratio": 0.20000000298023224,
+      "list_1": 41815,
+      "list_2": 41816
+    },
+    {
+      "id": 42353,
+      "name": "Sacred Feather Wings",
+      "promote_ratio": 0.20000000298023224,
+      "list_1": 41819,
+      "list_2": 41820
+    },
+    {
+      "id": 42354,
+      "name": "Corona",
+      "promote_ratio": 0.20000000298023224,
+      "list_1": 41822,
+      "list_2": 41823
+    },
+    {
+      "id": 42355,
+      "name": "Lord of All Beasts",
+      "promote_ratio": 0.20000000298023224,
+      "list_1": 41825,
+      "list_2": 41826
+    },
+    {
+      "id": 42356,
+      "name": "Wiseman",
+      "promote_ratio": 0.20000000298023224,
+      "list_1": 41828,
+      "list_2": 41829
+    },
+    {
+      "id": 42357,
+      "name": "Warsong City",
+      "promote_ratio": 0.699999988079071,
+      "list_1": 41833,
+      "list_2": 41888,
+      "list_3": 41889,
+      "list_4": 41890,
+      "list_5": 41891,
+      "list_6": 41892
+    },
+    {
+      "id": 42358,
+      "name": "Celestial Tigers",
+      "promote_ratio": 0.20000000298023224,
+      "list_1": 41836,
+      "list_2": 41837
+    },
+    {
+      "id": 42359,
+      "name": "Dark Trio",
+      "promote_ratio": 0.3499999940395355,
+      "list_1": 41838,
+      "list_2": 41839,
+      "list_3": 41840
+    },
+    {
+      "id": 42360,
+      "name": "Three Venerators",
+      "promote_ratio": 0.3499999940395355,
+      "list_1": 41841,
+      "list_2": 41842,
+      "list_3": 41843
+    },
+    {
+      "id": 42361,
+      "name": "Devil Lord Soul",
+      "promote_ratio": 0.20000000298023224,
+      "list_1": 41844,
+      "list_2": 41853
+    },
+    {
+      "id": 42362,
+      "name": "Dimension",
+      "promote_ratio": 0.5,
+      "list_1": 41845,
+      "list_2": 41846,
+      "list_3": 41847,
+      "list_4": 41848
+    },
+    {
+      "id": 42363,
+      "name": "Skynet",
+      "promote_ratio": 0.5,
+      "list_1": 41849,
+      "list_2": 41850,
+      "list_3": 41851,
+      "list_4": 41852
+    },
+    {
+      "id": 42364,
+      "name": "Eternal Difference",
+      "promote_ratio": 0.20000000298023224,
+      "list_1": 41856,
+      "list_2": 41857
+    },
+    {
+      "id": 42365,
+      "name": "Corona",
+      "promote_ratio": 0.3499999940395355,
+      "list_1": 41859,
+      "list_2": 41942,
+      "list_3": 41945
+    },
+    {
+      "id": 42366,
+      "name": "Shroud",
+      "promote_ratio": 0.3499999940395355,
+      "list_1": 41860,
+      "list_2": 41943,
+      "list_3": 41946
+    },
+    {
+      "id": 42367,
+      "name": "Luminance",
+      "promote_ratio": 0.3499999940395355,
+      "list_1": 41861,
+      "list_2": 41944,
+      "list_3": 41947
+    },
+    {
+      "id": 42368,
+      "name": "Divine Furies",
+      "promote_ratio": 0.3499999940395355,
+      "list_1": 41862,
+      "list_2": 41863,
+      "list_3": 41864
+    },
+    {
+      "id": 42369,
+      "name": "Oath of Extinction",
+      "promote_ratio": 0.3499999940395355,
+      "list_1": 41865,
+      "list_2": 41866,
+      "list_3": 41867
+    },
+    {
+      "id": 42370,
+      "name": "Abaddon",
+      "promote_ratio": 0.6000000238418579,
+      "list_1": 41868,
+      "list_2": 41869,
+      "list_3": 41870,
+      "list_4": 41871,
+      "list_5": 41872
+    },
+    {
+      "id": 42371,
+      "name": "Seat of Torment",
+      "promote_ratio": 0.5,
+      "list_1": 41873,
+      "list_2": 41874,
+      "list_3": 41875,
+      "list_4": 41876
+    },
+    {
+      "id": 42372,
+      "name": "Dark Lords of Morai",
+      "promote_ratio": 0.699999988079071,
+      "list_1": 41878,
+      "list_2": 41879,
+      "list_3": 41880,
+      "list_4": 41881,
+      "list_5": 41882,
+      "list_6": 41883
+    },
+    {
+      "id": 42373,
+      "name": "Autumnal God",
+      "promote_ratio": 0.3499999940395355,
+      "list_1": 41885,
+      "list_2": 41886,
+      "list_3": 41887
+    },
+    {
+      "id": 42374,
+      "name": "Human",
+      "promote_ratio": 0.15000000596046448,
+      "list_1": 41893,
+      "list_2": 41894
+    },
+    {
+      "id": 42375,
+      "name": "Untamed",
+      "promote_ratio": 0.15000000596046448,
+      "list_1": 41895,
+      "list_2": 41896
+    },
+    {
+      "id": 42376,
+      "name": "Winged Elf",
+      "promote_ratio": 0.15000000596046448,
+      "list_1": 41897,
+      "list_2": 41898
+    },
+    {
+      "id": 42377,
+      "name": "T.born",
+      "promote_ratio": 0.15000000596046448,
+      "list_1": 41899,
+      "list_2": 41900
+    },
+    {
+      "id": 42378,
+      "name": "E.guard",
+      "promote_ratio": 0.15000000596046448,
+      "list_1": 41901,
+      "list_2": 41902
+    },
+    {
+      "id": 42379,
+      "name": "Earliest Trial",
+      "promote_ratio": 0.3499999940395355,
+      "list_1": 41906,
+      "list_2": 41907,
+      "list_3": 41908
+    },
+    {
+      "id": 42380,
+      "name": "Army Crowd",
+      "promote_ratio": 0.3499999940395355,
+      "list_1": 41912,
+      "list_2": 41913,
+      "list_3": 41914
+    },
+    {
+      "id": 42381,
+      "name": "Twin Lords of Hell",
+      "promote_ratio": 0.15000000596046448,
+      "list_1": 41918,
+      "list_2": 41919
+    },
+    {
+      "id": 42382,
+      "name": "Dust of History",
+      "promote_ratio": 0.15000000596046448,
+      "list_1": 41939,
+      "list_2": 41940
+    },
+    {
+      "id": 42383,
+      "name": "Golden Flower Silverleaf",
+      "promote_ratio": 0.15000000596046448,
+      "list_1": 41968,
+      "list_2": 41969
+    },
+    {
+      "id": 42384,
+      "name": "Wraith Lord",
+      "promote_ratio": 0.6000000238418579,
+      "list_1": 41972,
+      "list_2": 41973,
+      "list_3": 41974,
+      "list_4": 41975,
+      "list_5": 41976,
+      "list_6": 41977
+    },
+    {
+      "id": 42385,
+      "name": "Best Wishes",
+      "promote_ratio": 0.30000001192092896,
+      "list_1": 41978,
+      "list_2": 41979,
+      "list_3": 41980
+    },
+    {
+      "id": 46916,
+      "name": "Anniversary Adventure",
+      "promote_ratio": 0.6000000238418579,
+      "list_1": 46910,
+      "list_2": 46911,
+      "list_3": 46915,
+      "list_4": 46912,
+      "list_5": 46913,
+      "list_6": 46914
+    }
+  ]
+}

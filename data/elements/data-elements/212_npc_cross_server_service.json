@@ -1,0 +1,144 @@
+{
+  "list_index": 212,
+  "list_name": "NPC_CROSS_SERVER_SERVICE",
+  "list_type": 212,
+  "item_count": 12,
+  "item_size": 108,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "activity_type",
+    "player_count_limit",
+    "time_out",
+    "need_item_tid",
+    "need_item_count",
+    "cost_item",
+    "history_max_level_require",
+    "taoist_rank_require",
+    "realm_level_require",
+    "unk"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 47882,
+      "name": "跨服帮战",
+      "activity_type": 2,
+      "player_count_limit": 2000,
+      "time_out": 14400,
+      "history_max_level_require": 100
+    },
+    {
+      "id": 47891,
+      "name": "跨服国战",
+      "player_count_limit": 2000,
+      "time_out": 14400,
+      "history_max_level_require": 100,
+      "taoist_rank_require": 10
+    },
+    {
+      "id": 47892,
+      "name": "血战落日谷",
+      "activity_type": 1,
+      "player_count_limit": 1000,
+      "time_out": 18000,
+      "history_max_level_require": 100,
+      "taoist_rank_require": 10
+    },
+    {
+      "id": 48093,
+      "name": "测试用",
+      "activity_type": 6,
+      "player_count_limit": 500,
+      "time_out": 5000,
+      "history_max_level_require": 100,
+      "taoist_rank_require": 10,
+      "unk": 1
+    },
+    {
+      "id": 50273,
+      "name": "跨服比武进入跨服服务",
+      "activity_type": 3,
+      "player_count_limit": 2000,
+      "time_out": 7200,
+      "need_item_tid": 49493,
+      "need_item_count": 1,
+      "history_max_level_require": 100
+    },
+    {
+      "id": 51236,
+      "name": "GM跨服比武进入跨服服务",
+      "activity_type": 3,
+      "player_count_limit": 2000,
+      "time_out": 7200,
+      "need_item_tid": 51235,
+      "need_item_count": 1,
+      "history_max_level_require": 100
+    },
+    {
+      "id": 57582,
+      "name": "跨服约战",
+      "activity_type": 5,
+      "player_count_limit": 2000,
+      "time_out": 14400,
+      "history_max_level_require": 100
+    },
+    {
+      "id": 59538,
+      "name": "跨服帮战进入跨服服务（新）",
+      "activity_type": 2,
+      "player_count_limit": 2000,
+      "time_out": 14400,
+      "need_item_tid": 62275,
+      "need_item_count": 1,
+      "cost_item": 1,
+      "history_max_level_require": 100
+    },
+    {
+      "id": 62057,
+      "name": "跨服PK王国进入跨服服务",
+      "activity_type": 6,
+      "player_count_limit": 12000,
+      "time_out": 201600,
+      "history_max_level_require": 105,
+      "taoist_rank_require": 14,
+      "realm_level_require": 51,
+      "unk": 3
+    },
+    {
+      "id": 64546,
+      "name": "GM2019新北陆进入跨服服务",
+      "activity_type": 6,
+      "player_count_limit": 12000,
+      "time_out": 201600
+    },
+    {
+      "id": 69673,
+      "name": "落地赛跨服10V10",
+      "activity_type": 9,
+      "player_count_limit": 500,
+      "time_out": 5000000
+    },
+    {
+      "id": 69714,
+      "name": "落地赛跨服3V3",
+      "activity_type": 8,
+      "player_count_limit": 500,
+      "time_out": 500000
+    }
+  ]
+}

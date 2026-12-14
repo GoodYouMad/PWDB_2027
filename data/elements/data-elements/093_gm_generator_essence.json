@@ -1,0 +1,84 @@
+{
+  "list_index": 93,
+  "list_name": "GM_GENERATOR_ESSENCE",
+  "list_type": 93,
+  "item_count": 6,
+  "item_size": 344,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "id_type",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "id_object",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 6799,
+      "id_type": 6798,
+      "name": "Blahms",
+      "id_object": 1447,
+      "pile_num_max": 100
+    },
+    {
+      "id": 6921,
+      "id_type": 6800,
+      "name": "General Lovelace",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\幼纤嘴奇足的羽毛.dds",
+      "id_object": 6905,
+      "pile_num_max": 999
+    },
+    {
+      "id": 6922,
+      "id_type": 6800,
+      "name": "Scallywag Yayan General",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\幼纤嘴奇足的羽毛.dds",
+      "id_object": 6906,
+      "pile_num_max": 999
+    },
+    {
+      "id": 6923,
+      "id_type": 6800,
+      "name": "Ossaur Rider First Class",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\幼纤嘴奇足的羽毛.dds",
+      "id_object": 6907,
+      "pile_num_max": 999
+    },
+    {
+      "id": 6924,
+      "id_type": 6800,
+      "name": "Mother of the Pack",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\幼纤嘴奇足的羽毛.dds",
+      "id_object": 6908,
+      "pile_num_max": 999
+    },
+    {
+      "id": 6925,
+      "id_type": 6800,
+      "name": "Uncle Beetle",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "Surfaces\\图标\\通用物品\\幼纤嘴奇足的羽毛.dds",
+      "id_object": 6909,
+      "pile_num_max": 999
+    }
+  ]
+}

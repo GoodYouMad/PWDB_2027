@@ -1,0 +1,357 @@
+{
+  "list_index": 303,
+  "list_name": "QIHUN_COVER_ESSENCE",
+  "list_type": 303,
+  "item_count": 31,
+  "item_size": 348,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "item_id",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 59886,
+      "name": "Test Shell",
+      "item_id": 59761,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 99999
+    },
+    {
+      "id": 59964,
+      "name": "Slumbering Noble Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱绿色_黄昏版.ecm",
+      "file_icon": "沉睡的普通灵魂头部.dds",
+      "item_id": 59757,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999
+    },
+    {
+      "id": 59965,
+      "name": "Slumbering Noble Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱绿色_黄昏版.ecm",
+      "file_icon": "沉睡的普通灵魂上衣.dds",
+      "item_id": 59758,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999
+    },
+    {
+      "id": 59966,
+      "name": "Slumbering Noble Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱绿色_黄昏版.ecm",
+      "file_icon": "沉睡的普通灵魂裤子.dds",
+      "item_id": 59759,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999
+    },
+    {
+      "id": 59967,
+      "name": "Slumbering Noble Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱绿色_黄昏版.ecm",
+      "file_icon": "沉睡的普通灵魂鞋子.dds",
+      "item_id": 59760,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999
+    },
+    {
+      "id": 59968,
+      "name": "Slumbering Noble Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱绿色_黄昏版.ecm",
+      "file_icon": "沉睡的普通灵魂护腕.dds",
+      "item_id": 59761,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999
+    },
+    {
+      "id": 59969,
+      "name": "Slumbering Royal Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱橙色_黄昏版.ecm",
+      "file_icon": "沉睡的伟大灵魂头部.dds",
+      "item_id": 59762,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999
+    },
+    {
+      "id": 59970,
+      "name": "Slumbering Royal Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱橙色_黄昏版.ecm",
+      "file_icon": "沉睡的伟大灵魂上衣.dds",
+      "item_id": 59763,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999
+    },
+    {
+      "id": 59971,
+      "name": "Slumbering Royal Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱橙色_黄昏版.ecm",
+      "file_icon": "沉睡的伟大灵魂裤子.dds",
+      "item_id": 59764,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999
+    },
+    {
+      "id": 59972,
+      "name": "Slumbering Royal Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱橙色_黄昏版.ecm",
+      "file_icon": "沉睡的伟大灵魂鞋子.dds",
+      "item_id": 59765,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999
+    },
+    {
+      "id": 59973,
+      "name": "Slumbering Royal Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱橙色_黄昏版.ecm",
+      "file_icon": "沉睡的伟大灵魂护腕.dds",
+      "item_id": 59766,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999
+    },
+    {
+      "id": 59974,
+      "name": "Slumbering Sacred Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱红色_黄昏版.ecm",
+      "file_icon": "沉睡的王者灵魂头部.dds",
+      "item_id": 59767,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999
+    },
+    {
+      "id": 59975,
+      "name": "Slumbering Sacred Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱红色_黄昏版.ecm",
+      "file_icon": "沉睡的王者灵魂上衣.dds",
+      "item_id": 59768,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999
+    },
+    {
+      "id": 59976,
+      "name": "Slumbering Sacred Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱红色_黄昏版.ecm",
+      "file_icon": "沉睡的王者灵魂裤子.dds",
+      "item_id": 59769,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999
+    },
+    {
+      "id": 59977,
+      "name": "Slumbering Sacred Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱红色_黄昏版.ecm",
+      "file_icon": "沉睡的王者灵魂鞋子.dds",
+      "item_id": 59770,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999
+    },
+    {
+      "id": 59978,
+      "name": "Slumbering Sacred Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱红色_黄昏版.ecm",
+      "file_icon": "沉睡的王者灵魂护腕.dds",
+      "item_id": 59771,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999
+    },
+    {
+      "id": 62131,
+      "name": "Slumbering Sacred Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱红色_黄昏版.ecm",
+      "file_icon": "沉睡的王者灵魂头部.dds",
+      "item_id": 59767,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999,
+      "proc_type": 16403
+    },
+    {
+      "id": 62132,
+      "name": "Slumbering Sacred Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱红色_黄昏版.ecm",
+      "file_icon": "沉睡的王者灵魂上衣.dds",
+      "item_id": 59768,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999,
+      "proc_type": 16403
+    },
+    {
+      "id": 62133,
+      "name": "Slumbering Sacred Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱红色_黄昏版.ecm",
+      "file_icon": "沉睡的王者灵魂裤子.dds",
+      "item_id": 59769,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999,
+      "proc_type": 16403
+    },
+    {
+      "id": 62134,
+      "name": "Slumbering Sacred Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱红色_黄昏版.ecm",
+      "file_icon": "沉睡的王者灵魂鞋子.dds",
+      "item_id": 59770,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999,
+      "proc_type": 16403
+    },
+    {
+      "id": 62135,
+      "name": "Slumbering Sacred Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱红色_黄昏版.ecm",
+      "file_icon": "沉睡的王者灵魂护腕.dds",
+      "item_id": 59771,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999,
+      "proc_type": 16403
+    },
+    {
+      "id": 62466,
+      "name": "Slumbering Noble Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱绿色_黄昏版.ecm",
+      "file_icon": "沉睡的普通灵魂头部.dds",
+      "item_id": 59757,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999,
+      "proc_type": 16403
+    },
+    {
+      "id": 62467,
+      "name": "Slumbering Noble Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱绿色_黄昏版.ecm",
+      "file_icon": "沉睡的普通灵魂上衣.dds",
+      "item_id": 59758,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999,
+      "proc_type": 16403
+    },
+    {
+      "id": 62468,
+      "name": "Slumbering Noble Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱绿色_黄昏版.ecm",
+      "file_icon": "沉睡的普通灵魂裤子.dds",
+      "item_id": 59759,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999,
+      "proc_type": 16403
+    },
+    {
+      "id": 62469,
+      "name": "Slumbering Noble Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱绿色_黄昏版.ecm",
+      "file_icon": "沉睡的普通灵魂鞋子.dds",
+      "item_id": 59760,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999,
+      "proc_type": 16403
+    },
+    {
+      "id": 62470,
+      "name": "Slumbering Noble Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱绿色_黄昏版.ecm",
+      "file_icon": "沉睡的普通灵魂护腕.dds",
+      "item_id": 59761,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999,
+      "proc_type": 16403
+    },
+    {
+      "id": 62471,
+      "name": "Slumbering Royal Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱橙色_黄昏版.ecm",
+      "file_icon": "沉睡的伟大灵魂头部.dds",
+      "item_id": 59762,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999,
+      "proc_type": 16403
+    },
+    {
+      "id": 62472,
+      "name": "Slumbering Royal Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱橙色_黄昏版.ecm",
+      "file_icon": "沉睡的伟大灵魂上衣.dds",
+      "item_id": 59763,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999,
+      "proc_type": 16403
+    },
+    {
+      "id": 62473,
+      "name": "Slumbering Royal Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱橙色_黄昏版.ecm",
+      "file_icon": "沉睡的伟大灵魂裤子.dds",
+      "item_id": 59764,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999,
+      "proc_type": 16403
+    },
+    {
+      "id": 62474,
+      "name": "Slumbering Royal Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱橙色_黄昏版.ecm",
+      "file_icon": "沉睡的伟大灵魂鞋子.dds",
+      "item_id": 59765,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999,
+      "proc_type": 16403
+    },
+    {
+      "id": 62475,
+      "name": "Slumbering Royal Spirit",
+      "file_matter": "models\\matters\\物品\\宝箱掉落\\掉落宝箱橙色_黄昏版.ecm",
+      "file_icon": "沉睡的伟大灵魂护腕.dds",
+      "item_id": 59766,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 999999,
+      "proc_type": 16403
+    }
+  ]
+}

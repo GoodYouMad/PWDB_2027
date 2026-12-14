@@ -1,0 +1,24 @@
+{
+  "list_index": 324,
+  "list_name": "ARENA_TICKET_CONFIG",
+  "list_type": 324,
+  "item_count": 1,
+  "item_size": 72,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "unk"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 6101,
+      "name": "废弃不用"
+    }
+  ]
+}

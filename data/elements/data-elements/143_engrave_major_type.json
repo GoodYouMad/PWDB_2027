@@ -1,0 +1,38 @@
+{
+  "list_index": 143,
+  "list_name": "ENGRAVE_MAJOR_TYPE",
+  "list_type": 143,
+  "item_count": 5,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 4947,
+      "name": "Ring"
+    },
+    {
+      "id": 5875,
+      "name": "Amulet"
+    },
+    {
+      "id": 6225,
+      "name": "Used for Sale"
+    },
+    {
+      "id": 6970,
+      "name": "Weapons"
+    },
+    {
+      "id": 9462,
+      "name": "Tome"
+    }
+  ]
+}

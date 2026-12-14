@@ -1,0 +1,49 @@
+{
+  "list_index": 77,
+  "list_name": "FACE_FALING_ESSENCE",
+  "list_type": 77,
+  "item_count": 3,
+  "item_size": 340,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_faling_skin",
+    "file_icon",
+    "character_combo_id",
+    "gender_id",
+    "visualize_id",
+    "facepill_only"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 433,
+      "name": "Nose Crease 01",
+      "file_faling_skin": "facedata\\武侠男\\法令模型库\\武侠男法令.SKI",
+      "character_combo_id": 24771
+    },
+    {
+      "id": 434,
+      "name": "Nose Crease 01",
+      "file_faling_skin": "facedata\\法师女\\法令模型库\\法师女法令.SKI",
+      "character_combo_id": 4299,
+      "gender_id": 1
+    },
+    {
+      "id": 1040,
+      "name": "Abandon",
+      "file_faling_skin": "facedata\\武侠男\\法令模型库\\武侠男法令.SKI",
+      "character_combo_id": 256
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "list_index": 117,
+  "list_name": "DOUBLE_EXP_ESSENCE",
+  "list_type": 117,
+  "item_count": 6,
+  "item_size": 348,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "double_exp_time",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 12965,
+      "name": "N/A测试双倍经验道具",
+      "double_exp_time": 3600,
+      "price": 10,
+      "shop_price": 100,
+      "pile_num_max": 10
+    },
+    {
+      "id": 12967,
+      "name": "Training Esoterica",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\男物品\\双倍经验卷轴.dds",
+      "double_exp_time": 3600,
+      "price": 10,
+      "shop_price": 100,
+      "pile_num_max": 9999
+    },
+    {
+      "id": 14303,
+      "name": "Elite Golden Silkworm",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\男物品\\黑巢项链.dds",
+      "double_exp_time": 3600,
+      "price": 10,
+      "shop_price": 100,
+      "pile_num_max": 10,
+      "proc_type": 27
+    },
+    {
+      "id": 27049,
+      "name": "Training Esoterica",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\男物品\\双倍经验卷轴.dds",
+      "double_exp_time": 3600,
+      "price": 10,
+      "shop_price": 100,
+      "pile_num_max": 1000,
+      "proc_type": 16403
+    },
+    {
+      "id": 37602,
+      "name": "Cultivation Approach",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\男物品\\双倍经验卷轴.dds",
+      "double_exp_time": 7200,
+      "price": 10,
+      "shop_price": 100,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 41148,
+      "name": "Magic Command Esoterics",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\男物品\\双倍经验卷轴.dds",
+      "double_exp_time": 3600,
+      "price": 10,
+      "shop_price": 100,
+      "pile_num_max": 1000,
+      "proc_type": 16403
+    }
+  ]
+}

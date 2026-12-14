@@ -1,0 +1,113 @@
+{
+  "list_index": 146,
+  "list_name": "NPC_ENGRAVE_SERVICE",
+  "list_type": 146,
+  "item_count": 8,
+  "item_size": 132,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "id_engrave_1",
+    "id_engrave_2",
+    "id_engrave_3",
+    "id_engrave_4",
+    "id_engrave_5",
+    "id_engrave_6",
+    "id_engrave_7",
+    "id_engrave_8",
+    "id_engrave_9",
+    "id_engrave_10",
+    "id_engrave_11",
+    "id_engrave_12",
+    "id_engrave_13",
+    "id_engrave_14",
+    "id_engrave_15",
+    "id_engrave_16"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 31959,
+      "name": "Ring Engraving",
+      "id_engrave_1": 4949,
+      "id_engrave_2": 4950,
+      "id_engrave_3": 4951,
+      "id_engrave_4": 4952,
+      "id_engrave_5": 4954,
+      "id_engrave_6": 4955
+    },
+    {
+      "id": 32334,
+      "name": "Faction Engraving",
+      "id_engrave_1": 5030,
+      "id_engrave_2": 5031
+    },
+    {
+      "id": 36837,
+      "name": "Necklace Engraving",
+      "id_engrave_1": 5878,
+      "id_engrave_2": 5879,
+      "id_engrave_3": 5880
+    },
+    {
+      "id": 37021,
+      "name": "Amulet Carving",
+      "id_engrave_1": 6067,
+      "id_engrave_2": 6068,
+      "id_engrave_3": 6069
+    },
+    {
+      "id": 39945,
+      "name": "Lucky Engraving",
+      "id_engrave_1": 6234,
+      "id_engrave_2": 6235,
+      "id_engrave_3": 6236,
+      "id_engrave_4": 6237,
+      "id_engrave_5": 6229,
+      "id_engrave_6": 6230,
+      "id_engrave_7": 6231,
+      "id_engrave_8": 6232
+    },
+    {
+      "id": 39967,
+      "name": "Golden Coin",
+      "id_engrave_1": 6238,
+      "id_engrave_2": 6265,
+      "id_engrave_3": 6233,
+      "id_engrave_4": 6272,
+      "id_engrave_5": 6273,
+      "id_engrave_6": 6274
+    },
+    {
+      "id": 43996,
+      "name": "测试专用镌刻",
+      "id_engrave_1": 6972
+    },
+    {
+      "id": 54503,
+      "name": "Acoustic Engraving",
+      "id_engrave_1": 9501,
+      "id_engrave_2": 9502
+    }
+  ]
+}

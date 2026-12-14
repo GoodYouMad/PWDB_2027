@@ -1,0 +1,157 @@
+{
+  "list_index": 118,
+  "list_name": "TRANSMITSCROLL_ESSENCE",
+  "list_type": 118,
+  "item_count": 11,
+  "item_size": 352,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "price",
+    "shop_price",
+    "cross_world_transmit",
+    "num_use_pertime",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 14348,
+      "name": "Normal Teleport Scroll",
+      "file_matter": "Models\\Matters\\物品\\回城香\\回城香.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\回城香.dds",
+      "price": 100,
+      "shop_price": 2000,
+      "num_use_pertime": 1,
+      "pile_num_max": 999
+    },
+    {
+      "id": 14351,
+      "name": "Teleport Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\男物品\\回城石.dds",
+      "price": 100,
+      "shop_price": 2000,
+      "num_use_pertime": 1,
+      "pile_num_max": 999,
+      "proc_type": 8
+    },
+    {
+      "id": 26651,
+      "name": "Teleport Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\男物品\\回城石.dds",
+      "price": 100,
+      "shop_price": 2000,
+      "num_use_pertime": 1,
+      "pile_num_max": 999,
+      "proc_type": 19
+    },
+    {
+      "id": 33916,
+      "name": "Teleport Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\男物品\\回城石.dds",
+      "price": 100,
+      "shop_price": 2000,
+      "num_use_pertime": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 36905,
+      "name": "Teleport Stone ",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\男物品\\回城石.dds",
+      "price": 1,
+      "shop_price": 2000,
+      "num_use_pertime": 1,
+      "pile_num_max": 999,
+      "proc_type": 16403
+    },
+    {
+      "id": 51130,
+      "name": "Perfect Teleport Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\男物品\\全世界传送石.dds",
+      "price": 100,
+      "shop_price": 2000,
+      "cross_world_transmit": 1,
+      "num_use_pertime": 1,
+      "pile_num_max": 999
+    },
+    {
+      "id": 51252,
+      "name": "Perfect Teleport Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\男物品\\全世界传送石.dds",
+      "price": 100,
+      "shop_price": 2000,
+      "cross_world_transmit": 1,
+      "num_use_pertime": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 59410,
+      "name": "Storm Teleport Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "逐风传送石.dds",
+      "price": 100,
+      "shop_price": 2000000,
+      "cross_world_transmit": 1,
+      "pile_num_max": 1,
+      "proc_type": 16403
+    },
+    {
+      "id": 59411,
+      "name": "Storm Teleport Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "逐风传送石.dds",
+      "price": 100,
+      "shop_price": 2000000,
+      "cross_world_transmit": 1,
+      "pile_num_max": 1,
+      "proc_type": 9
+    },
+    {
+      "id": 59412,
+      "name": "Lightning Teleport Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "追电传送石.dds",
+      "price": 100,
+      "shop_price": 2000000,
+      "cross_world_transmit": 1,
+      "pile_num_max": 1,
+      "proc_type": 9
+    },
+    {
+      "id": 61772,
+      "name": "Lightning Teleport Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "追电传送石.dds",
+      "price": 100,
+      "shop_price": 2000000,
+      "cross_world_transmit": 1,
+      "pile_num_max": 1,
+      "proc_type": 16403
+    }
+  ]
+}

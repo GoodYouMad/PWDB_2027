@@ -1,0 +1,118 @@
+{
+  "list_index": 21,
+  "list_name": "SKILLTOME_SUB_TYPE",
+  "list_type": 21,
+  "item_count": 25,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 401,
+      "name": "Blade."
+    },
+    {
+      "id": 459,
+      "name": "Wizard"
+    },
+    {
+      "id": 484,
+      "name": "Monk"
+    },
+    {
+      "id": 645,
+      "name": "Barb."
+    },
+    {
+      "id": 835,
+      "name": "Veno."
+    },
+    {
+      "id": 862,
+      "name": "Archer"
+    },
+    {
+      "id": 918,
+      "name": "Cleric"
+    },
+    {
+      "id": 944,
+      "name": "Mystic"
+    },
+    {
+      "id": 3438,
+      "name": "Manufacturing"
+    },
+    {
+      "id": 4216,
+      "name": "General Skill"
+    },
+    {
+      "id": 5385,
+      "name": "Cinnabar"
+    },
+    {
+      "id": 11583,
+      "name": "○Fox Form"
+    },
+    {
+      "id": 11688,
+      "name": "Pet"
+    },
+    {
+      "id": 19768,
+      "name": "N/A2008资料片新加技能"
+    },
+    {
+      "id": 27575,
+      "name": "Sin."
+    },
+    {
+      "id": 27576,
+      "name": "Psychic"
+    },
+    {
+      "id": 30047,
+      "name": "Mystic Truth"
+    },
+    {
+      "id": 30893,
+      "name": "Seeker"
+    },
+    {
+      "id": 31052,
+      "name": "Marriage Skill"
+    },
+    {
+      "id": 42256,
+      "name": "Boundary Passive Skills"
+    },
+    {
+      "id": 46077,
+      "name": "Duskblade"
+    },
+    {
+      "id": 46078,
+      "name": "Stormbringer"
+    },
+    {
+      "id": 60690,
+      "name": "Edgerunner"
+    },
+    {
+      "id": 60691,
+      "name": "Technician"
+    },
+    {
+      "id": 70210,
+      "name": "Wildwalker"
+    }
+  ]
+}

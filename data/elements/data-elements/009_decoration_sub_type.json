@@ -1,0 +1,60 @@
+{
+  "list_index": 9,
+  "list_name": "DECORATION_SUB_TYPE",
+  "list_type": 9,
+  "item_count": 8,
+  "item_size": 72,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "equip_mask"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 172,
+      "name": "Elemental Necklace",
+      "equip_mask": 4
+    },
+    {
+      "id": 235,
+      "name": "Elemental Belt",
+      "equip_mask": 32
+    },
+    {
+      "id": 241,
+      "name": "Ethereal Necklace",
+      "equip_mask": 4
+    },
+    {
+      "id": 243,
+      "name": "Protection Necklace",
+      "equip_mask": 4
+    },
+    {
+      "id": 244,
+      "name": "Ethereal Belt",
+      "equip_mask": 32
+    },
+    {
+      "id": 245,
+      "name": "Protection Belt",
+      "equip_mask": 32
+    },
+    {
+      "id": 248,
+      "name": "Might Ring",
+      "equip_mask": 1536
+    },
+    {
+      "id": 250,
+      "name": "Magic Ring",
+      "equip_mask": 1536
+    }
+  ]
+}

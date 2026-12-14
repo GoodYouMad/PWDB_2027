@@ -1,0 +1,166 @@
+{
+  "list_index": 28,
+  "list_name": "ELEMENT_ESSENCE",
+  "list_type": 28,
+  "item_count": 13,
+  "item_size": 352,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "level",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type",
+    "bind_refine"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 5630,
+      "name": "Yiyuan Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\一元石.dds",
+      "level": 1,
+      "price": 10,
+      "shop_price": 40,
+      "pile_num_max": 1000
+    },
+    {
+      "id": 5631,
+      "name": "Liangyi Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\两仪石.dds",
+      "level": 2,
+      "price": 10,
+      "shop_price": 100,
+      "pile_num_max": 1000
+    },
+    {
+      "id": 5632,
+      "name": "Santsai Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\三才石.dds",
+      "level": 3,
+      "price": 10,
+      "shop_price": 200,
+      "pile_num_max": 1000
+    },
+    {
+      "id": 5633,
+      "name": "Ssuhsiang Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\四象石.dds",
+      "level": 4,
+      "price": 10,
+      "shop_price": 320,
+      "pile_num_max": 9999
+    },
+    {
+      "id": 5634,
+      "name": "Wuhsing Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\五行石.dds",
+      "level": 5,
+      "price": 10,
+      "shop_price": 480,
+      "pile_num_max": 1000
+    },
+    {
+      "id": 5635,
+      "name": "Liuho Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\六合石.dds",
+      "level": 6,
+      "price": 10,
+      "shop_price": 680,
+      "pile_num_max": 1000
+    },
+    {
+      "id": 5636,
+      "name": "Chihsing Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\七星石.dds",
+      "level": 7,
+      "price": 10,
+      "shop_price": 900,
+      "pile_num_max": 1000
+    },
+    {
+      "id": 5637,
+      "name": "Pakua Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\八卦石.dds",
+      "level": 8,
+      "price": 10,
+      "shop_price": 1160,
+      "pile_num_max": 1000
+    },
+    {
+      "id": 5638,
+      "name": "Chiukung Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\九宫石.dds",
+      "level": 9,
+      "price": 10,
+      "shop_price": 1440,
+      "pile_num_max": 1000
+    },
+    {
+      "id": 5639,
+      "name": "Perfect Stone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\完美石.dds",
+      "level": 10,
+      "price": 100,
+      "shop_price": 952,
+      "pile_num_max": 9999
+    },
+    {
+      "id": 11208,
+      "name": "Mirage Celestone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\天之昊镜.dds",
+      "level": 15,
+      "shop_price": 20000,
+      "pile_num_max": 50000
+    },
+    {
+      "id": 56046,
+      "name": "Mirage Celestone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\天之昊镜.dds",
+      "level": 15,
+      "shop_price": 20000,
+      "pile_num_max": 50000,
+      "proc_type": 16403,
+      "bind_refine": 1
+    },
+    {
+      "id": 59663,
+      "name": "Mirage Celestone",
+      "file_matter": "Models\\Matters\\物品\\元晶\\元晶.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\天之昊镜.dds",
+      "level": 15,
+      "shop_price": 20000,
+      "pile_num_max": 50000,
+      "proc_type": 8
+    }
+  ]
+}

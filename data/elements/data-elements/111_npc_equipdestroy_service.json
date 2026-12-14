@@ -1,0 +1,26 @@
+{
+  "list_index": 111,
+  "list_name": "NPC_EQUIPDESTROY_SERVICE",
+  "list_type": 111,
+  "item_count": 1,
+  "item_size": 76,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "id_object_need",
+    "price"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 12335,
+      "name": "Destroy Bound items"
+    }
+  ]
+}

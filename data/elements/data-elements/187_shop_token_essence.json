@@ -1,0 +1,83 @@
+{
+  "list_index": 187,
+  "list_name": "SHOP_TOKEN_ESSENCE",
+  "list_type": 187,
+  "item_count": 5,
+  "item_size": 348,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "id_token_shop",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 42014,
+      "name": "Archosaur Glorious Treasure Box",
+      "file_icon": "牛逼的物品礼盒.dds",
+      "id_token_shop": 1578,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 1,
+      "proc_type": 16407
+    },
+    {
+      "id": 43759,
+      "name": "Leisure Gift Box",
+      "file_icon": "天命逍遥礼盒.dds",
+      "id_token_shop": 1753,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 1,
+      "proc_type": 16407
+    },
+    {
+      "id": 46917,
+      "name": "Sparkling Treasure Trove",
+      "file_icon": "弹指十年一琉璃.dds",
+      "id_token_shop": 2009,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 1,
+      "proc_type": 16407
+    },
+    {
+      "id": 65427,
+      "name": "Sprig Gift",
+      "file_icon": "虎年春节请帖.dds",
+      "id_token_shop": 6716,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 1,
+      "proc_type": 16407
+    },
+    {
+      "id": 69637,
+      "name": "2021 SF Box_Temp Test",
+      "file_icon": "虎年春节请帖.dds",
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 1,
+      "proc_type": 16407
+    }
+  ]
+}

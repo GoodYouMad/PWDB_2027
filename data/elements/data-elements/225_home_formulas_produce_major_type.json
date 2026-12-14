@@ -1,0 +1,50 @@
+{
+  "list_index": 225,
+  "list_name": "HOME_FORMULAS_PRODUCE_MAJOR_TYPE",
+  "list_type": 225,
+  "item_count": 8,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 8181,
+      "name": "Construction"
+    },
+    {
+      "id": 8182,
+      "name": "Decoration"
+    },
+    {
+      "id": 8183,
+      "name": "Furnishing"
+    },
+    {
+      "id": 8184,
+      "name": "Handcraft"
+    },
+    {
+      "id": 8185,
+      "name": "Basic"
+    },
+    {
+      "id": 8186,
+      "name": "Acquisition"
+    },
+    {
+      "id": 8757,
+      "name": "Test"
+    },
+    {
+      "id": 9168,
+      "name": "Event Recipe"
+    }
+  ]
+}

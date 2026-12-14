@@ -1,0 +1,42 @@
+{
+  "list_index": 82,
+  "list_name": "FASHION_MAJOR_TYPE",
+  "list_type": 82,
+  "item_count": 6,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 3867,
+      "name": "Body Wear"
+    },
+    {
+      "id": 3868,
+      "name": "Leg Wear"
+    },
+    {
+      "id": 3869,
+      "name": "Boots"
+    },
+    {
+      "id": 3870,
+      "name": "Bracelet"
+    },
+    {
+      "id": 26172,
+      "name": "Head"
+    },
+    {
+      "id": 37409,
+      "name": "Arms"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "list_index": 137,
+  "list_name": "FACE_THIRDEYE_ESSENCE",
+  "list_type": 137,
+  "item_count": 32,
+  "item_size": 336,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_gfx",
+    "file_icon",
+    "character_combo_id",
+    "gender_id",
+    "facepill_only"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 1143,
+      "name": "Eye of the Gods",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰0.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1144,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰02_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰2.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1145,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰03_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰3.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1146,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰04_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰4.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1147,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰05_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰5.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1148,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰06_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰6.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1149,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰07_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰7.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1150,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰08_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰8.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1151,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰09_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰9.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1152,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰10_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰10.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1153,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰11_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰11.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1154,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰12_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰12.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1155,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰13_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰13.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1156,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰14_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰14.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1157,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰15_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰15.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1158,
+      "name": "Eye of the Gods",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰0.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1159,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰02_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰2.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1160,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰03_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰3.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1161,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰04_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰4.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1162,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰05_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰5.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1163,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰06_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰6.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1164,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰07_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰7.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1165,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰08_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰8.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1166,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰09_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰9.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1167,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰10_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰10.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1168,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰11_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰11.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1169,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰12_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰12.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1170,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰13_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰13.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1171,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰14_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰14.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1172,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰15_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰15.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    },
+    {
+      "id": 1209,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰01_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰1.tga",
+      "character_combo_id": 768
+    },
+    {
+      "id": 1210,
+      "name": "Eye of the Gods",
+      "file_gfx": "GFX\\人物\\通用\\眼睛\\灵族额饰01_效果.gfx",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰1.tga",
+      "character_combo_id": 768,
+      "gender_id": 1
+    }
+  ]
+}

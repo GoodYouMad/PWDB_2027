@@ -1,0 +1,46 @@
+{
+  "list_index": 35,
+  "list_name": "STONE_SUB_TYPE",
+  "list_type": 35,
+  "item_count": 7,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 1956,
+      "name": "Physical"
+    },
+    {
+      "id": 1957,
+      "name": "Magic"
+    },
+    {
+      "id": 1958,
+      "name": "Speed"
+    },
+    {
+      "id": 1959,
+      "name": "Character HP"
+    },
+    {
+      "id": 1960,
+      "name": "Character Mana"
+    },
+    {
+      "id": 5287,
+      "name": "Elemental"
+    },
+    {
+      "id": 12636,
+      "name": "Etc."
+    }
+  ]
+}

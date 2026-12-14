@@ -1,0 +1,77 @@
+{
+  "list_index": 199,
+  "list_name": "ASTROLABE_RANDOM_ADDON_ESSENCE",
+  "list_type": 199,
+  "item_count": 4,
+  "item_size": 348,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "addon_random_exp_gained",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 47376,
+      "name": "Nebula Dust Orb",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "星行诡道散.dds",
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 47493,
+      "name": "Nebula Dust Orb",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "星行诡道散.dds",
+      "addon_random_exp_gained": 1,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 47494,
+      "name": "Nebula Dust Orb",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "星行诡道散.dds",
+      "addon_random_exp_gained": 1,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 9999,
+      "proc_type": 8
+    },
+    {
+      "id": 57672,
+      "name": "Nebula Dust Orb",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "星行诡道散.dds",
+      "addon_random_exp_gained": 1,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    }
+  ]
+}

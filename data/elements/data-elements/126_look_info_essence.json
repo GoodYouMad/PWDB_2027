@@ -1,0 +1,49 @@
+{
+  "list_index": 126,
+  "list_name": "LOOK_INFO_ESSENCE",
+  "list_type": 126,
+  "item_count": 2,
+  "item_size": 344,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 24694,
+      "name": "Eye of Observation",
+      "file_icon": "洞察之眼.dds",
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 9999
+    },
+    {
+      "id": 27068,
+      "name": "Eye of Observation",
+      "file_icon": "洞察之眼.dds",
+      "price": 100,
+      "shop_price": 10000,
+      "pile_num_max": 9999,
+      "proc_type": 19
+    }
+  ]
+}

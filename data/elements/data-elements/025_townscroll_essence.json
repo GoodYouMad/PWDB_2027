@@ -1,0 +1,78 @@
+{
+  "list_index": 25,
+  "list_name": "TOWNSCROLL_ESSENCE",
+  "list_type": 25,
+  "item_count": 4,
+  "item_size": 348,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "use_time",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "float",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 2100,
+      "name": "Teleport Incense",
+      "file_matter": "Models\\Matters\\物品\\回城香\\回城香.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\回城香.dds",
+      "use_time": 10.0,
+      "price": 100,
+      "shop_price": 2000,
+      "pile_num_max": 999,
+      "proc_type": 8
+    },
+    {
+      "id": 26652,
+      "name": "Teleport Incense",
+      "file_matter": "Models\\Matters\\物品\\回城香\\回城香.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\回城香.dds",
+      "use_time": 10.0,
+      "price": 100,
+      "shop_price": 2000,
+      "pile_num_max": 999,
+      "proc_type": 19
+    },
+    {
+      "id": 33917,
+      "name": "Teleport Incense",
+      "file_matter": "Models\\Matters\\物品\\回城香\\回城香.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\回城香.dds",
+      "use_time": 10.0,
+      "price": 1,
+      "shop_price": 1,
+      "pile_num_max": 999,
+      "proc_type": 16403
+    },
+    {
+      "id": 36906,
+      "name": "Teleport Incense",
+      "file_matter": "Models\\Matters\\物品\\回城香\\回城香.ecm",
+      "file_icon": "Surfaces\\图标\\物品\\回城香.dds",
+      "use_time": 10.0,
+      "price": 1,
+      "shop_price": 2000,
+      "pile_num_max": 999,
+      "proc_type": 16403
+    }
+  ]
+}

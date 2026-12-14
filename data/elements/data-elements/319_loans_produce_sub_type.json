@@ -1,0 +1,81 @@
+{
+  "list_index": 319,
+  "list_name": "LOANS_PRODUCE_SUB_TYPE",
+  "list_type": 319,
+  "item_count": 13,
+  "item_size": 72,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "equip_mask"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 11054,
+      "name": "Helm",
+      "equip_mask": 2
+    },
+    {
+      "id": 11056,
+      "name": "Daggers",
+      "equip_mask": 1
+    },
+    {
+      "id": 11057,
+      "name": "Sword",
+      "equip_mask": 1
+    },
+    {
+      "id": 11058,
+      "name": "Magic",
+      "equip_mask": 1
+    },
+    {
+      "id": 11059,
+      "name": "Bow",
+      "equip_mask": 1
+    },
+    {
+      "id": 11060,
+      "name": "Pike",
+      "equip_mask": 1
+    },
+    {
+      "id": 11061,
+      "name": "A/H",
+      "equip_mask": 1
+    },
+    {
+      "id": 11062,
+      "name": "Firearm",
+      "equip_mask": 1
+    },
+    {
+      "id": 11538,
+      "name": "Body"
+    },
+    {
+      "id": 11539,
+      "name": "Pants"
+    },
+    {
+      "id": 11540,
+      "name": "Bracers"
+    },
+    {
+      "id": 11541,
+      "name": "Feet"
+    },
+    {
+      "id": 12106,
+      "name": "Cudgel",
+      "equip_mask": 1
+    }
+  ]
+}

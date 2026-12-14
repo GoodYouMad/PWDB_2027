@@ -1,0 +1,3 @@
+# Cloudflare Pages redirects
+# Home page
+/ /index.html 200

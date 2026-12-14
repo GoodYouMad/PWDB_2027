@@ -1,0 +1,113 @@
+{
+  "list_index": 315,
+  "list_name": "HIGH_POLY_RACE_FEATURE",
+  "list_type": 315,
+  "item_count": 6,
+  "item_size": 2524,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_icon",
+    "list_1_file_model",
+    "list_1_hh_name",
+    "list_1_cc_name",
+    "list_1_unk",
+    "list_2_file_model",
+    "list_2_hh_name",
+    "list_2_cc_name",
+    "list_2_unk",
+    "list_3_file_model",
+    "list_3_hh_name",
+    "list_3_cc_name",
+    "list_3_unk",
+    "list_4_file_model",
+    "list_4_hh_name",
+    "list_4_cc_name",
+    "list_4_unk",
+    "list_5_file_model",
+    "list_5_hh_name",
+    "list_5_cc_name",
+    "list_5_unk",
+    "list_6_file_model",
+    "list_6_hh_name",
+    "list_6_cc_name",
+    "list_6_unk"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "string:128",
+    "string:128",
+    "int",
+    "string:128",
+    "string:128",
+    "string:128",
+    "int",
+    "string:128",
+    "string:128",
+    "string:128",
+    "int",
+    "string:128",
+    "string:128",
+    "string:128",
+    "int",
+    "string:128",
+    "string:128",
+    "string:128",
+    "int",
+    "string:128",
+    "string:128",
+    "string:128",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 2198,
+      "name": "Inky Night",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\羽锋耳羽04.tga",
+      "list_1_file_model": "models\\customface\\种族特征\\羽族\\翅膀.ecm",
+      "list_1_hh_name": "HH_zhongting",
+      "list_1_cc_name": "CC_toufa"
+    },
+    {
+      "id": 2199,
+      "name": "Dark Plume",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\羽锋耳羽03.tga",
+      "list_1_file_model": "models\\customface\\种族特征\\羽族\\白色翅膀黑.ecm",
+      "list_1_hh_name": "HH_zhongting",
+      "list_1_cc_name": "CC_toufa"
+    },
+    {
+      "id": 2215,
+      "name": "None",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\复位.tga",
+      "list_1_unk": 1
+    },
+    {
+      "id": 2396,
+      "name": "Eagle Rise",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\羽锋耳羽02.tga",
+      "list_1_file_model": "models\\customface\\种族特征\\羽族\\翅膀白.ecm",
+      "list_1_hh_name": "HH_zhongting",
+      "list_1_cc_name": "CC_toufa"
+    },
+    {
+      "id": 2397,
+      "name": "White Feather",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\羽锋耳羽01.tga",
+      "list_1_file_model": "models\\customface\\种族特征\\羽族\\白色翅膀.ecm",
+      "list_1_hh_name": "HH_zhongting",
+      "list_1_cc_name": "CC_toufa"
+    },
+    {
+      "id": 2556,
+      "name": "Snowy Tail",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源_男\\妖猴男尾巴_01.tga",
+      "list_1_file_model": "Models2\\Players\\装备\\通用高模\\通用配饰\\妖猴尾巴\\妖猴尾巴01",
+      "list_1_unk": 1
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "list_index": 222,
+  "list_name": "HOME_ITEM_MAJOR_TYPE",
+  "list_type": 222,
+  "item_count": 5,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 2,
+      "name": "Residence"
+    },
+    {
+      "id": 3,
+      "name": "Hobby"
+    },
+    {
+      "id": 114,
+      "name": "Furniture"
+    },
+    {
+      "id": 121,
+      "name": "Nature"
+    },
+    {
+      "id": 124,
+      "name": "Functional Building"
+    }
+  ]
+}

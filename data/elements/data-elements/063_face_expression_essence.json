@@ -1,0 +1,170 @@
+{
+  "list_index": 63,
+  "list_name": "FACE_EXPRESSION_ESSENCE",
+  "list_type": 63,
+  "item_count": 22,
+  "item_size": 336,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_expression",
+    "file_icon",
+    "character_combo_id",
+    "gender_id",
+    "emotion_id"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 240,
+      "name": "Female sad",
+      "file_expression": "facedata\\法师女\\表情库\\悲伤.eFace",
+      "character_combo_id": 4299,
+      "gender_id": 1
+    },
+    {
+      "id": 241,
+      "name": "Female laugh",
+      "file_expression": "facedata\\法师女\\表情库\\大笑.eFace",
+      "character_combo_id": 4299,
+      "gender_id": 1
+    },
+    {
+      "id": 242,
+      "name": "Female angry",
+      "file_expression": "facedata\\法师女\\表情库\\生气.eFace",
+      "character_combo_id": 4299,
+      "gender_id": 1
+    },
+    {
+      "id": 243,
+      "name": "Female smile",
+      "file_expression": "facedata\\法师女\\表情库\\微笑.eFace",
+      "character_combo_id": 4299,
+      "gender_id": 1
+    },
+    {
+      "id": 244,
+      "name": "Female blink",
+      "file_expression": "facedata\\法师女\\表情库\\眨眼.eFace",
+      "character_combo_id": 4299,
+      "gender_id": 1
+    },
+    {
+      "id": 245,
+      "name": "Male sad",
+      "file_expression": "facedata\\武侠男\\表情库\\悲伤.eFace",
+      "character_combo_id": 24771
+    },
+    {
+      "id": 246,
+      "name": "Male laugh",
+      "file_expression": "facedata\\武侠男\\表情库\\大笑.eFace",
+      "character_combo_id": 24771
+    },
+    {
+      "id": 247,
+      "name": "Male angry",
+      "file_expression": "facedata\\武侠男\\表情库\\生气.eFace",
+      "character_combo_id": 24771
+    },
+    {
+      "id": 248,
+      "name": "Male smile",
+      "file_expression": "facedata\\武侠男\\表情库\\微笑.eFace",
+      "character_combo_id": 24771
+    },
+    {
+      "id": 249,
+      "name": "Male blink",
+      "file_expression": "facedata\\武侠男\\表情库\\眨眼.eFace",
+      "character_combo_id": 24771
+    },
+    {
+      "id": 406,
+      "name": "Werebeast male blink",
+      "file_expression": "facedata\\妖兽男\\表情库\\眨眼.eFace",
+      "character_combo_id": 16
+    },
+    {
+      "id": 407,
+      "name": "Werebeast male angry",
+      "file_expression": "facedata\\妖兽男\\表情库\\生气.eFace",
+      "character_combo_id": 16
+    },
+    {
+      "id": 797,
+      "name": "Tideborn Male Laugh",
+      "file_expression": "facedata\\影族男\\表情库\\大笑.eFace",
+      "character_combo_id": 3876
+    },
+    {
+      "id": 798,
+      "name": "Tideborn Male Smile",
+      "file_expression": "facedata\\影族男\\表情库\\微笑.eFace",
+      "character_combo_id": 3876
+    },
+    {
+      "id": 799,
+      "name": "Tideborn Male Sad",
+      "file_expression": "facedata\\影族男\\表情库\\悲伤.eFace",
+      "character_combo_id": 3876
+    },
+    {
+      "id": 800,
+      "name": "Tideborn Male Angry ",
+      "file_expression": "facedata\\影族男\\表情库\\生气.eFace",
+      "character_combo_id": 3876
+    },
+    {
+      "id": 801,
+      "name": "Tideborn Male Blink",
+      "file_expression": "facedata\\影族男\\表情库\\眨眼.eFace",
+      "character_combo_id": 3876
+    },
+    {
+      "id": 802,
+      "name": "Tideborn Female Laugh",
+      "file_expression": "facedata\\影族女\\表情库\\大笑.eFace",
+      "character_combo_id": 3876,
+      "gender_id": 1
+    },
+    {
+      "id": 803,
+      "name": "Tideborn Female Smile",
+      "file_expression": "facedata\\影族女\\表情库\\微笑.eFace",
+      "character_combo_id": 3876,
+      "gender_id": 1
+    },
+    {
+      "id": 804,
+      "name": "Tideborn Female Sad",
+      "file_expression": "facedata\\影族女\\表情库\\悲伤.eFace",
+      "character_combo_id": 3876,
+      "gender_id": 1
+    },
+    {
+      "id": 805,
+      "name": "Tideborn Female Angry ",
+      "file_expression": "facedata\\影族女\\表情库\\生气.eFace",
+      "character_combo_id": 3876,
+      "gender_id": 1
+    },
+    {
+      "id": 806,
+      "name": "Tideborn Female Blink",
+      "file_expression": "facedata\\影族女\\表情库\\眨眼.eFace",
+      "character_combo_id": 3876,
+      "gender_id": 1
+    }
+  ]
+}

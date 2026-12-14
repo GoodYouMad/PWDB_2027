@@ -1,0 +1,2606 @@
+{
+  "list_index": 310,
+  "list_name": "HIGH_POLY_FACE_TEXTURE_ESSENCE",
+  "list_type": 310,
+  "item_count": 340,
+  "item_size": 592,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_tex1",
+    "file_tex2",
+    "file_tex3",
+    "file_icon",
+    "tex_part_id",
+    "character_combo_id",
+    "gender_id"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 1984,
+      "name": "Sealed Spring",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆01.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眉形01.tga",
+      "tex_part_id": 3,
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 1986,
+      "name": "Connecting Dream",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆02.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眉形02.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 1987,
+      "name": "Broken Bridge",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆01.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眉形01.tga",
+      "tex_part_id": 3,
+      "character_combo_id": 16383
+    },
+    {
+      "id": 1988,
+      "name": "Infant Feather",
+      "file_tex1": "models\\customface\\睫毛\\睫毛牙01_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\睫毛01.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 1989,
+      "name": "Jaden Gem",
+      "file_tex1": "models\\customface\\睫毛\\睫毛牙02_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\睫毛02.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 1990,
+      "name": "Summer Expectation",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆01.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\唇妆01.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 1991,
+      "name": "Warm Orange",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆02.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\唇妆02.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 1992,
+      "name": "Tilted Crimson",
+      "file_tex1": "models\\customface\\疤痕\\疤痕01.dds",
+      "file_tex3": "models\\customface\\疤痕\\疤痕01_n.dds",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\疤痕01.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 1993,
+      "name": "Cinnabar Sand",
+      "file_tex1": "models\\customface\\疤痕\\疤痕02.dds",
+      "file_tex3": "models\\customface\\疤痕\\疤痕02_n.dds",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\疤痕02.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 1994,
+      "name": "Pure Silence",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆01.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面妆01.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 1995,
+      "name": "Intentional Belonging",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆02.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面妆02.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 1996,
+      "name": "Red Plum",
+      "file_tex1": "models\\customface\\贴花\\面部贴花01.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花01.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 1997,
+      "name": "Fire Lotus",
+      "file_tex1": "models\\customface\\贴花\\面部贴花02.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花02.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 1998,
+      "name": "Charred Lotus",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d01.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔01.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 1999,
+      "name": "Diamond Color",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d02.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔02.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2000,
+      "name": "Ever Yearning",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆01.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼线01.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2001,
+      "name": "Inky Ripple",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆02.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼线02.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2002,
+      "name": "Tranquil Lotus",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影01.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影01.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2003,
+      "name": "Butterfly Dream",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影02.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影02.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2012,
+      "name": "Cracked Rift",
+      "file_tex1": "models\\customface\\疤痕\\疤痕03.dds",
+      "file_tex3": "models\\customface\\疤痕\\疤痕03_n.dds",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\疤痕03.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2013,
+      "name": "Broken Appeal",
+      "file_tex1": "models\\customface\\疤痕\\疤痕04.dds",
+      "file_tex3": "models\\customface\\疤痕\\疤痕04_n.dds",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\疤痕04.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2014,
+      "name": "Brow 3"
+    },
+    {
+      "id": 2015,
+      "name": "Dark Pine",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆03.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眉形03.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2016,
+      "name": "Red Silk",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆03.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\唇妆03.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2017,
+      "name": "Icy Rain",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d03.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔03.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2018,
+      "name": "Thin Jade",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d04.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔04.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2019,
+      "name": "Winter Change",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆03.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼线03.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2020,
+      "name": "Similar Sea",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆03.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面妆03.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2022,
+      "name": "Female Face Default Texture",
+      "file_tex1": "models\\customface\\基础贴图\\完美次世代女脸.dds",
+      "file_tex3": "models\\customface\\基础贴图\\完美次世代女脸_n.dds",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2023,
+      "name": "Female Face Wrinkle Normal",
+      "file_tex3": "models\\customface\\基础贴图\\完美次世代女脸老年_n.dds",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2024,
+      "name": "Male Face Default Texture",
+      "file_tex1": "models\\customface\\基础贴图\\完美次世代男脸.dds",
+      "file_tex3": "models\\customface\\基础贴图\\完美次世代男脸_n.dds"
+    },
+    {
+      "id": 2025,
+      "name": "Male Face Wrinkle Normal",
+      "file_tex3": "models\\customface\\基础贴图\\完美次世代男脸老年_n.dds"
+    },
+    {
+      "id": 2030,
+      "name": "Revert",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\复位.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2031,
+      "name": "Revert",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\复位.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2032,
+      "name": "Feeble Willow",
+      "file_tex1": "models\\customface\\睫毛\\睫毛牙03_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\睫毛03.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2033,
+      "name": "Revert",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\复位.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2034,
+      "name": "Revert",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\复位.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2035,
+      "name": "Revert",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\复位.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2036,
+      "name": "Revert",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\复位.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2037,
+      "name": "Revert",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\复位.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2055,
+      "name": "Slight Tide",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影03.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影03.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2056,
+      "name": "Smiling Sun",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影04.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影04.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2057,
+      "name": "Desired Breeze",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影05.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影05.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2058,
+      "name": "Frozen Cloud",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影06.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影06.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2060,
+      "name": "Splendid Dream",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d05.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔05.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2061,
+      "name": "Slow Sky",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d06.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔06.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2062,
+      "name": "Basic Desire",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d07.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔07.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2063,
+      "name": "Frantic Dance",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d08.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔08.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2064,
+      "name": "Gentle Words",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d09.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔09.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2065,
+      "name": "Graceful Posture",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d10.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔10.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2066,
+      "name": "Worldly Tune",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d11.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔11.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2067,
+      "name": "Sweet Will",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d12.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔12.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2068,
+      "name": "Astral Light",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d13.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔13.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2069,
+      "name": "Flourishing Sea",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d14.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔14.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2070,
+      "name": "Haunting Longing",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d15.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔15.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2071,
+      "name": "Old White",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d16.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔16.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2072,
+      "name": "Lady Song",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d17.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔17.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2073,
+      "name": "Singing Jade",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d18.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔18.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2074,
+      "name": "Unleashed Ink",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d19.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔19.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2075,
+      "name": "Thick Emotion",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d20.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔20.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2076,
+      "name": "Thin Affection",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d21.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔21.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2077,
+      "name": "Joy Ascension",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d22.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔22.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2078,
+      "name": "Cloud River",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d23.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔23.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2079,
+      "name": "Ethereal Silk",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d24.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔24.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2080,
+      "name": "Clear Delicacy",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d25.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔25.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2081,
+      "name": "Flowing Beauty",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d26.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔26.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2082,
+      "name": "Spiritual Locust",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d27.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔27.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2083,
+      "name": "Ancient Drink",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d28.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔28.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2084,
+      "name": "Mortal Sun",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d29.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔29.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2085,
+      "name": "Summer Verdancy",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d30.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔30.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2086,
+      "name": "Arcane Solemnity",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影07.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影07.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2087,
+      "name": "Quiet Maple",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影08.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影08.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2088,
+      "name": "Relaxed Elegance",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影09.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影09.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2089,
+      "name": "Solitude Orchid",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影10.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影10.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2090,
+      "name": "Reverent Mind",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影11.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影11.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2091,
+      "name": "Lily Harvest",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影12.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影12.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2092,
+      "name": "Royal Splendor",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影13.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影13.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2093,
+      "name": "Wonderful Dream",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影14.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影14.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2094,
+      "name": "Graceful Green",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影15.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影15.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2095,
+      "name": "Regal Entertainment",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影16.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影16.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2096,
+      "name": "Gilded Gold",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影17.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影17.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2097,
+      "name": "Handsome Face",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影18.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影18.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2098,
+      "name": "New Bud",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影19.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影19.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2099,
+      "name": "Plum Hill",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影20.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影20.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2100,
+      "name": "Virtuous View",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影21.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影21.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2101,
+      "name": "Spring Fountain",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影22.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影22.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2102,
+      "name": "Bamboo Blossom",
+      "file_tex1": "models\\customface\\睫毛\\睫毛牙04_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\睫毛04.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2103,
+      "name": "Whirling Dance",
+      "file_tex1": "models\\customface\\睫毛\\睫毛牙05_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\睫毛05.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2104,
+      "name": "Wing Flutter",
+      "file_tex1": "models\\customface\\睫毛\\睫毛牙06_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\睫毛06.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2105,
+      "name": "Homeland Dew",
+      "file_tex1": "models\\customface\\睫毛\\睫毛牙07_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\睫毛07.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2106,
+      "name": "Emerald Stature",
+      "file_tex1": "models\\customface\\睫毛\\睫毛牙08_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\睫毛08.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2107,
+      "name": "Slim Mound",
+      "file_tex1": "models\\customface\\睫毛\\睫毛牙09_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\睫毛09.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2108,
+      "name": "Prolonged Tender",
+      "file_tex1": "models\\customface\\睫毛\\睫毛牙10_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\睫毛10.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2109,
+      "name": "Plain Sunrise",
+      "file_tex1": "models\\customface\\睫毛\\睫毛牙11_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\睫毛11.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2110,
+      "name": "Deep Adoration",
+      "file_tex1": "models\\customface\\睫毛\\睫毛牙12_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\睫毛12.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2111,
+      "name": "Cloud Mountain",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影23.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影23.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2112,
+      "name": "Summer Lotus",
+      "file_tex1": "models\\customface\\贴花\\面部贴花03.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花03.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2113,
+      "name": "Fire Brand",
+      "file_tex1": "models\\customface\\贴花\\面部贴花04.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花04.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2114,
+      "name": "Stacked Fan",
+      "file_tex1": "models\\customface\\贴花\\面部贴花05.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花05.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2115,
+      "name": "Flower Date",
+      "file_tex1": "models\\customface\\贴花\\面部贴花06.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花06.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2116,
+      "name": "Petal Fall",
+      "file_tex1": "models\\customface\\贴花\\面部贴花07.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花07.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2117,
+      "name": "Excellent Plum",
+      "file_tex1": "models\\customface\\贴花\\面部贴花08.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花08.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2118,
+      "name": "Golden Field",
+      "file_tex1": "models\\customface\\贴花\\面部贴花09.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花09.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2119,
+      "name": "Scarlet Point",
+      "file_tex1": "models\\customface\\贴花\\面部贴花10.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花10.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2120,
+      "name": "Green Esteem",
+      "file_tex1": "models\\customface\\贴花\\面部贴花11.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花11.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2121,
+      "name": "Sapphire Smoke",
+      "file_tex1": "models\\customface\\贴花\\面部贴花12.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花12.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2122,
+      "name": "Golden Billows",
+      "file_tex1": "models\\customface\\贴花\\面部贴花13.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花13.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2123,
+      "name": "Starry Sky",
+      "file_tex1": "models\\customface\\贴花\\面部贴花14.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花14.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2124,
+      "name": "Pink Lady",
+      "file_tex1": "models\\customface\\贴花\\面部贴花15.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花15.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2125,
+      "name": "Butterfly Whisper",
+      "file_tex1": "models\\customface\\贴花\\面部贴花16.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花16.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2126,
+      "name": "Frost Pattern",
+      "file_tex1": "models\\customface\\贴花\\面部贴花17.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花17.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2127,
+      "name": "Rice Snow",
+      "file_tex1": "models\\customface\\贴花\\面部贴花18.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花18.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2128,
+      "name": "Flight Wing",
+      "file_tex1": "models\\customface\\贴花\\面部贴花19.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花19.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2129,
+      "name": "River Fish",
+      "file_tex1": "models\\customface\\贴花\\面部贴花20.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花20.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2130,
+      "name": "Light Flash",
+      "file_tex1": "models\\customface\\贴花\\面部贴花21.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花21.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2131,
+      "name": "Sacred Longing",
+      "file_tex1": "models\\customface\\贴花\\面部贴花22.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花22.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2132,
+      "name": "Mind Fiber",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆04.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眉形04.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2133,
+      "name": "Luxurious Brocade",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆05.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眉形05.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2134,
+      "name": "Sophisticated Grace",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆06.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眉形06.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2135,
+      "name": "Snow Fall",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆07.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眉形07.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2136,
+      "name": "Arbor Shine",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆08.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眉形08.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2137,
+      "name": "Serious Elegance",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆04.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面妆04.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2138,
+      "name": "Gorgeous Beauty",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆05.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面妆05.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2139,
+      "name": "Pretty Fragrance",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆06.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面妆06.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2140,
+      "name": "Southern Wind",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆07.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面妆07.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2141,
+      "name": "Thick Excellence",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆08.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面妆08.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2142,
+      "name": "Graceful Plum",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆04.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼线04.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2143,
+      "name": "Melodic Coldness",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆05.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼线05.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2144,
+      "name": "Splendid Music",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆06.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼线06.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2145,
+      "name": "Contented Mood",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆07.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼线07.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2146,
+      "name": "Hill Flower",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆08.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼线08.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2147,
+      "name": "Rainbow Jade",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆04.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\唇妆04.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2148,
+      "name": "Lady Sovereign",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆05.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\唇妆05.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2149,
+      "name": "Royal Posture",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆06.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\唇妆06.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2150,
+      "name": "Outstanding Status",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆07.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\唇妆07.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2151,
+      "name": "Endeared Girl",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆08.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\唇妆08.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2152,
+      "name": "Polished Eyes",
+      "file_tex1": "models\\customface\\疤痕\\疤痕05.dds",
+      "file_tex3": "models\\customface\\疤痕\\疤痕05_n.dds",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\疤痕05.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2153,
+      "name": "Iron Scar",
+      "file_tex1": "models\\customface\\疤痕\\疤痕06.dds",
+      "file_tex3": "models\\customface\\疤痕\\疤痕06_n.dds",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\疤痕06.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2154,
+      "name": "Returned Wish",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆09.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面妆09.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2155,
+      "name": "Rare Treasure",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆10.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面妆10.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2156,
+      "name": "Proud Trick",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆09.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\唇妆09.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2157,
+      "name": "Blooming Ray",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆10.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\唇妆10.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2158,
+      "name": "Handsome Charisma",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆09.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眉形09.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2159,
+      "name": "Condensed Beauty",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆10.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眉形10.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2160,
+      "name": "Liberal Admiration",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆09.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼线09.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2161,
+      "name": "Wondrous Drink",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆10.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼线10.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2162,
+      "name": "Spring Peach",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆11.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\唇妆11.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2163,
+      "name": "Sweet Lake",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆12.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\唇妆12.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2164,
+      "name": "Cold Visage",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆11.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眉形11.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2165,
+      "name": "Dark Tea",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆12.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眉形12.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2166,
+      "name": "Deep Fragrance",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆11.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面妆11.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2167,
+      "name": "Childhood Joy",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆12.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面妆12.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2168,
+      "name": "Pitiful Sunshine",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆11.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼线11.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2169,
+      "name": "Moon Peach",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆12.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼线12.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2170,
+      "name": "Timid Smile",
+      "file_tex1": "models\\customface\\贴花\\面部贴花23.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花23.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2171,
+      "name": "Cute Paw",
+      "file_tex1": "models\\customface\\贴花\\面部贴花24.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花24.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2172,
+      "name": "Faithful Emotion",
+      "file_tex1": "models\\customface\\贴花\\面部贴花25.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花25.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2186,
+      "name": "Fire Glow",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆13.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\唇妆13.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2187,
+      "name": "Dark Mumbling",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆14.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\唇妆14.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2188,
+      "name": "Merciful Obedience",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆15.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\唇妆15.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2189,
+      "name": "Cruel Cut",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆13.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眉形13.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2190,
+      "name": "Blue Rain",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆14.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眉形14.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2191,
+      "name": "Autumn Sorrow",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆15.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眉形15.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2192,
+      "name": "Delightful Face",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆13.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面妆13.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2193,
+      "name": "Dotty Spot",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆14.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面妆14.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2194,
+      "name": "Facial 15",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2195,
+      "name": "Wood Orchid",
+      "file_tex1": "models\\customface\\眉腮红眼线唇\\完美次世代女脸妆13.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼线13.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2196,
+      "name": "Eyeliner 14",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2197,
+      "name": "Eyeliner 15",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2201,
+      "name": "Outlandish Realm",
+      "file_tex1": "models\\customface\\贴花\\面部贴花26.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花26.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2202,
+      "name": "Infatuated Heart",
+      "file_tex1": "models\\customface\\贴花\\面部贴花27.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花27.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2203,
+      "name": "Mountain Star",
+      "file_tex1": "models\\customface\\贴花\\面部贴花28.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花28.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2204,
+      "name": "Unique Beauty",
+      "file_tex1": "models\\customface\\贴花\\面部贴花29.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花29.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2205,
+      "name": "Serpent Gill",
+      "file_tex1": "models\\customface\\贴花\\面部贴花30.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花30.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2206,
+      "name": "Shattered Star",
+      "file_tex1": "models\\customface\\贴花\\面部贴花31.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花31.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2207,
+      "name": "Silent Tear",
+      "file_tex1": "models\\customface\\贴花\\面部贴花32.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花32.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2208,
+      "name": "Child Face",
+      "file_tex1": "models\\customface\\贴花\\面部贴花33.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花33.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2209,
+      "name": "Battle Will",
+      "file_tex1": "models\\customface\\贴花\\面部贴花34.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花34.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2210,
+      "name": "Night Demon",
+      "file_tex1": "models\\customface\\贴花\\面部贴花35.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花35.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2211,
+      "name": "Dark Moon",
+      "file_tex1": "models\\customface\\贴花\\面部贴花36.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花36.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2212,
+      "name": "Violet Blossom",
+      "file_tex1": "models\\customface\\贴花\\面部贴花37.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花37.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2213,
+      "name": "Sacred Flame",
+      "file_tex1": "models\\customface\\贴花\\面部贴花38.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\面部贴花38.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2222,
+      "name": "Autumn Leaf",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影24.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影24.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2223,
+      "name": "Pearl Curtain",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影25.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影25.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2224,
+      "name": "Cold Star",
+      "file_tex1": "models\\customface\\眼影\\完美次世代女脸妆容眼影26.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\眼影26.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2227,
+      "name": "Silent Heart",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d31.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔31.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2228,
+      "name": "Tender Protection",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d32.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔32.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2229,
+      "name": "First Sunshine",
+      "file_tex1": "models\\customface\\瞳孔\\眼睛_d33.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\瞳孔33.tga",
+      "character_combo_id": 16383,
+      "gender_id": 1
+    },
+    {
+      "id": 2230,
+      "name": "Harp String",
+      "file_tex1": "models\\customface\\睫毛_男\\睫毛牙01_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男睫毛01.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2231,
+      "name": "White Brush",
+      "file_tex1": "models\\customface\\睫毛_男\\睫毛牙02_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男睫毛02.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2232,
+      "name": "Ancient Plume",
+      "file_tex1": "models\\customface\\睫毛_男\\睫毛牙03_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男睫毛03.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2233,
+      "name": "Eastern Peak",
+      "file_tex1": "models\\customface\\睫毛_男\\睫毛牙04_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男睫毛04.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2234,
+      "name": "Star Radiance",
+      "file_tex1": "models\\customface\\睫毛_男\\睫毛牙05_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男睫毛05.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2235,
+      "name": "Revert",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\复位.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2236,
+      "name": "Sky Heart",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花01.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花01.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2237,
+      "name": "Sight Distance",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花02.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花02.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2238,
+      "name": "Punishing Flame",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花03.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花03.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2239,
+      "name": "Red Coral",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花04.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花04.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2240,
+      "name": "Water Birth",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花05.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花05.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2241,
+      "name": "Crescent Moon",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花06.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花06.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2242,
+      "name": "White Eternity",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花07.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花07.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2243,
+      "name": "Golden Billows",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花08.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花08.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2244,
+      "name": "River Fish",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花09.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花09.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2245,
+      "name": "Sacred Longing",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花10.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花10.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2246,
+      "name": "Black Heart",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花11.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花11.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2247,
+      "name": "Night Demon",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花12.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花12.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2248,
+      "name": "Serpent Gill",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花13.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花13.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2249,
+      "name": "Silent Tear",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花14.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花14.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2250,
+      "name": "Wing Span",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花15.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花15.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2251,
+      "name": "Revert",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\复位.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2252,
+      "name": "Head Burn",
+      "file_tex1": "models\\customface\\疤痕_男\\疤痕01.dds",
+      "file_tex3": "models\\customface\\疤痕_男\\疤痕01_n.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男疤痕01.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2253,
+      "name": "Rift Eye",
+      "file_tex1": "models\\customface\\疤痕_男\\疤痕02.dds",
+      "file_tex3": "models\\customface\\疤痕_男\\疤痕02_n.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男疤痕02.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2254,
+      "name": "Spine Balance",
+      "file_tex1": "models\\customface\\疤痕_男\\疤痕03.dds",
+      "file_tex3": "models\\customface\\疤痕_男\\疤痕03_n.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男疤痕03.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2255,
+      "name": "Thunder Break",
+      "file_tex1": "models\\customface\\疤痕_男\\疤痕04.dds",
+      "file_tex3": "models\\customface\\疤痕_男\\疤痕04_n.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男疤痕04.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2256,
+      "name": "Bronze Eye",
+      "file_tex1": "models\\customface\\疤痕_男\\疤痕05.dds",
+      "file_tex3": "models\\customface\\疤痕_男\\疤痕05_n.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男疤痕05.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2257,
+      "name": "Nail Bone",
+      "file_tex1": "models\\customface\\疤痕_男\\疤痕06.dds",
+      "file_tex3": "models\\customface\\疤痕_男\\疤痕06_n.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男疤痕06.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2258,
+      "name": "Friendly Gathering",
+      "file_tex1": "models\\customface\\疤痕_男\\疤痕07.dds",
+      "file_tex3": "models\\customface\\疤痕_男\\疤痕07_n.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男疤痕07.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2259,
+      "name": "Verdant Patch",
+      "file_tex1": "models\\customface\\疤痕_男\\疤痕08.dds",
+      "file_tex3": "models\\customface\\疤痕_男\\疤痕08_n.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男疤痕08.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2260,
+      "name": "Obvious Grief",
+      "file_tex1": "models\\customface\\疤痕_男\\疤痕09.dds",
+      "file_tex3": "models\\customface\\疤痕_男\\疤痕09_n.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男疤痕09.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2261,
+      "name": "Yellow Heaven",
+      "file_tex1": "models\\customface\\疤痕_男\\疤痕10.dds",
+      "file_tex3": "models\\customface\\疤痕_男\\疤痕10_n.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男疤痕10.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2262,
+      "name": "Bundled Beard",
+      "file_tex1": "models\\customface\\疤痕_男\\疤痕11.dds",
+      "file_tex3": "models\\customface\\疤痕_男\\疤痕11_n.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男疤痕11.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2269,
+      "name": "Top Plume",
+      "file_tex1": "models\\customface\\睫毛_男\\睫毛牙06_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男睫毛06.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2270,
+      "name": "Revert",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\复位.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2271,
+      "name": "White Peach",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆01.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男唇妆01.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2272,
+      "name": "Thin Red",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆02.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男唇妆02.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2273,
+      "name": "Purple Mulberry",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆03.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男唇妆03.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2274,
+      "name": "Pale Cloud",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆04.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男唇妆04.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2275,
+      "name": "Cherry Color",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆05.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男唇妆05.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2276,
+      "name": "Purple Pattern",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆06.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男唇妆06.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2277,
+      "name": "Dark Medlar",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆07.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男唇妆07.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2278,
+      "name": "Damp Marsh",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆08.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男唇妆08.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2279,
+      "name": "Flower Makeup",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆09.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男唇妆09.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2280,
+      "name": "Pigeon Blood",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆10.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男唇妆10.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2281,
+      "name": "Red Wall",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆11.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男唇妆11.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2282,
+      "name": "Dependable Relationship",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆12.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男唇妆12.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2283,
+      "name": "Sparrow Tail",
+      "file_tex1": "models\\customface\\睫毛_男\\睫毛牙07_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男睫毛07.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2284,
+      "name": "Ordered Weave",
+      "file_tex1": "models\\customface\\睫毛_男\\睫毛牙08_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男睫毛08.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2285,
+      "name": "Clear Distance",
+      "file_tex1": "models\\customface\\睫毛_男\\睫毛牙09_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男睫毛09.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2286,
+      "name": "Folded Fan",
+      "file_tex1": "models\\customface\\睫毛_男\\睫毛牙10_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男睫毛10.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2287,
+      "name": "Silver Needle",
+      "file_tex1": "models\\customface\\睫毛_男\\睫毛牙11_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男睫毛11.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2288,
+      "name": "Tiger Pounce",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆02.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眉形02.tga",
+      "tex_part_id": 3,
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2289,
+      "name": "Soaring Dragon",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆03.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眉形03.tga",
+      "tex_part_id": 3,
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2290,
+      "name": "Sword Tip",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆04.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眉形04.tga",
+      "tex_part_id": 3,
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2291,
+      "name": "Flat Line",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆05.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眉形05.tga",
+      "tex_part_id": 3,
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2292,
+      "name": "New Moon",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆06.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眉形06.tga",
+      "tex_part_id": 3,
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2293,
+      "name": "Far Thought",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆07.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眉形07.tga",
+      "tex_part_id": 3,
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2294,
+      "name": "Heroic Figure",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆08.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眉形08.tga",
+      "tex_part_id": 3,
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2295,
+      "name": "Promising Youth",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆09.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眉形09.tga",
+      "tex_part_id": 3,
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2296,
+      "name": "Foggy Rain",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆10.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眉形10.tga",
+      "tex_part_id": 3,
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2297,
+      "name": "Regal Lion",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆11.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眉形11.tga",
+      "tex_part_id": 3,
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2298,
+      "name": "Distant Mountain",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆12.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眉形12.tga",
+      "tex_part_id": 3,
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2299,
+      "name": "Revert",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\复位.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2300,
+      "name": "Cheek Paint",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆01.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男面妆01.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2301,
+      "name": "Dewy Morning",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆02.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男面妆02.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2302,
+      "name": "Tilted Shadow",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆03.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男面妆03.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2303,
+      "name": "Misty Shirt",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆04.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男面妆04.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2304,
+      "name": "Sparse Stroke",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆05.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男面妆05.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2305,
+      "name": "Bitter Tea",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆01.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男面妆06.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2306,
+      "name": "Blurry Flush",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆07.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男面妆07.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2307,
+      "name": "Swelling Cheek",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆08.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男面妆08.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2308,
+      "name": "Side Look",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆09.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男面妆09.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2309,
+      "name": "Extreme Realm",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆10.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男面妆10.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2310,
+      "name": "Radiant Spot",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆11.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男面妆11.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2311,
+      "name": "Eminent Aroma",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆12.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男面妆12.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2312,
+      "name": "Revert",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\复位.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2313,
+      "name": "Swaying Ink",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆01.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼线01.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2314,
+      "name": "Vague Shadow",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆02.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼线02.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2315,
+      "name": "Blade Edge",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆03.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼线03.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2316,
+      "name": "Emerging Apparition",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆04.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼线04.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2317,
+      "name": "Distant Sky",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆05.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼线05.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2318,
+      "name": "Paint Spot",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆06.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼线06.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2319,
+      "name": "Might Confluence",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆07.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼线07.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2320,
+      "name": "Silent Night",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆08.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼线08.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2321,
+      "name": "Rising Tide",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆09.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼线09.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2322,
+      "name": "Line End",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆10.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼线10.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2323,
+      "name": "Heavy Color",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆11.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼线11.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2324,
+      "name": "Smoke Ember",
+      "file_tex1": "models\\customface\\眉腮红眼线唇_男\\完美次世代男脸妆12.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼线12.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2325,
+      "name": "Mountain Tiger",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花16.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花16.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2326,
+      "name": "Fire Worship",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花17.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花17.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2327,
+      "name": "Hemp Robe",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花18.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花18.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2328,
+      "name": "Hidden Thorn",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花19.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花19.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2329,
+      "name": "Griffin Flight",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花20.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花20.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2330,
+      "name": "Exotic Present",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花21.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花21.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2331,
+      "name": "Ice Cry",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花22.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花22.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2332,
+      "name": "Child Face",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花23.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花23.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2333,
+      "name": "Star Fall",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花24.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花24.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2334,
+      "name": "Random Specter",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花25.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花25.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2335,
+      "name": "Morning Sun",
+      "file_tex1": "models\\customface\\贴花_男\\面部贴花26.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男贴花26.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2336,
+      "name": "Revert",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源\\复位.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2337,
+      "name": "Cloud Smoke",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影01.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影01.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2338,
+      "name": "Red Glow",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影02.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影02.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2339,
+      "name": "Morning Mist",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影03.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影03.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2340,
+      "name": "Serpent Tail",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影04.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影04.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2341,
+      "name": "Daylight Gull",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影05.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影05.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2342,
+      "name": "Spring Dirt",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影06.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影06.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2343,
+      "name": "Bright Abyss",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影07.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影07.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2344,
+      "name": "Tiger Pounce",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影08.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影08.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2345,
+      "name": "Crimson Phoenix",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影09.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影09.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2346,
+      "name": "Watered Blur",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影10.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影10.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2347,
+      "name": "Cold Water",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影11.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影11.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2348,
+      "name": "String Strumming",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影12.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影12.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2349,
+      "name": "Wind Scar",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影13.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影13.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2350,
+      "name": "Pearl Shell",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影14.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影14.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2351,
+      "name": "Long Night",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影15.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影15.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2352,
+      "name": "Heart Rain",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影16.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影16.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2353,
+      "name": "Secluded Depth",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影17.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影17.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2354,
+      "name": "Zither Trail",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影18.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影18.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2355,
+      "name": "Fungal Remedy",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影19.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影19.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2356,
+      "name": "Western Visitor",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影20.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影20.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2357,
+      "name": "Grand Desert",
+      "file_tex1": "models\\customface\\眼影_男\\完美次世代男脸妆容眼影21.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男眼影21.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2358,
+      "name": "Endless Wasteland",
+      "file_tex1": "models\\customface\\疤痕_男\\疤痕12.dds",
+      "file_tex3": "models\\customface\\疤痕_男\\疤痕12_n.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男疤痕12.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2359,
+      "name": "Falling Star",
+      "file_tex1": "models\\customface\\睫毛_男\\睫毛牙12_d.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男睫毛12.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2360,
+      "name": "Lovely Attitude",
+      "file_tex1": "models\\customface\\疤痕\\疤痕07.dds",
+      "file_tex3": "models\\customface\\疤痕\\疤痕07_n.dds",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\疤痕07.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2361,
+      "name": "Male Beard 01",
+      "file_tex1": "models\\customface\\贴花_男\\胡须01.dds",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰4.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2362,
+      "name": "Male Beard 02",
+      "file_tex1": "models\\customface\\贴花_男\\胡须02.dds",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰4.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2363,
+      "name": "Male Beard 03",
+      "file_tex1": "models\\customface\\贴花_男\\胡须03.dds",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰4.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2364,
+      "name": "Male Beard 04",
+      "file_tex1": "models\\customface\\贴花_男\\胡须04.dds",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰4.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2365,
+      "name": "Male Beard 05",
+      "file_tex1": "models\\customface\\贴花_男\\胡须05.dds",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰4.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2366,
+      "name": "Male Beard 06",
+      "file_tex1": "models\\customface\\贴花_男\\胡须06.dds",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰4.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2367,
+      "name": "Male Beard 07",
+      "file_tex1": "models\\customface\\贴花_男\\胡须01.dds",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰4.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2368,
+      "name": "Male Beard 08",
+      "file_tex1": "models\\customface\\贴花_男\\胡须08.dds",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰4.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2369,
+      "name": "Male Beard 09",
+      "file_tex1": "models\\customface\\贴花_男\\胡须09.dds",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰4.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2370,
+      "name": "Male Beard 10",
+      "file_tex1": "models\\customface\\贴花_男\\胡须10.dds",
+      "file_icon": "Surfaces\\图标\\个性化\\额饰4.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2372,
+      "name": "Green Hill",
+      "file_tex1": "models\\customface\\疤痕_男\\胡须01.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\胡须01.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2373,
+      "name": "Distant Might",
+      "file_tex1": "models\\customface\\疤痕_男\\胡须02.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\胡须02.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2374,
+      "name": "Phoenix Fall",
+      "file_tex1": "models\\customface\\疤痕_男\\胡须03.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\胡须03.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2375,
+      "name": "Graceful Intention",
+      "file_tex1": "models\\customface\\疤痕_男\\胡须04.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\胡须04.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2376,
+      "name": "Chivalrous Faith",
+      "file_tex1": "models\\customface\\疤痕_男\\胡须05.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\胡须05.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2377,
+      "name": "Sparse Bamboo",
+      "file_tex1": "models\\customface\\疤痕_男\\胡须06.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\胡须06.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2378,
+      "name": "Slight Upheaval",
+      "file_tex1": "models\\customface\\疤痕_男\\胡须07.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\胡须07.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2379,
+      "name": "Martial Adept",
+      "file_tex1": "models\\customface\\疤痕_男\\胡须08.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\胡须08.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2380,
+      "name": "Literary Master",
+      "file_tex1": "models\\customface\\疤痕_男\\胡须09.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\胡须09.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2381,
+      "name": "Friendly Ripple",
+      "file_tex1": "models\\customface\\疤痕_男\\胡须10.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\胡须10.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2382,
+      "name": "Punishing Flame",
+      "file_tex1": "models\\customface\\疤痕\\疤痕08.dds",
+      "file_tex3": "models\\customface\\疤痕\\疤痕08_n.dds",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\疤痕08.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2383,
+      "name": "Heavenly Ruin",
+      "file_tex1": "models\\customface\\疤痕\\疤痕09.dds",
+      "file_tex3": "models\\customface\\疤痕\\疤痕09_n.dds",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\疤痕09.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2384,
+      "name": "Bloodied Cry",
+      "file_tex1": "models\\customface\\疤痕\\疤痕10.dds",
+      "file_tex3": "models\\customface\\疤痕\\疤痕10_n.dds",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\疤痕10.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2385,
+      "name": "Star Phase",
+      "file_tex1": "models\\customface\\疤痕\\疤痕11.dds",
+      "file_tex3": "models\\customface\\疤痕\\疤痕11_n.dds",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\疤痕11.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2386,
+      "name": "Pearl Tear",
+      "file_tex1": "models\\customface\\疤痕\\疤痕12.dds",
+      "file_tex3": "models\\customface\\疤痕\\疤痕12_n.dds",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\疤痕12.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2387,
+      "name": "Smiling Face",
+      "file_tex3": "models\\customface\\疤痕\\疤痕13_n.dds",
+      "file_icon": "Surfaces\\version02\\系统\\login\\捏脸图标资源\\疤痕13.tga",
+      "character_combo_id": 16383
+    },
+    {
+      "id": 2395,
+      "name": "Dark Shadow",
+      "file_tex1": "models\\customface\\疤痕_男\\男脸全脸阴影.dds",
+      "file_icon": "surfaces\\version02\\系统\\login\\捏脸图标资源_男\\男阴影.tga",
+      "character_combo_id": 16383
+    }
+  ]
+}

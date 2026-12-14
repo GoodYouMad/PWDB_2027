@@ -1,0 +1,49 @@
+{
+  "list_index": 110,
+  "list_name": "NPC_EQUIPBIND_SERVICE",
+  "list_type": 110,
+  "item_count": 3,
+  "item_size": 92,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "id_object_need_1",
+    "id_object_need_2",
+    "id_object_need_3",
+    "id_object_need_4",
+    "price",
+    "bind_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 12333,
+      "name": "Bind Equipment",
+      "id_object_need_1": 12808,
+      "id_object_need_2": 41142
+    },
+    {
+      "id": 32247,
+      "name": "N/A测试寻宝网绑定服务",
+      "id_object_need_1": 34594,
+      "id_object_need_2": 35724,
+      "bind_type": 1
+    },
+    {
+      "id": 35729,
+      "name": "N/A测试寻宝网绑定服务1JDTEST88",
+      "id_object_need_1": 34594,
+      "bind_type": 1
+    }
+  ]
+}

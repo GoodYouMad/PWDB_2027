@@ -1,0 +1,18 @@
+{
+  "list_index": 62,
+  "list_name": "FACE_EMOTION_TYPE",
+  "list_type": 62,
+  "item_size": 196,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_icon"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128"
+  ],
+  "item_count": 0
+}

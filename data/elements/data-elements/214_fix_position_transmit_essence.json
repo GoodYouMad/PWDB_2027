@@ -1,0 +1,70 @@
+{
+  "list_index": 214,
+  "list_name": "FIX_POSITION_TRANSMIT_ESSENCE",
+  "list_type": 214,
+  "item_count": 4,
+  "item_size": 348,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "energy",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 48242,
+      "name": "n/a建错了~废弃",
+      "energy": 50,
+      "pile_num_max": 1
+    },
+    {
+      "id": 48338,
+      "name": "Special Aeroshock Order",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "特供破空令.dds",
+      "energy": 50,
+      "shop_price": 9999999,
+      "pile_num_max": 9999,
+      "proc_type": 19
+    },
+    {
+      "id": 48339,
+      "name": "Aeroshock Order",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "破空令.dds",
+      "energy": 10,
+      "shop_price": 9999999,
+      "pile_num_max": 9999,
+      "proc_type": 19
+    },
+    {
+      "id": 48340,
+      "name": "Swift Aeroshock Order",
+      "file_matter": "Models\\Matters\\物品\\标准原料掉落\\标准原料掉落.ecm",
+      "file_icon": "疾风破空令.dds",
+      "energy": 110,
+      "shop_price": 9999999,
+      "pile_num_max": 9999,
+      "proc_type": 19
+    }
+  ]
+}

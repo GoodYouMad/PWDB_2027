@@ -1,0 +1,52 @@
+{
+  "list_index": 246,
+  "list_name": "ARENA_CONFIG",
+  "list_type": 246,
+  "item_count": 4,
+  "item_size": 84,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "require_level",
+    "team_create_cost",
+    "battle_match_cost",
+    "require_item_id"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 2367,
+      "name": "竞技场3v3战队配置",
+      "require_level": 100,
+      "team_create_cost": 30000000,
+      "require_item_id": 70559
+    },
+    {
+      "id": 2381,
+      "name": "竞技场6v6战队配置",
+      "require_level": 100,
+      "team_create_cost": 50000000,
+      "require_item_id": 70559
+    },
+    {
+      "id": 6107,
+      "name": "竞技场3v3个人模板（门票用）",
+      "require_level": 100,
+      "team_create_cost": 30000000
+    },
+    {
+      "id": 6108,
+      "name": "竞技场6v6个人模板（门票用）",
+      "require_level": 100,
+      "team_create_cost": 50000000
+    }
+  ]
+}

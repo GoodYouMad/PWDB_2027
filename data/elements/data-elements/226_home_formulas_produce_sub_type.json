@@ -1,0 +1,314 @@
+{
+  "list_index": 226,
+  "list_name": "HOME_FORMULAS_PRODUCE_SUB_TYPE",
+  "list_type": 226,
+  "item_count": 74,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 8187,
+      "name": "Generic Lv1"
+    },
+    {
+      "id": 8189,
+      "name": "Acquisition Lv1"
+    },
+    {
+      "id": 8190,
+      "name": "Acquisition Lv2"
+    },
+    {
+      "id": 8191,
+      "name": "Acquisition Lv3"
+    },
+    {
+      "id": 8192,
+      "name": "Acquisition Lv4"
+    },
+    {
+      "id": 8193,
+      "name": "Acquisition Lv5"
+    },
+    {
+      "id": 8194,
+      "name": "Acquisition Lv6"
+    },
+    {
+      "id": 8195,
+      "name": "Acquisition Lv7"
+    },
+    {
+      "id": 8196,
+      "name": "Acquisition Lv8"
+    },
+    {
+      "id": 8197,
+      "name": "Acquisition Lv9"
+    },
+    {
+      "id": 8198,
+      "name": "Acquisition Lv10"
+    },
+    {
+      "id": 8199,
+      "name": "Decoration Lv1"
+    },
+    {
+      "id": 8200,
+      "name": "Decoration Lv2"
+    },
+    {
+      "id": 8201,
+      "name": "Decoration Lv3"
+    },
+    {
+      "id": 8202,
+      "name": "Decoration Lv4"
+    },
+    {
+      "id": 8203,
+      "name": "Decoration Lv5"
+    },
+    {
+      "id": 8204,
+      "name": "Decoration Lv6"
+    },
+    {
+      "id": 8205,
+      "name": "Decoration Lv7"
+    },
+    {
+      "id": 8206,
+      "name": "Decoration Lv8"
+    },
+    {
+      "id": 8207,
+      "name": "Decoration Lv9"
+    },
+    {
+      "id": 8208,
+      "name": "Decoration Lv10"
+    },
+    {
+      "id": 8209,
+      "name": "Generic Lv2"
+    },
+    {
+      "id": 8210,
+      "name": "Generic Lv3"
+    },
+    {
+      "id": 8211,
+      "name": "Generic Lv4"
+    },
+    {
+      "id": 8212,
+      "name": "Generic Lv5"
+    },
+    {
+      "id": 8213,
+      "name": "Generic Lv6"
+    },
+    {
+      "id": 8214,
+      "name": "Generic Lv7"
+    },
+    {
+      "id": 8215,
+      "name": "Generic Lv8"
+    },
+    {
+      "id": 8216,
+      "name": "Generic Lv9"
+    },
+    {
+      "id": 8217,
+      "name": "Generic Lv10"
+    },
+    {
+      "id": 8218,
+      "name": "Construction Lv1"
+    },
+    {
+      "id": 8219,
+      "name": "Construction Lv2"
+    },
+    {
+      "id": 8220,
+      "name": "Construction Lv3"
+    },
+    {
+      "id": 8221,
+      "name": "Construction Lv4"
+    },
+    {
+      "id": 8222,
+      "name": "Construction Lv5"
+    },
+    {
+      "id": 8223,
+      "name": "Construction Lv6"
+    },
+    {
+      "id": 8224,
+      "name": "Construction Lv7"
+    },
+    {
+      "id": 8225,
+      "name": "Construction Lv8"
+    },
+    {
+      "id": 8226,
+      "name": "Construction Lv9"
+    },
+    {
+      "id": 8227,
+      "name": "Construction Lv10"
+    },
+    {
+      "id": 8228,
+      "name": "Handcraft Lv1"
+    },
+    {
+      "id": 8229,
+      "name": "Handcraft Lv2"
+    },
+    {
+      "id": 8230,
+      "name": "Handcraft Lv3"
+    },
+    {
+      "id": 8231,
+      "name": "Handcraft Lv4"
+    },
+    {
+      "id": 8232,
+      "name": "Handcraft Lv5"
+    },
+    {
+      "id": 8233,
+      "name": "Handcraft Lv6"
+    },
+    {
+      "id": 8234,
+      "name": "Handcraft Lv7"
+    },
+    {
+      "id": 8235,
+      "name": "Handcraft Lv8"
+    },
+    {
+      "id": 8236,
+      "name": "Handcraft Lv9"
+    },
+    {
+      "id": 8237,
+      "name": "Handcraft Lv10"
+    },
+    {
+      "id": 8238,
+      "name": "Furnishing Lv1"
+    },
+    {
+      "id": 8239,
+      "name": "Furnishing Lv2"
+    },
+    {
+      "id": 8240,
+      "name": "Furnishing Lv3"
+    },
+    {
+      "id": 8241,
+      "name": "Furnishing Lv4"
+    },
+    {
+      "id": 8242,
+      "name": "Furnishing Lv5"
+    },
+    {
+      "id": 8243,
+      "name": "Furnishing Lv6"
+    },
+    {
+      "id": 8244,
+      "name": "Furnishing Lv7"
+    },
+    {
+      "id": 8245,
+      "name": "Furnishing Lv8"
+    },
+    {
+      "id": 8246,
+      "name": "Furnishing Lv9"
+    },
+    {
+      "id": 8247,
+      "name": "Furnishing Lv10"
+    },
+    {
+      "id": 8758,
+      "name": "n/a测试1"
+    },
+    {
+      "id": 9169,
+      "name": "2015 X'mas Event"
+    },
+    {
+      "id": 9189,
+      "name": "Great Deeds"
+    },
+    {
+      "id": 9193,
+      "name": "2016 Spring Festival Event"
+    },
+    {
+      "id": 9239,
+      "name": "2016 April Fool's Day Event"
+    },
+    {
+      "id": 9281,
+      "name": "2016 Harvest Festival Event"
+    },
+    {
+      "id": 9355,
+      "name": "2016 Dragon Boat Festival Event"
+    },
+    {
+      "id": 9374,
+      "name": "2016 Beast Sale"
+    },
+    {
+      "id": 9437,
+      "name": "2016 Mid-Autumn Event"
+    },
+    {
+      "id": 9438,
+      "name": "2016 Chinese Valentine Event"
+    },
+    {
+      "id": 9439,
+      "name": "2016 National Day Event"
+    },
+    {
+      "id": 9709,
+      "name": "2017 New Year Event"
+    },
+    {
+      "id": 9723,
+      "name": "2017 Dragon Boat Festival Event"
+    },
+    {
+      "id": 10905,
+      "name": "2018 Master and Apprentice"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "list_index": 330,
+  "list_name": "CAMP_TOKEN_ROLLBACK_ESSENCE",
+  "list_type": 330,
+  "item_count": 4,
+  "item_size": 348,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "file_matter",
+    "file_icon",
+    "rollback_exp",
+    "price",
+    "shop_price",
+    "pile_num_max",
+    "has_guid",
+    "proc_type"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "string:128",
+    "string:128",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 62850,
+      "name": "Soul Cleanse Lotion",
+      "file_icon": "净灵业水.dds",
+      "rollback_exp": 1,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 10,
+      "proc_type": 16403
+    },
+    {
+      "id": 62851,
+      "name": "Soul Sunder Elixir",
+      "file_icon": "散灵金水.dds",
+      "rollback_exp": 100,
+      "price": 1,
+      "shop_price": 10000,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 65703,
+      "name": "Soul Sunder Elixir",
+      "file_icon": "散灵金水.dds",
+      "rollback_exp": 100,
+      "price": 1,
+      "shop_price": 10000,
+      "pile_num_max": 9999,
+      "proc_type": 16403
+    },
+    {
+      "id": 68146,
+      "name": "Soul Cleanse Lotion",
+      "file_icon": "净灵业水.dds",
+      "rollback_exp": 1,
+      "price": 1,
+      "shop_price": 10000000,
+      "pile_num_max": 10,
+      "proc_type": 1
+    }
+  ]
+}

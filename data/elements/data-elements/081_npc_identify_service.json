@@ -1,0 +1,25 @@
+{
+  "list_index": 81,
+  "list_name": "NPC_IDENTIFY_SERVICE",
+  "list_type": 81,
+  "item_count": 1,
+  "item_size": 72,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "fee"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 3375,
+      "name": "Identify Item",
+      "fee": 100
+    }
+  ]
+}

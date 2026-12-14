@@ -1,0 +1,13 @@
+{
+  "list_index": 59,
+  "list_name": "TALK_PROC",
+  "list_type": 59,
+  "item_count": 3411,
+  "wstring_scale": 1.0,
+  "fields": [
+    "RAW"
+  ],
+  "types": [
+    "byte:AUTO"
+  ]
+}

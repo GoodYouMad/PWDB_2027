@@ -1,0 +1,70 @@
+{
+  "list_index": 147,
+  "list_name": "NPC_RANDPROP_SERVICE",
+  "list_type": 147,
+  "item_count": 2,
+  "item_size": 228,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "pages_1_page_title",
+    "pages_1_id_recipe",
+    "pages_2_page_title",
+    "pages_2_id_recipe",
+    "pages_3_page_title",
+    "pages_3_id_recipe",
+    "pages_4_page_title",
+    "pages_4_id_recipe",
+    "pages_5_page_title",
+    "pages_5_id_recipe",
+    "pages_6_page_title",
+    "pages_6_id_recipe",
+    "pages_7_page_title",
+    "pages_7_id_recipe",
+    "pages_8_page_title",
+    "pages_8_id_recipe"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "wstring:16",
+    "int",
+    "wstring:16",
+    "int",
+    "wstring:16",
+    "int",
+    "wstring:16",
+    "int",
+    "wstring:16",
+    "int",
+    "wstring:16",
+    "int",
+    "wstring:16",
+    "int",
+    "wstring:16",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 32227,
+      "name": "Hone",
+      "pages_1_page_title": "Weapon",
+      "pages_1_id_recipe": 4957,
+      "pages_2_page_title": "I",
+      "pages_2_id_recipe": 5032,
+      "pages_3_page_title": "II",
+      "pages_3_id_recipe": 5080
+    },
+    {
+      "id": 45845,
+      "name": "Purification",
+      "pages_1_page_title": "Weapons",
+      "pages_1_id_recipe": 7226,
+      "pages_2_page_title": "Sol A",
+      "pages_2_id_recipe": 7224,
+      "pages_3_page_title": "Sho/Brc",
+      "pages_3_id_recipe": 7225
+    }
+  ]
+}

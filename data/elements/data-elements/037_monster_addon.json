@@ -1,0 +1,80 @@
+{
+  "list_index": 37,
+  "list_name": "MONSTER_ADDON",
+  "list_type": 37,
+  "item_count": 9,
+  "item_size": 84,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name",
+    "num_params",
+    "param1",
+    "param2",
+    "param3"
+  ],
+  "types": [
+    "int",
+    "wstring:64",
+    "int",
+    "int",
+    "int",
+    "int"
+  ],
+  "items": [
+    {
+      "id": 503,
+      "name": "Scud",
+      "num_params": 1,
+      "param1": 1
+    },
+    {
+      "id": 504,
+      "name": "Ruckus",
+      "num_params": 1,
+      "param1": 2
+    },
+    {
+      "id": 505,
+      "name": "Double Plates",
+      "num_params": 1,
+      "param1": 3
+    },
+    {
+      "id": 506,
+      "name": "Magic Mirror",
+      "num_params": 1,
+      "param1": 4
+    },
+    {
+      "id": 507,
+      "name": "Bear's Strength",
+      "num_params": 1,
+      "param1": 5
+    },
+    {
+      "id": 508,
+      "name": "Black Wizard",
+      "num_params": 1,
+      "param1": 6
+    },
+    {
+      "id": 509,
+      "name": "Sacrificial Assault",
+      "num_params": 1,
+      "param1": 7
+    },
+    {
+      "id": 510,
+      "name": "Double Damage",
+      "num_params": 1,
+      "param1": 8
+    },
+    {
+      "id": 511,
+      "name": "Young",
+      "num_params": 1,
+      "param1": 9
+    }
+  ]
+}

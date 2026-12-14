@@ -1,0 +1,42 @@
+{
+  "list_index": 339,
+  "list_name": "FASHION_NEW_MAJOR_TYPE",
+  "list_type": 339,
+  "item_count": 6,
+  "item_size": 68,
+  "wstring_scale": 0.5,
+  "fields": [
+    "ID",
+    "Name"
+  ],
+  "types": [
+    "int",
+    "wstring:64"
+  ],
+  "items": [
+    {
+      "id": 64634,
+      "name": "Bracelet"
+    },
+    {
+      "id": 64635,
+      "name": "Leg Wear"
+    },
+    {
+      "id": 64636,
+      "name": "Body Wear"
+    },
+    {
+      "id": 64637,
+      "name": "Head"
+    },
+    {
+      "id": 64638,
+      "name": "Weapon"
+    },
+    {
+      "id": 64639,
+      "name": "Boots"
+    }
+  ]
+}

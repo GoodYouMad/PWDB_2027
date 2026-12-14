@@ -1,0 +1,1 @@
+import"./404.astro_astro_type_script_index_0_lang.FPE51WNs.js";import"./pw-view.Ck_NmGXQ.js";import"./icons.ChZ_7Ak1.js";const i=new URLSearchParams(location.search).get("id");i&&window.PWView.mount({type:"skill",id:i,el:"#viewer"});
